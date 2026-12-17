@@ -11,3 +11,4 @@ test-results/
 .DS_Store
 out-e2e/
 next-env.d.ts
+.claude/worktrees/
