@@ -16,6 +16,8 @@ La precisión es deliberada: la acción pública no se presenta contra un proyec
 
 ## Estructura
 
+- **Empieza aquí:** `docs/23-estado-y-arranque.md` (estado, qué sigue y lecciones).
+
 - `CLAUDE.md`: instrucciones para trabajar este repositorio con Claude Code.
 - `docs/01-product-vision.md`: misión, principios y alcance.
 - `docs/02-prd.md`: requisitos de producto.
