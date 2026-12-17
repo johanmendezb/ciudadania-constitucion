@@ -319,5 +319,296 @@
       "src-camara-texto-aprobado-primer-debate-pdf"
     ],
     "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-comisiones-bloques-46-40-20261203",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-senado-votaciones-bloque-comisiones-20261204"
+    ],
+    "discrepancyNote": "Noticia oficial del Senado: el 3-12 las comisiones conjuntas aprobaron en bloque 46 artículos sin proposiciones y luego 40 artículos con reparos de la oposición; sesión hasta la madrugada del 4-12. No reporta conteos, proposiciones ni acta, y no identifica los artículos. Complementa el evento de primer debate; no lo sustituye."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-niega-aplazamiento-20261215",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-15",
+    "corporation": "senate",
+    "eventType": "rejected",
+    "voteYes": 31,
+    "voteNo": 53,
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-senado-continua-debate-20261216"
+    ],
+    "discrepancyNote": "Noticia oficial del Senado (16-12): en la sesión del martes 15-12 la plenaria negó la proposición de aplazar el proyecto (senadora Jennifer Pedraza) por 53 en contra y 31 a favor. Sin acta consultada. La República en vivo reporta la misma cifra, pero no se usa como fuente de este evento."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-niega-archivo-82-10",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-15",
+    "endDate": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "archive_ponencia_denied",
+    "voteYes": 10,
+    "voteNo": 82,
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-plenaria-sigue-debate-20261216"
+    ],
+    "discrepancyNote": "Noticia oficial de la Cámara (fechada 16-12): la plenaria rechazó la ponencia de archivo por 82 a 10. La nota describe una sesión del martes 15-12 de más de 10 horas y debate el miércoles 16-12 por la mañana, sin precisar cuándo fue la votación; por eso el evento abarca ambos días. Sin acta."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-aprueba-ponencia-mayoritaria",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "approved",
+    "voteYes": 105,
+    "voteNo": 40,
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-plenaria-articulado-20261216"
+    ],
+    "discrepancyNote": "Noticia oficial de la Cámara (16-12): tras negar las ponencias de archivo y alternativas, la plenaria aprobó la ponencia mayoritaria por 105 a 40. No confundir con el artículo 7 (105 a 52). Sin acta. Es la aprobación de la ponencia (inicio de la discusión del articulado), no de artículos."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-aprueba-ponencia-mayoritaria",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "approved",
+    "voteYes": 59,
+    "voteNo": 32,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-eltiempo-senado-33-articulos-20261217",
+      "src-elespectador-plenarias-vivo-20261217"
+    ],
+    "discrepancyNote": "El Tiempo y El Espectador (en vivo, 9:44 p.m. del 16-12) reportan la ponencia mayoritaria aprobada 59 a 32 y la alternativa rechazada. Dos medios coinciden; sin acta ni noticia oficial con ese conteo. La noticia oficial del 16-12 solo reporta el archivo negado 28 a 56 (otro evento)."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-aprueba-bloque-33-articulos-oficial",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "approved",
+    "voteYes": 58,
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-senado-recta-final-bloque-33-20261217",
+      "src-infobae-plenarias-20261217",
+      "src-lasillavacia-plenarias-20261217",
+      "src-eltiempo-senado-33-articulos-20261217",
+      "src-portafolio-cuentagotas-20261217"
+    ],
+    "supersedesEventId": "pl-477-2026-ev-senado-aprueba-bloque-33-articulos",
+    "discrepancyNote": "Noticia oficial del Senado (17-12): primer bloque de 33 artículos sin proposiciones, 58 votos a favor; arts. 24, 57, 72, 74, 82, 85, 87, 105, 107, 108, 110, 111, 115, 116, 120, 123, 124, 126, 127, 128, 129, 131, 134, 135, 138, 139, 141, 142, 143, 144, 145, 153 y 159. DISCREPANCIA ABIERTA en votos en contra: la noticia oficial dice 38; La Silla Vacía, Infobae, El Tiempo y Portafolio dicen 32; por eso no se registra voteNo. Otras diferencias: Infobae cita los arts. 147 y 153 como aprobados (la lista oficial trae el 153 pero no el 147) y El Espectador habla de 31 artículos en este bloque. La solicitud de votación nominal (senadora Isabel Zuleta) fue rechazada. Aporta la lista de artículos que el evento anterior no tenía; no resuelve el conteo. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-rechaza-reabrir-56-31",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "rejected",
+    "voteYes": 31,
+    "voteNo": 56,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-senado-recta-final-bloque-33-20261217",
+      "src-eltiempo-senado-33-articulos-20261217"
+    ],
+    "discrepancyNote": "Conteo 56 a 31. La Silla Vacía y El Tiempo lo describen como rechazo de la solicitud de reabrir la votación de los 13 artículos retirados a pupitrazo; la noticia oficial del Senado (17-12) lo describe como votos sobre mociones para archivar el segundo bloque (55 artículos pendientes). La naturaleza de la votación no está conciliada: no se adopta ninguna lectura."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-elimina-13-articulos",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-lasillavacia-plenarias-20261217",
+      "src-eltiempo-senado-33-articulos-20261217",
+      "src-actualicese-hunden-articulos-20261217",
+      "src-larepublica-articulos-caidos-20261217"
+    ],
+    "discrepancyNote": "Retiro en una sola votación a pupitrazo, sin conteo, de 13 artículos de la ponencia de segundo debate: 18, 19, 20, 22, 23, 27, 32, 37, 38, 39, 41, 42 y 43. Cinco medios coinciden en la lista. El Espectador sitúa la votación hacia las 10:15 p.m. del 16-12. La noticia oficial del Senado consultada no menciona este retiro. Pendiente de acta; no se espera registro nominal. El art. 44 (tarifas de cigarrillos y vapeadores) quedaba pendiente según El Espectador. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-aprueba-bloque-14-articulos",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "approved",
+    "voteYes": 109,
+    "voteNo": 48,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-elespectador-plenarias-vivo-20261217"
+    ],
+    "discrepancyNote": "Primer bloque aprobado sin cambios, 109 a 48 (El Espectador: 4:40 p.m. del 16-12; Infobae da el mismo conteo): arts. 2, 3, 6, 10, 91 a 95, 102 a 105 y 108 de la ponencia de segundo debate. La noticia oficial de la Cámara solo dice que el primer paquete se aprobó, sin conteo. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-aprueba-recortes-arts-16-17",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "approved",
+    "voteYes": 100,
+    "voteNo": 35,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-infobae-plenarias-20261217"
+    ],
+    "discrepancyNote": "Arts. 16 (recorte de 20% del gasto de personal en 2028) y 17 (recorte de 50% de los contratos de prestación de servicios en 2027), con excepciones nuevas, 100 a 35 según La Silla Vacía; El Espectador los ubica hacia las 8:10 p.m. del 16-12 sin conteo. El Senado no los ha votado. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-aprueba-segundo-reporte-12-articulos",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "approved",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-elespectador-plenarias-vivo-20261217"
+    ],
+    "discrepancyNote": "Infobae enumera un segundo reporte de 12 artículos aprobados en Cámara (4, 5, 8, 9, 11, 12, 13, 15, 21, 25, 26 y 28) que, sumados a 18 del primer reporte, dan 30. DISCREPANCIA de conteo: el titular de Infobae dice 'suma 18'; otro medio (Ámbito Jurídico, titular visto en una búsqueda, página no cargada) habla de 31; El Espectador reporta nueve artículos aprobados hacia las 11:38 p.m. Sin conteos de votos ni acta; la lista exacta no se concilia. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-modifica-arts-8-11-21",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "modified_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-elespectador-plenarias-vivo-20261217"
+    ],
+    "discrepancyNote": "El Espectador (en vivo, 11:30 p.m. del 16-12): arts. 8, 11 y 21 aprobados con modificaciones. Infobae los lista entre los aprobados sin decir si fueron modificados. Sin conteo, sin texto de las modificaciones y sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-art-27-144-0",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "voteYes": 0,
+    "voteNo": 144,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-larepublica-articulos-caidos-20261217"
+    ],
+    "discrepancyNote": "Art. 27 (registro público de proyectos de inversión de congresistas) rechazado 144 a 0 (La Silla Vacía y La República; El Espectador: 5:25 p.m. del 16-12). Retirado también por el Senado. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-arts-18-19",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-infobae-plenarias-20261217",
+      "src-actualicese-hunden-articulos-20261217"
+    ],
+    "discrepancyNote": "Arts. 18 y 19 (Fontur e impuesto turístico) eliminados en Cámara (El Espectador: 9:35 p.m. del 16-12). Sin conteo. Retirados también por el Senado. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-art-20-149-1",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "voteYes": 1,
+    "voteNo": 149,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-infobae-plenarias-20261217"
+    ],
+    "discrepancyNote": "Art. 20 (prohibición de tarifas diferenciales del SOAT financiadas con recursos públicos) eliminado 149 a 1 según La Silla Vacía (El Espectador: 9:57 p.m. del 16-12, sin conteo completo). Retirado también por el Senado. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-art-32-cajas-adres",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-adres",
+    "provisionVersionId": "pl-477-2026-cajas-adres-seg",
+    "date": "2026-12-16",
+    "endDate": "2026-12-17",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "voteYes": 0,
+    "voteNo": 133,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-larepublica-articulos-caidos-20261217"
+    ],
+    "supersedesEventId": "pl-477-2026-ev-camara-elimina-medio-punto-adres",
+    "discrepancyNote": "Art. 32 (medio punto de cajas a ADRES) eliminado 133 a 0 con apoyo del Gobierno (La Silla Vacía, La República), hacia las 12:00 a.m. del 17-12 (El Espectador). Sustituye al evento anterior, que fechaba por el seguimiento periodístico. Conteo de eliminaciones en Cámara sin conciliar: Infobae y La República cuentan cuatro eliminados (Infobae: 18, 19, 20 y 27), mientras El Espectador reporta además la eliminación de los arts. 32, 37, 38 y 39 (cajas) hacia las 12:00 a.m. del 17-12, lo que daría más de cuatro. No se resuelve. La votación fue al cierre de la sesión del 16-12, pasada la medianoche según un medio; el evento abarca el 16 y el 17-12. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-art-37",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-art-37",
+    "provisionVersionId": "pl-477-2026-cajas-art-37-seg",
+    "date": "2026-12-16",
+    "endDate": "2026-12-17",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-actualicese-hunden-articulos-20261217"
+    ],
+    "discrepancyNote": "Art. 37 (cuota monetaria de las cajas) eliminado en Cámara según El Espectador (hacia las 12:00 a.m. del 17-12), junto con el 32; sin conteo propio. Actualícese dice que ambas corporaciones hundieron los arts. 32, 37, 38 y 39. Resuelve solo como reporte de prensa el estado en Cámara que quedaba pendiente. Conteo de eliminaciones en Cámara sin conciliar: Infobae y La República cuentan cuatro eliminados (Infobae: 18, 19, 20 y 27), mientras El Espectador reporta además la eliminación de los arts. 32, 37, 38 y 39 (cajas) hacia las 12:00 a.m. del 17-12, lo que daría más de cuatro. No se resuelve. La votación fue al cierre de la sesión del 16-12, pasada la medianoche según un medio; el evento abarca el 16 y el 17-12. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-art-38",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-art-38",
+    "provisionVersionId": "pl-477-2026-cajas-art-38-seg",
+    "date": "2026-12-16",
+    "endDate": "2026-12-17",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-actualicese-hunden-articulos-20261217"
+    ],
+    "discrepancyNote": "Art. 38 (cuota monetaria de las cajas) eliminado en Cámara según El Espectador (hacia las 12:00 a.m. del 17-12), junto con el 32; sin conteo propio. Actualícese dice que ambas corporaciones hundieron los arts. 32, 37, 38 y 39. Resuelve solo como reporte de prensa el estado en Cámara que quedaba pendiente. Conteo de eliminaciones en Cámara sin conciliar: Infobae y La República cuentan cuatro eliminados (Infobae: 18, 19, 20 y 27), mientras El Espectador reporta además la eliminación de los arts. 32, 37, 38 y 39 (cajas) hacia las 12:00 a.m. del 17-12, lo que daría más de cuatro. No se resuelve. La votación fue al cierre de la sesión del 16-12, pasada la medianoche según un medio; el evento abarca el 16 y el 17-12. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-art-39",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-art-39",
+    "provisionVersionId": "pl-477-2026-cajas-art-39-seg",
+    "date": "2026-12-16",
+    "endDate": "2026-12-17",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-elespectador-plenarias-vivo-20261217",
+      "src-actualicese-hunden-articulos-20261217"
+    ],
+    "discrepancyNote": "Art. 39 (cuota monetaria de las cajas) eliminado en Cámara según El Espectador (hacia las 12:00 a.m. del 17-12), junto con el 32; sin conteo propio. Actualícese dice que ambas corporaciones hundieron los arts. 32, 37, 38 y 39. Resuelve solo como reporte de prensa el estado en Cámara que quedaba pendiente. Conteo de eliminaciones en Cámara sin conciliar: Infobae y La República cuentan cuatro eliminados (Infobae: 18, 19, 20 y 27), mientras El Espectador reporta además la eliminación de los arts. 32, 37, 38 y 39 (cajas) hacia las 12:00 a.m. del 17-12, lo que daría más de cuatro. No se resuelve. La votación fue al cierre de la sesión del 16-12, pasada la medianoche según un medio; el evento abarca el 16 y el 17-12. Sin acta. Numeración de la ponencia de segundo debate (las fuentes no dicen de cuál ponencia citan; coincide con la numeración de la ponencia de segundo debate usada en el proyecto)."
   }
 ]

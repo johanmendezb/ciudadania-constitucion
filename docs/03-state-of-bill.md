@@ -79,3 +79,26 @@ No mostrar un badge “Aprobado” sin indicar:
 - ¿Qué falta? Segunda cámara / conciliación / sanción / publicación / vigencia.
 
 El estado agregado “ley vigente” solo puede activarse después de verificar sanción presidencial, publicación oficial y vigencia específica. Las medidas tributarias también requieren revisión de reglas de legalidad y período gravable; no inferir aplicación retroactiva.
+
+## Seguimiento 17-12-2026
+
+Corte de este seguimiento: 17 de diciembre de 2026 (detalle, URL y discrepancias en `research/seguimiento/2026-12-17.md`). Etiquetas: **registro oficial** = noticia de una página oficial (no es acta); **reporte de prensa** = medio periodístico. No se encontró ninguna acta, gaceta ni registro nominal oficial de las plenarias ni de las comisiones conjuntas, así que ninguna votación pasa a "voto oficial". Cada número de artículo es de la ponencia de segundo debate salvo que se diga otra cosa. Ninguna de estas cifras reemplaza a un acta.
+
+**Comisiones conjuntas, 3-12 (registro oficial, noticia del Senado del 4-12):** aprobaron en bloque 46 artículos sin proposiciones y luego 40 artículos; sin conteos ni lista de artículos.
+
+**Senado**
+- 15-12 (registro oficial, noticia del Senado): la plenaria negó el aplazamiento del proyecto, 53 en contra y 31 a favor.
+- 16-12 (registro oficial): archivo negado 28 a 56 (ya registrado antes).
+- 16-12 (reporte de prensa, El Tiempo y El Espectador): ponencia mayoritaria aprobada 59 a 32.
+- 16-12, noche (registro oficial, noticia del Senado del 17-12): primer bloque de 33 artículos sin proposiciones, 58 a favor. **Discrepancia abierta:** la noticia oficial dice 38 en contra y cuatro medios dicen 32. La noticia oficial lista los artículos: 24, 57, 72, 74, 82, 85, 87, 105, 107, 108, 110, 111, 115, 116, 120, 123, 124, 126, 127, 128, 129, 131, 134, 135, 138, 139, 141, 142, 143, 144, 145, 153 y 159.
+- 16-12, noche (reporte de prensa): 13 artículos retirados a pupitrazo (18, 19, 20, 22, 23, 27, 32, 37, 38, 39, 41, 42 y 43). Votación 56 a 31 descrita por la prensa como rechazo a reabrir esa votación y por la noticia oficial como votos sobre mociones para archivar el segundo bloque de 55 artículos; **no conciliado**.
+- 17-12 (registro oficial): la sesión se retomaba a las 9:00 a.m.; el Senado menciona proposiciones sobre aportes al SENA y al ICBF votadas sin conteo ni resultado explícito, y el senador Wilson Arias (Pacto Histórico) cuestionó el procedimiento. No hay resultado consolidado del 17-12 en las fuentes consultadas.
+
+**Cámara**
+- 15 o 16-12 (registro oficial, noticia de la Cámara): ponencia de archivo rechazada 82 a 10 (la nota no precisa el día).
+- 16-12 (registro oficial): ponencia mayoritaria aprobada 105 a 40.
+- 16-12 (reporte de prensa): bloque de 14 artículos (2, 3, 6, 10, 91 a 95, 102 a 105 y 108) aprobado 109 a 48; arts. 16 y 17 aprobados 100 a 35; art. 7 aprobado 105 a 52 (ya registrado); segundo reporte de 12 artículos (4, 5, 8, 9, 11, 12, 13, 15, 21, 25, 26, 28), con modificaciones en 8, 11 y 21.
+- 16-12 (reporte de prensa): eliminados el art. 27 (144 a 0), los arts. 18 y 19 y el art. 20 (149 a 1). Hacia la medianoche entre el 16 y el 17-12, un medio (El Espectador) reporta eliminados los arts. 32 (133 a 0 según La Silla Vacía), 37, 38 y 39 de cajas de compensación.
+- **Discrepancia abierta sobre el conteo en Cámara:** cuatro eliminados según Infobae y La República, más los de cajas según El Espectador; 30 artículos aprobados según Infobae y 31 según el titular de otro medio. No se publica un conteo.
+
+**Sin cambios:** no hay conciliación, sanción ni publicación. Las sesiones extraordinarias (Decreto 1948 del 15-12) van del 17 al 21 de diciembre. Siguen pendientes en ambas cámaras, según La Silla Vacía, la sobretasa de renta, el nuevo tramo de renta y los impuestos a cerveza, licores y cigarrillos; la Cámara no alcanzó a votar la exoneración de aportes ni la cotización a salud por tramos.
