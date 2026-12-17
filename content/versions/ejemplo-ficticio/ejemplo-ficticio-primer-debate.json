@@ -1,0 +1,13 @@
+{
+  "id": "ejemplo-ficticio-primer-debate",
+  "projectId": "ejemplo-ficticio",
+  "name": "[EJEMPLO FICTICIO] Texto aprobado en primer debate",
+  "stage": "first_debate_approved",
+  "corporation": "joint_committees",
+  "isMajority": true,
+  "documentSourceId": "ejemplo-ficticio-fuente-ponencia",
+  "publishedAt": "2000-02-01",
+  "articleCount": 2,
+  "verifiedAt": "2000-02-02",
+  "certainty": "illustrative_example"
+}

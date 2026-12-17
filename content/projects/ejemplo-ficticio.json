@@ -1,0 +1,14 @@
+{
+  "id": "ejemplo-ficticio",
+  "slug": "ejemplo-ficticio",
+  "title": "[EJEMPLO FICTICIO] Proyecto de ley de demostración técnica",
+  "popularName": "[EJEMPLO FICTICIO] Proyecto de demostración",
+  "numberHouse": "000/0000 (ficticio)",
+  "billType": "ordinary",
+  "introducedAt": "2000-01-01",
+  "author": "Autor ficticio (no es una persona real)",
+  "summary": "[EJEMPLO FICTICIO] Proyecto inventado solo para probar el andamiaje técnico del sitio. No describe ninguna norma real, ni su contenido, ni su trámite.",
+  "sourceIds": ["ejemplo-ficticio-fuente-proyecto"],
+  "researchCutoff": "2000-01-01",
+  "editorialStatus": "draft"
+}

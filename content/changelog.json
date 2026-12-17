@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ejemplo-ficticio-cambio-1",
+    "date": "2000-03-03",
+    "summary": "[EJEMPLO FICTICIO] Rectificación de la fecha de un evento de demostración.",
+    "affectedIds": ["ejemplo-ficticio-ev-a-camara-original"]
+  }
+]

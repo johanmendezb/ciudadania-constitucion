@@ -1,0 +1,28 @@
+{
+  "project": "Ciudadanía y Constitución",
+  "generated_at": "2026-12-17",
+  "research_cutoff": "2026-12-17",
+  "files": [
+    "CLAUDE.md",
+    "README.md",
+    "content/impact-catalog.md",
+    "docs/01-product-vision.md",
+    "docs/02-prd.md",
+    "docs/03-state-of-bill.md",
+    "docs/04-art7-analysis.md",
+    "docs/05-cajas-analysis.md",
+    "docs/06-public-legal-paths.md",
+    "docs/07-tech-spec.md",
+    "docs/08-domain-model.md",
+    "docs/09-ux-flows.md",
+    "docs/10-legal-privacy-guardrails.md",
+    "docs/11-decision-log.md",
+    "docs/12-roadmap-acceptance.md",
+    "docs/13-research-methodology.md",
+    "docs/14-sources.md",
+    "docs/15-open-questions.md",
+    "docs/16-prompts.md",
+    "research/research-snapshot.md"
+  ],
+  "note": "Starter documentation package; article-by-article legal review remains a required editorial task."
+}

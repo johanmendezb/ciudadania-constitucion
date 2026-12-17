@@ -1,0 +1,32 @@
+{
+  "provision": {
+    "id": "ejemplo-ficticio-disposicion-b",
+    "projectId": "ejemplo-ficticio",
+    "topicIds": [],
+    "label": "[EJEMPLO FICTICIO] Disposición B"
+  },
+  "versions": [
+    {
+      "id": "ejemplo-ficticio-disposicion-b-radicado",
+      "provisionId": "ejemplo-ficticio-disposicion-b",
+      "legislativeVersionId": "ejemplo-ficticio-radicado",
+      "articleNumber": "2",
+      "heading": "[EJEMPLO FICTICIO] Definiciones",
+      "fullText": "[EJEMPLO FICTICIO] Texto inventado de la disposición B en la versión radicada.",
+      "sourceId": "ejemplo-ficticio-fuente-proyecto",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ejemplo-ficticio-disposicion-b-primer-debate",
+      "provisionId": "ejemplo-ficticio-disposicion-b",
+      "legislativeVersionId": "ejemplo-ficticio-primer-debate",
+      "articleNumber": "3",
+      "heading": "[EJEMPLO FICTICIO] Definiciones",
+      "fullText": "[EJEMPLO FICTICIO] Texto inventado de la disposición B tras el primer debate.",
+      "sourceId": "ejemplo-ficticio-fuente-ponencia",
+      "verificationStatus": "discrepancy",
+      "editorialStatus": "draft"
+    }
+  ]
+}

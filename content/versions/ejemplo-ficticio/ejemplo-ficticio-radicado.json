@@ -1,0 +1,13 @@
+{
+  "id": "ejemplo-ficticio-radicado",
+  "projectId": "ejemplo-ficticio",
+  "name": "[EJEMPLO FICTICIO] Texto radicado",
+  "stage": "filed",
+  "corporation": "chamber",
+  "isMajority": true,
+  "documentSourceId": "ejemplo-ficticio-fuente-proyecto",
+  "publishedAt": "2000-01-01",
+  "articleCount": 2,
+  "verifiedAt": "2000-01-02",
+  "certainty": "illustrative_example"
+}

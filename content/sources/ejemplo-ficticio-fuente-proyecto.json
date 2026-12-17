@@ -1,0 +1,11 @@
+{
+  "id": "ejemplo-ficticio-fuente-proyecto",
+  "title": "[EJEMPLO FICTICIO] Texto radicado del proyecto de demostración",
+  "publisher": "Editor ficticio",
+  "sourceType": "bill_text",
+  "officiality": "secondary",
+  "url": "https://example.org/ejemplo-ficticio/proyecto",
+  "publishedAt": "2000-01-01",
+  "accessedAt": "2000-01-02",
+  "notes": "Fuente inventada para pruebas. No existe."
+}
