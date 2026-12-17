@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-salud-ley-100-art-204",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "cotizacion-salud-por-tramos"
+    ],
+    "label": "Cotización a salud por tramos de ingreso (Ley 100 de 1993, art. 204)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-salud-ley-100-art-204-rad",
+      "provisionId": "pl-477-2026-salud-ley-100-art-204",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "21",
+      "heading": "Cotización al régimen contributivo de salud por tramos",
+      "fullText": null,
+      "plainSummary": "Escalona la cotización a salud del trabajador según su ingreso en SMLMV y fija tasas para independientes. El texto radicado y las demás versiones difieren en algunos tramos. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 230-231"
+    },
+    {
+      "id": "pl-477-2026-salud-ley-100-art-204-pon",
+      "provisionId": "pl-477-2026-salud-ley-100-art-204",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "27",
+      "heading": "Cotización al régimen contributivo de salud por tramos",
+      "fullText": null,
+      "plainSummary": "Escalona la cotización a salud del trabajador según su ingreso en SMLMV y fija tasas para independientes. El texto radicado y las demás versiones difieren en algunos tramos. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 452-453"
+    },
+    {
+      "id": "pl-477-2026-salud-ley-100-art-204-apr",
+      "provisionId": "pl-477-2026-salud-ley-100-art-204",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "31",
+      "heading": "Cotización al régimen contributivo de salud por tramos",
+      "fullText": null,
+      "plainSummary": "Escalona la cotización a salud del trabajador según su ingreso en SMLMV y fija tasas para independientes. El texto radicado y las demás versiones difieren en algunos tramos. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 34-35 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-salud-ley-100-art-204-seg",
+      "provisionId": "pl-477-2026-salud-ley-100-art-204",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "31",
+      "heading": "Cotización al régimen contributivo de salud por tramos",
+      "fullText": null,
+      "plainSummary": "Escalona la cotización a salud del trabajador según su ingreso en SMLMV y fija tasas para independientes. El texto radicado y las demás versiones difieren en algunos tramos. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 61-62 (OCR)"
+    }
+  ]
+}

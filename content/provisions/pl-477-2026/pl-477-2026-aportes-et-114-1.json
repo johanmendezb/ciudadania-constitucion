@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-aportes-et-114-1",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "exoneracion-aportes-3-smlmv"
+    ],
+    "label": "Exoneración de aportes de empleadores (ET art. 114-1)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-aportes-et-114-1-rad",
+      "provisionId": "pl-477-2026-aportes-et-114-1",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "20",
+      "heading": "Exoneración y tarifas de aportes de SENA, ICBF y salud",
+      "fullText": null,
+      "plainSummary": "Cambia el umbral y las tarifas de la exoneración de aportes de los empleadores. El texto radicado exoneraba hasta 2 SMLMV; desde la ponencia de primer debate, hasta 3 SMLMV con tarifas marginales sobre el exceso. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 228-230"
+    },
+    {
+      "id": "pl-477-2026-aportes-et-114-1-pon",
+      "provisionId": "pl-477-2026-aportes-et-114-1",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "26",
+      "heading": "Exoneración y tarifas de aportes de SENA, ICBF y salud",
+      "fullText": null,
+      "plainSummary": "Cambia el umbral y las tarifas de la exoneración de aportes de los empleadores. El texto radicado exoneraba hasta 2 SMLMV; desde la ponencia de primer debate, hasta 3 SMLMV con tarifas marginales sobre el exceso. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 451-452"
+    },
+    {
+      "id": "pl-477-2026-aportes-et-114-1-apr",
+      "provisionId": "pl-477-2026-aportes-et-114-1",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "29",
+      "heading": "Exoneración y tarifas de aportes de SENA, ICBF y salud",
+      "fullText": null,
+      "plainSummary": "Cambia el umbral y las tarifas de la exoneración de aportes de los empleadores. El texto radicado exoneraba hasta 2 SMLMV; desde la ponencia de primer debate, hasta 3 SMLMV con tarifas marginales sobre el exceso. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 32-34 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-aportes-et-114-1-seg",
+      "provisionId": "pl-477-2026-aportes-et-114-1",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "29",
+      "heading": "Exoneración y tarifas de aportes de SENA, ICBF y salud",
+      "fullText": null,
+      "plainSummary": "Cambia el umbral y las tarifas de la exoneración de aportes de los empleadores. El texto radicado exoneraba hasta 2 SMLMV; desde la ponencia de primer debate, hasta 3 SMLMV con tarifas marginales sobre el exceso. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 59-60 (OCR)"
+    }
+  ]
+}

@@ -17,7 +17,7 @@ describe("contenido real de content/", () => {
     for (const p of reg.projects.filter((x) => example(x.id))) expect(p.title).toMatch(/^\[EJEMPLO FICTICIO\]/);
     for (const v of reg.versions.filter((x) => example(x.projectId))) expect(v.certainty).toBe("illustrative_example");
     for (const e of reg.events.filter((x) => example(x.projectId))) expect(e.certainty).toBe("illustrative_example");
-    for (const c of reg.claims) expect(c.certainty).toBe("illustrative_example");
+    for (const c of reg.claims.filter((x) => example(x.id))) expect(c.certainty).toBe("illustrative_example");
     for (const s of reg.sources.filter((x) => example(x.id))) expect(s.url).toContain("example.org");
   });
 
@@ -28,9 +28,9 @@ describe("contenido real de content/", () => {
     const pvs = reg.provisionVersions.filter((pv) => provisionIds.has(pv.provisionId));
     const events = reg.events.filter((e) => e.projectId === REAL);
 
-    it("carga proyecto, 25 fuentes, 5 versiones, disposiciones y eventos", () => {
+    it("carga proyecto, al menos 25 fuentes, 5 versiones, disposiciones y eventos", () => {
       expect(project?.editorialStatus).toBe("draft");
-      expect(reg.sources.filter((s) => s.id.startsWith("src-"))).toHaveLength(25);
+      expect(reg.sources.filter((s) => s.id.startsWith("src-")).length).toBeGreaterThanOrEqual(25);
       expect(versions).toHaveLength(5);
       expect(provisionIds.size).toBeGreaterThan(0);
       expect(events.length).toBeGreaterThan(0);

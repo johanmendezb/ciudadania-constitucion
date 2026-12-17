@@ -41,3 +41,16 @@
 ## Protección de datos
 
 25. [Ley 1581 de 2012 — régimen general de protección de datos personales](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981). Confirmar artículos y reglamentación aplicables con asesoría de privacidad antes de publicación.
+
+## Etapa 3 (17-12-2026)
+
+Todas con fecha de consulta 17-12-2026 y registradas en `content/sources`.
+
+26. [Cámara - proyecto radicado con exposición de motivos (PDF, 334 páginas)](https://www.camara.gov.co/wp-content/uploads/2026/11/proyectos-ley/publicaciones/proyecto-36548/P.L.477-2026C-Rescate-Economico.pdf). Fuente oficial, con capa de texto (RAD).
+27. Cámara - texto aprobado en primer debate (PDF escaneado, 152 páginas; URL exacta en `content/sources/src-camara-texto-aprobado-primer-debate-pdf.json`). Fuente oficial leída con OCR (AP1): toda cifra queda pendiente de revisión manual.
+28. [Cámara - ponencia positiva para segundo debate, Plenaria de la Cámara (PDF escaneado, 294 páginas)](https://www.camara.gov.co/wp-content/uploads/2026/12/proyectos-ley/publicaciones/proyecto-36548/Ponencia-Mayoritaria.pdf). Fuente oficial leída con OCR (P2).
+    La ponencia de primer debate (n.º 5) contiene el pliego de modificaciones y el articulado desde la p. 419 (P1).
+29. [Portafolio - Ley de Rescate Fiscal pasa su primer debate (4-12-2026)](https://portafolio.co/economia/gobierno/ley-de-rescate-fiscal-pasa-su-primer-debate-aprueban-sobretasa-a-grandes-empresas-y-revive-impuesto-a-la-cerveza-507713). Prensa; solo para cifras en pesos no verificadas.
+30. Fuentes oficiales para expandir siglas y definir términos del glosario: [Ley 1636 de 2013 (FOSFEC, SENA)](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=53493); [Decreto 1729 de 2008 (FONIÑEZ)](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=30388); [Decreto 1737 de 2015 (FOVIS, SMLMV)](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=62958); [ADRES, quiénes somos](https://www.adres.gov.co/nuestra-entidad/quienes-somos); [Ministerio de Educación, PAE](https://www.mineducacion.gov.co/1780/w3-article-425435.html); [Constitución, arts. 157, 161 y 165 a 168](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125); [Estatuto Tributario, art. 868 (UVT)](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6533); [Ley 789 de 2002 (ICBF, SENA)](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6778).
+31. No agregadas: La República en vivo (no trae estos temas) y Forbes Colombia (solo apareció en resultados de búsqueda, no se abrió: no verificado).
+

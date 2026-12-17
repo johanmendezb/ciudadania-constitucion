@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-renta-et-242-dividendos",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales"
+    ],
+    "label": "Renta de personas naturales: dividendos (ET art. 242)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-renta-et-242-dividendos-pon",
+      "provisionId": "pl-477-2026-renta-et-242-dividendos",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "56",
+      "heading": "Tarifa de dividendos de personas naturales residentes",
+      "fullText": null,
+      "plainSummary": "Propone una tarifa propia para dividendos de personas naturales residentes. No estaba en el texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 474-475 (arts. 56 y 57)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-242-dividendos-apr",
+      "provisionId": "pl-477-2026-renta-et-242-dividendos",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "62",
+      "heading": "Tarifa de dividendos de personas naturales residentes",
+      "fullText": null,
+      "plainSummary": "Propone una tarifa propia para dividendos de personas naturales residentes. No estaba en el texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 55-56 (OCR, arts. 62 y 63)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-242-dividendos-seg",
+      "provisionId": "pl-477-2026-renta-et-242-dividendos",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "61",
+      "heading": "Tarifa de dividendos de personas naturales residentes",
+      "fullText": null,
+      "plainSummary": "Propone una tarifa propia para dividendos de personas naturales residentes. No estaba en el texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 83 (OCR)"
+    }
+  ]
+}

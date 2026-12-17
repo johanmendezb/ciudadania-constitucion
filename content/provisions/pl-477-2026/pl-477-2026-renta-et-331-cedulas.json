@@ -1,0 +1,50 @@
+{
+  "provision": {
+    "id": "pl-477-2026-renta-et-331-cedulas",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales"
+    ],
+    "label": "Renta de personas naturales: cédulas (ET art. 331)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-renta-et-331-cedulas-pon",
+      "provisionId": "pl-477-2026-renta-et-331-cedulas",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "57",
+      "heading": "Dividendos fuera de la tabla general",
+      "fullText": null,
+      "plainSummary": "Saca los dividendos de la tabla general. No estaba en el texto radicado. El número 62 en la ponencia de segundo debate no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 474-475 (arts. 56 y 57)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-331-cedulas-apr",
+      "provisionId": "pl-477-2026-renta-et-331-cedulas",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "63",
+      "heading": "Dividendos fuera de la tabla general",
+      "fullText": null,
+      "plainSummary": "Saca los dividendos de la tabla general. No estaba en el texto radicado. El número 62 en la ponencia de segundo debate no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 55-56 (OCR, arts. 62 y 63)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-331-cedulas-seg",
+      "provisionId": "pl-477-2026-renta-et-331-cedulas",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "62",
+      "heading": "Dividendos fuera de la tabla general",
+      "fullText": null,
+      "plainSummary": "Saca los dividendos de la tabla general. No estaba en el texto radicado. El número 62 en la ponencia de segundo debate no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

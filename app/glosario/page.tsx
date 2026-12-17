@@ -16,8 +16,8 @@ export default function GlossaryPage() {
     <>
       <h1 className="text-2xl font-bold">Glosario</h1>
       <p>
-        Términos usados en las fichas, explicados solo con lo que dicen los documentos del proyecto. Las siglas aparecen
-        sin expandir porque esos documentos no las expanden.
+        Términos usados en las fichas, explicados con lo que dicen los documentos del proyecto y, cuando hay fuente oficial,
+        con enlace a ella. Un término sin fuente aparece al final como omitido.
       </p>
       <dl className="space-y-4">
         {defined.map((e) => (

@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-renta-et-592-declarantes",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales"
+    ],
+    "label": "Renta de personas naturales: obligación de declarar (ET art. 592 num. 1)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-renta-et-592-declarantes-pon",
+      "provisionId": "pl-477-2026-renta-et-592-declarantes",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "60",
+      "heading": "Personas naturales no obligadas a declarar",
+      "fullText": null,
+      "plainSummary": "Fija los umbrales de quienes no están obligados a declarar renta. Es norma nueva respecto del texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 476-477"
+    },
+    {
+      "id": "pl-477-2026-renta-et-592-declarantes-apr",
+      "provisionId": "pl-477-2026-renta-et-592-declarantes",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "66",
+      "heading": "Personas naturales no obligadas a declarar",
+      "fullText": null,
+      "plainSummary": "Fija los umbrales de quienes no están obligados a declarar renta. Es norma nueva respecto del texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 57 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-592-declarantes-seg",
+      "provisionId": "pl-477-2026-renta-et-592-declarantes",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "65",
+      "heading": "Personas naturales no obligadas a declarar",
+      "fullText": null,
+      "plainSummary": "Fija los umbrales de quienes no están obligados a declarar renta. Es norma nueva respecto del texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 85 (OCR)"
+    }
+  ]
+}

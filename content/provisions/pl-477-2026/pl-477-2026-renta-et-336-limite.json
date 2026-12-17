@@ -1,0 +1,63 @@
+{
+  "provision": {
+    "id": "pl-477-2026-renta-et-336-limite",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales"
+    ],
+    "label": "Renta de personas naturales: límite de rentas exentas y deducciones (ET art. 336 num. 3)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-renta-et-336-limite-rad",
+      "provisionId": "pl-477-2026-renta-et-336-limite",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "49",
+      "heading": "Límite conjunto de rentas exentas y deducciones",
+      "fullText": null,
+      "plainSummary": "Propone un límite conjunto de rentas exentas y deducciones. El número 63 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 259"
+    },
+    {
+      "id": "pl-477-2026-renta-et-336-limite-pon",
+      "provisionId": "pl-477-2026-renta-et-336-limite",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "58",
+      "heading": "Límite conjunto de rentas exentas y deducciones",
+      "fullText": null,
+      "plainSummary": "Propone un límite conjunto de rentas exentas y deducciones. El número 63 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 475"
+    },
+    {
+      "id": "pl-477-2026-renta-et-336-limite-apr",
+      "provisionId": "pl-477-2026-renta-et-336-limite",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "64",
+      "heading": "Límite conjunto de rentas exentas y deducciones",
+      "fullText": null,
+      "plainSummary": "Propone un límite conjunto de rentas exentas y deducciones. El número 63 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 56 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-336-limite-seg",
+      "provisionId": "pl-477-2026-renta-et-336-limite",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "63",
+      "heading": "Límite conjunto de rentas exentas y deducciones",
+      "fullText": null,
+      "plainSummary": "Propone un límite conjunto de rentas exentas y deducciones. El número 63 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

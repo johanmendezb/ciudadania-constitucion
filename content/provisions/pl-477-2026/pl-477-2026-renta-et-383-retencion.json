@@ -1,0 +1,63 @@
+{
+  "provision": {
+    "id": "pl-477-2026-renta-et-383-retencion",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales"
+    ],
+    "label": "Renta de personas naturales: retención en la fuente laboral (ET art. 383)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-renta-et-383-retencion-rad",
+      "provisionId": "pl-477-2026-renta-et-383-retencion",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "50",
+      "heading": "Retención en la fuente por rentas de trabajo",
+      "fullText": null,
+      "plainSummary": "Propone una tabla de retención en la fuente laboral. El número 64 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 259-260"
+    },
+    {
+      "id": "pl-477-2026-renta-et-383-retencion-pon",
+      "provisionId": "pl-477-2026-renta-et-383-retencion",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "59",
+      "heading": "Retención en la fuente por rentas de trabajo",
+      "fullText": null,
+      "plainSummary": "Propone una tabla de retención en la fuente laboral. El número 64 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 475-476"
+    },
+    {
+      "id": "pl-477-2026-renta-et-383-retencion-apr",
+      "provisionId": "pl-477-2026-renta-et-383-retencion",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "65",
+      "heading": "Retención en la fuente por rentas de trabajo",
+      "fullText": null,
+      "plainSummary": "Propone una tabla de retención en la fuente laboral. El número 64 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 57 (OCR, tabla parcialmente ilegible)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-383-retencion-seg",
+      "provisionId": "pl-477-2026-renta-et-383-retencion",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "64",
+      "heading": "Retención en la fuente por rentas de trabajo",
+      "fullText": null,
+      "plainSummary": "Propone una tabla de retención en la fuente laboral. El número 64 en la ponencia de segundo debate se tomó del mapa de ANIF y de la secuencia leída, no se leyó directamente. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

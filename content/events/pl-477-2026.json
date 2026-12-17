@@ -139,5 +139,185 @@
       "src-lasillavacia-plenarias-20261217"
     ],
     "discrepancyNote": "La Silla Vacía reporta que el medio punto de ADRES fue eliminado en la Cámara por 133-0 (y también cayó en el Senado); Infobae reporta cuatro artículos eliminados en Cámara (18, 19, 20 y 27). La fecha 2026-12-17 es la del seguimiento periodístico; la fecha exacta de la votación no consta en los documentos. No publicar un conteo de eliminaciones de Cámara sin conciliar actas y proposiciones votadas."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-renta-et-241-tabla",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-renta-et-241-tabla",
+    "provisionVersionId": "pl-477-2026-renta-et-241-tabla-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-renta-et-206-num-10",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-renta-et-206-num-10",
+    "provisionVersionId": "pl-477-2026-renta-et-206-num-10-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-renta-et-242-dividendos",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-renta-et-242-dividendos",
+    "provisionVersionId": "pl-477-2026-renta-et-242-dividendos-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-renta-et-331-cedulas",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-renta-et-331-cedulas",
+    "provisionVersionId": "pl-477-2026-renta-et-331-cedulas-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-renta-et-336-limite",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-renta-et-336-limite",
+    "provisionVersionId": "pl-477-2026-renta-et-336-limite-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-renta-et-383-retencion",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-renta-et-383-retencion",
+    "provisionVersionId": "pl-477-2026-renta-et-383-retencion-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-renta-et-592-declarantes",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-renta-et-592-declarantes",
+    "provisionVersionId": "pl-477-2026-renta-et-592-declarantes-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-derogatorias-et-243-et-336",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-derogatorias-et-243-et-336",
+    "provisionVersionId": "pl-477-2026-derogatorias-et-243-et-336-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-aportes-et-114-1",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-aportes-et-114-1",
+    "provisionVersionId": "pl-477-2026-aportes-et-114-1-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-aportes-piso-sena-icbf",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-aportes-piso-sena-icbf",
+    "provisionVersionId": "pl-477-2026-aportes-piso-sena-icbf-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-salud-ley-100-art-204",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-salud-ley-100-art-204",
+    "provisionVersionId": "pl-477-2026-salud-ley-100-art-204-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
+  },
+  {
+    "id": "pl-477-2026-ev-pd-sobretasa-et-240",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-sobretasa-et-240",
+    "provisionVersionId": "pl-477-2026-sobretasa-et-240-apr",
+    "date": "2026-12-03",
+    "endDate": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "official_record",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "discrepancyNote": "El texto aprobado en primer debate lo publica la Cámara con esta disposición incluida (portada, p. 1). No se consultó acta ni votación nominal de esta disposición."
   }
 ]

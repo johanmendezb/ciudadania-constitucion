@@ -1,0 +1,880 @@
+[
+  {
+    "id": "c-renta-tabla-241",
+    "text": "La tabla propuesta del ET 241 tiene estos tramos: 0% hasta 720 UVT; 9% entre 720 y 1.090 UVT; 19% hasta 1.700; 28% hasta 4.100; 33% hasta 8.670; 39% desde 8.670 UVT.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-renta-et-241-tabla-rad",
+      "pl-477-2026-renta-et-241-tabla-pon",
+      "pl-477-2026-renta-et-241-tabla-apr",
+      "pl-477-2026-renta-et-241-tabla-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-exenta-25",
+    "text": "La renta exenta laboral propuesta es del 25%, con tope anual de 630 UVT (ET 206 num. 10); la ponencia de primer debate dice \"limitado anualmente a seiscientas treinta (630) UVT\".",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-renta-et-206-num-10-rad",
+      "pl-477-2026-renta-et-206-num-10-pon",
+      "pl-477-2026-renta-et-206-num-10-apr",
+      "pl-477-2026-renta-et-206-num-10-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-limite-336",
+    "text": "El límite conjunto propuesto de rentas exentas y deducciones es el 40% del resultado, con un máximo de 1.180 UVT anuales (ET 336 num. 3).",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-renta-et-336-limite-rad",
+      "pl-477-2026-renta-et-336-limite-pon",
+      "pl-477-2026-renta-et-336-limite-apr"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-retencion-383",
+    "text": "La tabla propuesta de retención en la fuente laboral (ET 383) empieza en 65 UVT: 0% hasta 65; 9% hasta 95; 19% hasta 150; 28% hasta 360; 33% hasta 640; 39% desde 640 UVT.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-renta-et-383-retencion-rad",
+      "pl-477-2026-renta-et-383-retencion-pon",
+      "pl-477-2026-renta-et-383-retencion-apr"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-declarar-592",
+    "text": "La obligación de declarar (ET 592 num. 1) no aplicaría a quien tenga ingresos brutos inferiores a 1.040 UVT, renta líquida gravable sometida a la tabla del ET 241 no mayor de 720 UVT y patrimonio bruto no mayor de 4.500 UVT; es norma nueva respecto del texto radicado.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-renta-et-592-declarantes-pon",
+      "pl-477-2026-renta-et-592-declarantes-apr",
+      "pl-477-2026-renta-et-592-declarantes-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-dividendos-242",
+    "text": "Para dividendos de personas naturales residentes se propone una tarifa propia: 0% hasta 300 UVT y 10% sobre el exceso (ET 242); el ET 331 saca los dividendos de la tabla general.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-renta-et-242-dividendos-pon",
+      "pl-477-2026-renta-et-242-dividendos-apr",
+      "pl-477-2026-renta-et-242-dividendos-seg",
+      "pl-477-2026-renta-et-331-cedulas-pon",
+      "pl-477-2026-renta-et-331-cedulas-apr",
+      "pl-477-2026-renta-et-331-cedulas-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-derog-254-1",
+    "text": "La ponencia de segundo debate deroga \"a partir del año gravable 2027, el artículo 254-1 del Estatuto Tributario\" (art. 161 num. 12, p. 194, leído por OCR); no se localizó por número en la ponencia de primer debate ni en el texto aprobado en primer debate.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-derogatoria-et-254-1-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-pensiones",
+    "text": "El informe de ponencia de primer debate narra el acuerdo \"Acordamos no gravar ninguna pensión en esta ley\" (p. 18-19); es una narración de los ponentes, y qué significa en el articulado está pendiente de verificación.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-vigente-241",
+    "text": "El radicado describe que la renta por encima de 8.670 UVT \"hoy tributa a tarifas marginales de 35% y 37%\" (35% entre 8.670 y 18.970 UVT y 37% entre 18.970 y 31.000 UVT) y que la tarifa marginal de 0% llega \"hasta 1.090 UVT\" (exposición de motivos, p. 104-105). Es la descripción del Gobierno, no el texto vigente del ET 241.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-vigente-206-336",
+    "text": "El radicado describe un tope vigente de 790 UVT para la renta exenta laboral (ET 206 num. 10) y un límite vigente de 1.340 UVT para rentas exentas y deducciones (ET 336) (p. 104 y 110-112). Es la descripción del Gobierno, no el texto vigente.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-dependientes-72",
+    "text": "El radicado propone suprimir la deducción adicional de 72 UVT por dependiente (Ley 2277 de 2022) (p. 102-103); ANIF la lista como parte del radicado y de la ponencia. La derogatoria concreta no se localizó por número de artículo.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-prensa-tramo",
+    "text": "La prensa (La Silla Vacía, 17-12; Portafolio, 4-12) reporta que el nuevo tramo afecta a quien gana \"desde unos $5,5 millones al mes\"; el radicado habla de \"cerca de $5 millones\" (p. 110). Las dos cifras no coinciden y el conflicto no está resuelto.",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-portafolio-primer-debate-20261204",
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-lasilla-pendiente",
+    "text": "La Silla Vacía (17-12) titula \"Nuevo tramo de renta para personas naturales: pendiente en ambas cámaras\" y asocia un recaudo cercano a $7,2 billones. Sin acta oficial.",
+    "claimType": "fact",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-infobae",
+    "text": "Infobae (17-12) no lista ninguno de estos artículos entre los 33 aprobados ni entre los 13 retirados del Senado; es consistente con que estén pendientes, pero no lo prueba.",
+    "claimType": "fact",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-anif-igual",
+    "text": "ANIF (corte 15-12) califica la tarjeta de renta de personas naturales como igual entre el radicado, la ponencia, el texto aprobado y la ponencia de segundo debate.",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-renta-anif-338",
+    "text": "ANIF recuerda que los cambios en impuestos de período rigen desde el período siguiente (art. 338 de la Constitución) y que para el año 2027 la ley debería estar sancionada y publicada antes del 1 de enero de 2027. Es lectura de ANIF, pendiente de revisión jurídica; no se debe inferir efecto retroactivo.",
+    "claimType": "interpretation",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-rad-art20",
+    "text": "El texto radicado (art. 20) exoneraba por completo SENA, ICBF y cotización de salud solo para trabajadores de hasta 2 SMLMV; entre 2 y 3 SMLMV, SENA 1%, ICBF 1% y salud 4%; por encima de 3 SMLMV \"no se aplicará exoneración alguna\"; las personas naturales con 2 a 5 trabajadores quedaban exoneradas.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-aportes-et-114-1-rad"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-p1-art26",
+    "text": "La ponencia de primer debate (art. 26) propone exoneración total hasta 3 SMLMV; por encima, el empleador paga \"únicamente sobre el exceso\" de 3 SMLMV con tarifas marginales de salud 15%, ICBF 6% y SENA 4%; personas naturales con 2 a 5 trabajadores exoneradas, y con menos de 2 o más de 5, sin exoneración.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-aportes-et-114-1-pon"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-ap1-p2-igual",
+    "text": "El texto aprobado en primer debate (art. 29) y la ponencia de segundo debate (art. 29) repiten el contenido del art. 26 de la ponencia de primer debate: exoneración hasta 3 SMLMV y tarifas marginales de 15% salud, 6% ICBF y 4% SENA sobre el exceso.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-aportes-et-114-1-apr",
+      "pl-477-2026-aportes-et-114-1-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-par4-ley100",
+    "text": "En el radicado y en la ponencia de primer debate, el par. 4 del art. 204 de la Ley 100 fijaba 4% de salud para trabajadores de más de 2 y hasta 3 SMLMV. En el texto aprobado en primer debate (art. 31) y en la ponencia de segundo debate (art. 31) ese 4% desaparece: el par. 4 queda con exoneración hasta 3 SMLMV y cotización sobre el exceso a la tarifa marginal del literal a) del ET 114-1 (15%). ANIF coincide.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf",
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-rad",
+      "pl-477-2026-salud-ley-100-art-204-pon",
+      "pl-477-2026-salud-ley-100-art-204-apr",
+      "pl-477-2026-salud-ley-100-art-204-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-fecha-2027",
+    "text": "La ponencia de primer debate (art. 26) y el texto aprobado en primer debate (art. 29) dicen \"A partir del 1 de enero de 2027\"; la fecha queda condicionada a sanción y publicación previas.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-aportes-et-114-1-pon",
+      "pl-477-2026-aportes-et-114-1-apr"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-vigente-10",
+    "text": "El radicado (exposición de motivos, p. 49-50) y ANIF describen un régimen actual en el que la exoneración llega hasta 10 SMLMV; el texto vigente del ET 114-1 no se consultó en una fuente primaria independiente.",
+    "claimType": "interpretation",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-rtesp",
+    "text": "La ponencia de primer debate (p. 452, par. 2) dice que a las entidades del régimen tributario especial (arts. 19 y 19-4 y cajas del art. 19-2 del ET) no les aplica la exoneración de SENA e ICBF.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-aportes-et-114-1-pon"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-art30",
+    "text": "Los arts. 30 del texto aprobado en primer debate y de la ponencia de segundo debate fijan un piso de recursos de SENA e ICBF: la suma de recursos propios y aporte de la Nación no sería menor a la de 2026, ajustada por la variación del índice de precios al consumidor (IPC) más 2 puntos.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-aportes-piso-sena-icbf-apr",
+      "pl-477-2026-aportes-piso-sena-icbf-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-reunion-14-12",
+    "text": "La ponencia de segundo debate (p. 6) recoge que el 14 de diciembre los ponentes, reunidos con el Ministerio de Hacienda, mencionaron entre las propuestas que podrían avalarse \"Aportes a salud del empleado con una exención hasta los 3SMLMV y tarifas marginales\". Es una propuesta de reunión, no texto incorporado al articulado.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-lasilla",
+    "text": "La Silla Vacía (17-12) reporta que la Cámara \"no alcanzó a votar\" el artículo que \"exonera de aportes de nómina hasta 3 salarios mínimos\". Infobae no incluye el art. 29 ni el 31 entre los artículos de la Cámara aprobados el 16-12.",
+    "claimType": "fact",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-infobae-plenarias-20261217"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-anif-igual",
+    "text": "ANIF (corte 15-12) señala que la ponencia de segundo debate no cambia este tema frente al texto aprobado en primer debate; la lectura de las pp. 59-62 de la ponencia de segundo debate (OCR) coincide.",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-apor-recaudo",
+    "text": "La Silla Vacía suma exoneración y cotización por tramos en \"unos $12,4 billones\" (cálculo preliminar). ANIF cita +0,56% del PIB en 2027 y +0,41% en 2028 para el pilar de exoneración y dice que el Gobierno estimaba $12,0 billones en 2027 para ese pilar; son cifras del texto radicado o de la negociación, no del texto de la ponencia de segundo debate.",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-rad-tabla",
+    "text": "La tabla del texto radicado (art. 21) para el trabajador dependiente, con empleador en 8,5%: hasta 1 SMLMV, 4%; más de 1 a 2, 4%; más de 2 a 4, 5,5%; más de 4 a 5, 6%; más de 5 a 10, 6,5%; más de 10 a 15, 7%; más de 15 a 20, 7,5%; más de 20 a 25, 8%.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-rad"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-p1-tabla",
+    "text": "La tabla de la ponencia de primer debate (art. 27), del texto aprobado en primer debate (art. 31) y de la ponencia de segundo debate (art. 31) para el trabajador dependiente: hasta 1 SMLMV, 4%; más de 1 a 2, 4%; más de 2 a 3, 4,5%; más de 3 a 4, 5%; más de 4 a 5, 6%; más de 5 a 10, 7%; más de 10 a 15, 8%; más de 15 a 20, 8,5%; más de 20 a 25, 9%.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-pon",
+      "pl-477-2026-salud-ley-100-art-204-apr",
+      "pl-477-2026-salud-ley-100-art-204-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-empleador",
+    "text": "La cotización a cargo del empleador se mantiene en 8,5%: la ponencia de primer debate (p. 453) trae \"del 8.5%\". En el texto aprobado en primer debate y en la ponencia de segundo debate el inicio del artículo no se leyó completo por OCR.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-pon"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-indep",
+    "text": "Para independientes, la tasa sobre su IBC propuesta es 12,5% hasta 2 SMLMV; 13% de 2 a 4; 13,5% de 4 a 5; 14% de 5 a 10; 14,5% de 10 a 15; 15% de 15 a 20; 15,5% de 20 a 25; igual en el radicado, la ponencia de primer debate, el texto aprobado y la ponencia de segundo debate.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-rad",
+      "pl-477-2026-salud-ley-100-art-204-pon",
+      "pl-477-2026-salud-ley-100-art-204-apr",
+      "pl-477-2026-salud-ley-100-art-204-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-ibc",
+    "text": "La ponencia de primer debate (p. 453) y el texto aprobado en primer debate (p. 34) dicen que la tabla de independientes se aplica \"con su Ingreso Base de Cotización (IBC), calculado conforme a las disposiciones legales vigentes\".",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-pon",
+      "pl-477-2026-salud-ley-100-art-204-apr"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-especiales",
+    "text": "Para regímenes especiales y de excepción, el aporte a cargo del empleador \"se mantendrá en el 1,5%\" y el de los trabajadores se incrementa en 1,5 puntos para IBC mayor a 2 y hasta 3 SMLMV y en 2,5 puntos para IBC mayor a 3 SMLMV.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-rad",
+      "pl-477-2026-salud-ley-100-art-204-pon",
+      "pl-477-2026-salud-ley-100-art-204-apr"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-vigente-rad",
+    "text": "El radicado describe el régimen actual: el trabajador dependiente aporta 4% de su salario y el empleador 8,5%; el independiente cubre la totalidad (12,5%) sobre un IBC equivalente al 40% de sus ingresos (exposición de motivos, p. 56). Es la descripción del Gobierno, no el texto vigente del art. 204.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-75",
+    "text": "El radicado afirma que \"el incremento en las tasas de cotización no aplica a los trabajadores con ingresos iguales o inferiores a 2 SMLMV\" y que esos trabajadores representan el 75,2% de los asalariados (p. 56).",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-p1-ibc40",
+    "text": "La ponencia de primer debate (p. 19) registra la aclaración del Gobierno de que el IBC es el 40% del ingreso, \"de modo que solo pagarían más quienes ganen más de 5 SMLMV, lo que se precisará en el articulado\". No se verificó que el articulado final lo precise.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-vigencia",
+    "text": "La ponencia de primer debate (art. 27) dice \"a partir del primero (1°) de enero del año 2027\"; la fecha queda condicionada a que la ley esté sancionada.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-salud-ley-100-art-204-pon"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-lasilla",
+    "text": "La Silla Vacía (17-12) dice que la Cámara \"no alcanzó a votar\" la cotización a salud por tramos; no hay estado reportado para el Senado y este artículo no figura entre los aprobados ni los retirados que reporta Infobae.",
+    "claimType": "fact",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217",
+      "src-infobae-plenarias-20261217"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-anif",
+    "text": "ANIF (corte 15-12) dice que las tablas de trabajadores e independientes \"quedaron iguales (art. 31)\" entre la ponencia de primer debate y el texto aprobado, y que la ponencia de segundo debate no cambia.",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-actualicese",
+    "text": "Actualícese (15-12) describe que la ponencia propone \"porcentajes progresivos según el nivel de ingresos medido en salarios mínimos\" y, para independientes, \"de 12,5 % a 15,5 %\".",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-actualicese-ponencia-segundo-debate-20261215"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sal-recaudo",
+    "text": "La ponencia de primer debate (p. 19) cita \"recaudo cercano a $4,8 billones por empleados y $0,2 billones por independientes\" para la propuesta del Gobierno con tarifas \"desde el 4 % hasta el 8 %\"; es el texto del radicado, no el de las ponencias. ANIF: +0,27% del PIB en 2027 (radicado).",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-par8",
+    "text": "El par. 8 que se agrega al ET 240 dispone que los contribuyentes \"deberán adicionar cinco (5) puntos porcentuales a la tarifa del impuesto sobre la renta que les resulte aplicable durante los periodos gravables 2027, 2028, 2029 y 2030\"; solo aplica a quienes tengan \"una renta líquida gravable igual o superior a treinta y ocho mil (38.000) UVT\"; no aplica a quienes ya estén sujetos a las sobretasas de los pars. 2 y 3; anticipo del 100% en dos cuotas.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-pon",
+      "pl-477-2026-sobretasa-et-240-apr",
+      "pl-477-2026-sobretasa-et-240-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-no-rad",
+    "text": "El texto radicado (art. 57, p. 266-268) no contiene la sobretasa de 5 puntos del par. 8; en su lugar bajaba la tarifa general. ANIF coincide.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-rad"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-general-35",
+    "text": "La ponencia de primer debate, el texto aprobado y la ponencia de segundo debate no modifican el inciso 1 del ET 240 (tarifa general): modifican solo los pars. 2 y 6 y agregan el 8. El radicado dice que la tarifa general estatutaria es de 35% (p. 128).",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf",
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-pon",
+      "pl-477-2026-sobretasa-et-240-apr",
+      "pl-477-2026-sobretasa-et-240-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-40-anif",
+    "text": "Según ANIF, 35% más 5 puntos da 40% para quienes superen el umbral. Es una interpretación de fuente secundaria.",
+    "claimType": "interpretation",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-par2",
+    "text": "El par. 2 del ET 240 dispone que instituciones financieras, aseguradoras y reaseguradoras, comisionistas de bolsa y agropecuarias, bolsas de bienes y productos agropecuarios y proveedores de infraestructura del mercado de valores liquiden \"cinco (5) puntos adicionales ... durante los periodos gravables 2027, 2028, 2029 y 2030, siendo en total la tarifa del cuarenta por ciento (40%)\", solo con renta gravable de 120.000 UVT o más; anticipo del 100%.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-pon",
+      "pl-477-2026-sobretasa-et-240-apr",
+      "pl-477-2026-sobretasa-et-240-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-rad-par2",
+    "text": "El texto radicado mantenía los mismos 5 puntos hasta 2030 pero sobre una tarifa general reducida: \"tarifa del treinta y ocho por ciento (38%) para el año 2027 y del treinta y seis por ciento (36%) para los años 2028, 2029 y 2030\" (art. 57, p. 267).",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-rad"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-rad-vigente",
+    "text": "El radicado explica que la sobretasa de cinco puntos del par. 2 ya existe y \"dejaría de aplicarse bajo la legislación actual\" en 2028 a 2030, y que hoy tres de los cinco puntos se destinan a la Red Vial Terciaria (p. 125). Es la descripción del Gobierno, no el texto vigente.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-rebaja",
+    "text": "El texto radicado (art. 57, p. 267) proponía una tarifa general \"del treinta y tres por ciento (33%) para el año gravable 2027 y del treinta y uno por ciento (31%) a partir del año gravable 2028\".",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-rad"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-rebaja-elim",
+    "text": "Esa rebaja de tarifa general no figura en la ponencia de primer debate, el texto aprobado ni la ponencia de segundo debate. ANIF la marca como eliminada, con la nota \"18 nov: MinHacienda anunció que no habría rebaja\".",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf",
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-pon",
+      "pl-477-2026-sobretasa-et-240-apr",
+      "pl-477-2026-sobretasa-et-240-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-derog-243",
+    "text": "El texto aprobado (art. 161 num. 1, p. 150) y la ponencia de segundo debate (art. 161 num. 1, p. 193) derogan \"el artículo 243 del Estatuto Tributario\" y el inciso 2 del numeral 3 del art. 336; en la ponencia de primer debate es el art. 152 num. 1 (p. 576). El radicado lo explica como eliminación de \"la renta de destinación específica asociada al impuesto de renta de las personas jurídicas, prevista en el artículo 243\" (p. 50).",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf",
+      "src-camara-radicado-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-derogatorias-et-243-et-336-pon",
+      "pl-477-2026-derogatorias-et-243-et-336-apr",
+      "pl-477-2026-derogatorias-et-243-et-336-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-vial-p2",
+    "text": "En la ponencia de segundo debate (art. 79, p. 99, OCR) aparece el texto \"un (1) punto del recaudo ... se destinará a la financiación de vías de la Red Vial Secundaria y Terciaria\", a continuación del anticipo del par. 2; en el texto aprobado (p. 65) el OCR solo deja ver el final de esa frase; no está en la ponencia de primer debate.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-primer-debate-pdf",
+      "src-camara-texto-aprobado-primer-debate-pdf",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [
+      "pl-477-2026-sobretasa-et-240-pon",
+      "pl-477-2026-sobretasa-et-240-apr",
+      "pl-477-2026-sobretasa-et-240-seg"
+    ],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-vial-anif",
+    "text": "ANIF atribuye el punto de recaudo para vías a la sobretasa de 5 puntos de grandes empresas, mientras que por su ubicación en la ponencia de segundo debate parece pertenecer al par. 2. El conflicto entre ANIF y la lectura directa no está resuelto.",
+    "claimType": "interpretation",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-umbral-pesos",
+    "text": "La prensa (Portafolio, 4-12) describe el umbral como \"empresas con utilidades superiores a $2.000 millones\" y la ponencia de segundo debate (p. 4) recoge a un representante hablando de \"$2.000 millones de renta líquida gravable\"; el texto oficial leído usa 38.000 UVT. La cifra en pesos es una aproximación periodística no verificada.",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-portafolio-primer-debate-20261204",
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-lasilla",
+    "text": "La Silla Vacía (17-12) describe la sobretasa como \"pendiente en ambas cámaras\", con recaudo cercano a $9,1 billones y como \"la línea roja más clara del Centro Democrático\". Sin votación nominal oficial verificada.",
+    "claimType": "fact",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-reunion-14-12",
+    "text": "La ponencia de segundo debate (p. 6) recoge que el 14 de diciembre ponentes y Gobierno mencionaron, entre las propuestas que podrían avalarse, una \"aclaración sobre la sobretasa de renta empresas\" para asegurar que, aunque no apliquen las sobretasas sectoriales, esas empresas paguen la sobretasa de renta del proyecto. El par. 8 de la ponencia de segundo debate (p. 101-102) no contiene todavía esa aclaración.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-osorio",
+    "text": "La ponencia de segundo debate (p. 4) recoge una ponencia alternativa de la bancada de Osorio que propone una sobretasa financiera \"de 8%\" indefinida; es una propuesta alternativa, no el texto del proyecto.",
+    "claimType": "fact",
+    "certainty": "official_text",
+    "sourceIds": [
+      "src-camara-ponencia-segundo-debate-pdf"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-vigencia",
+    "text": "ANIF lee que la vigencia sería de los años gravables 2027 a 2030, sujeta a que la ley esté sancionada y publicada antes del 1 de enero de 2027 (art. 338 de la Constitución). Interpretación por revisar.",
+    "claimType": "interpretation",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "c-sob-10000",
+    "text": "ANIF recoge un anuncio del 30 de noviembre sobre las \"10.000 empresas más grandes\"; no se verificó cuántas empresas superan el umbral.",
+    "claimType": "fact",
+    "certainty": "secondary_analysis",
+    "sourceIds": [
+      "src-anif-comparador"
+    ],
+    "provisionVersionIds": [],
+    "lastVerifiedAt": "2026-12-17",
+    "editorialStatus": "draft"
+  }
+]

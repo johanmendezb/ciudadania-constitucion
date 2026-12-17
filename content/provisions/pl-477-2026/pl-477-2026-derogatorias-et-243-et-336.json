@@ -1,0 +1,52 @@
+{
+  "provision": {
+    "id": "pl-477-2026-derogatorias-et-243-et-336",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales",
+      "sobretasa-de-renta"
+    ],
+    "label": "Derogatoria del ET art. 243 y del inciso 2 del num. 3 del ET art. 336"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-derogatorias-et-243-et-336-pon",
+      "provisionId": "pl-477-2026-derogatorias-et-243-et-336",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "152 num. 1",
+      "heading": "Derogatorias (numeral 1)",
+      "fullText": null,
+      "plainSummary": "Deroga el art. 243 del Estatuto Tributario y el inciso 2 del numeral 3 del art. 336. En el texto radicado la ubicación de esta derogatoria no está verificada. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 576"
+    },
+    {
+      "id": "pl-477-2026-derogatorias-et-243-et-336-apr",
+      "provisionId": "pl-477-2026-derogatorias-et-243-et-336",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "161 num. 1",
+      "heading": "Derogatorias (numeral 1)",
+      "fullText": null,
+      "plainSummary": "Deroga el art. 243 del Estatuto Tributario y el inciso 2 del numeral 3 del art. 336. En el texto radicado la ubicación de esta derogatoria no está verificada. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 150 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-derogatorias-et-243-et-336-seg",
+      "provisionId": "pl-477-2026-derogatorias-et-243-et-336",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "161 num. 1",
+      "heading": "Derogatorias (numeral 1)",
+      "fullText": null,
+      "plainSummary": "Deroga el art. 243 del Estatuto Tributario y el inciso 2 del numeral 3 del art. 336. En el texto radicado la ubicación de esta derogatoria no está verificada. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 193 (OCR)"
+    }
+  ]
+}

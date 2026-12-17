@@ -1,0 +1,37 @@
+{
+  "provision": {
+    "id": "pl-477-2026-aportes-piso-sena-icbf",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "exoneracion-aportes-3-smlmv"
+    ],
+    "label": "Piso de recursos de SENA e ICBF"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-aportes-piso-sena-icbf-apr",
+      "provisionId": "pl-477-2026-aportes-piso-sena-icbf",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "30",
+      "heading": "Piso de recursos de SENA e ICBF",
+      "fullText": null,
+      "plainSummary": "Fija un piso de recursos para SENA e ICBF. Es nuevo en el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 34 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-aportes-piso-sena-icbf-seg",
+      "provisionId": "pl-477-2026-aportes-piso-sena-icbf",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "30",
+      "heading": "Piso de recursos de SENA e ICBF",
+      "fullText": null,
+      "plainSummary": "Fija un piso de recursos para SENA e ICBF. Es nuevo en el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

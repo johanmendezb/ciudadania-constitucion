@@ -19,6 +19,16 @@ function EjemploIlustrativo({ children }: { children?: ReactNode }) {
   );
 }
 
+/** Lo que la investigacion no pudo verificar: visible, nunca mezclado con el texto principal. */
+function PendienteVerificacion({ children }: { children?: ReactNode }) {
+  return (
+    <div className="space-y-2 rounded border-2 border-amber-700 bg-amber-50 p-4">
+      <p className="font-semibold">Pendiente de verificación</p>
+      {children}
+    </div>
+  );
+}
+
 /** Estado siempre derivado de los eventos: quien, cuando, que falta. Nunca escrito a mano. */
 function EstadoDerivadoFor({ topic }: { topic: Topic }) {
   const events = getRegistry().events.filter((e) => e.projectId === topic.projectId);
@@ -108,6 +118,7 @@ export function topicComponents(topic: Topic) {
     p: (props: ComponentPropsWithoutRef<"p">) => <p className="my-2" {...props} />,
     ul: (props: ComponentPropsWithoutRef<"ul">) => <ul className="list-disc space-y-1 pl-6" {...props} />,
     EjemploIlustrativo,
+    PendienteVerificacion,
     EstadoDerivado: () => <EstadoDerivadoFor topic={topic} />,
     TextoOficial: () => <TextoOficialFor topic={topic} />,
     FuentesTema: () => <FuentesTemaFor topic={topic} />,

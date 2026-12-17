@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-renta-et-241-tabla",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales"
+    ],
+    "label": "Renta de personas naturales: tabla de tarifas (ET art. 241)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-renta-et-241-tabla-rad",
+      "provisionId": "pl-477-2026-renta-et-241-tabla",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "48",
+      "heading": "Tabla de tarifas del impuesto de renta de personas naturales",
+      "fullText": null,
+      "plainSummary": "Propone la tabla de tarifas del art. 241 del Estatuto Tributario para personas naturales. Contenido sustancial igual en las cuatro versiones, según la investigación. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 258-259"
+    },
+    {
+      "id": "pl-477-2026-renta-et-241-tabla-pon",
+      "provisionId": "pl-477-2026-renta-et-241-tabla",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "55",
+      "heading": "Tabla de tarifas del impuesto de renta de personas naturales",
+      "fullText": null,
+      "plainSummary": "Propone la tabla de tarifas del art. 241 del Estatuto Tributario para personas naturales. Contenido sustancial igual en las cuatro versiones, según la investigación. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 474"
+    },
+    {
+      "id": "pl-477-2026-renta-et-241-tabla-apr",
+      "provisionId": "pl-477-2026-renta-et-241-tabla",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "61",
+      "heading": "Tabla de tarifas del impuesto de renta de personas naturales",
+      "fullText": null,
+      "plainSummary": "Propone la tabla de tarifas del art. 241 del Estatuto Tributario para personas naturales. Contenido sustancial igual en las cuatro versiones, según la investigación. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 54-55 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-renta-et-241-tabla-seg",
+      "provisionId": "pl-477-2026-renta-et-241-tabla",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "60",
+      "heading": "Tabla de tarifas del impuesto de renta de personas naturales",
+      "fullText": null,
+      "plainSummary": "Propone la tabla de tarifas del art. 241 del Estatuto Tributario para personas naturales. Contenido sustancial igual en las cuatro versiones, según la investigación. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 82-83 (OCR)"
+    }
+  ]
+}

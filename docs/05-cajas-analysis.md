@@ -21,6 +21,10 @@ La ponencia redujo la destinación propuesta a **0,5 puntos porcentuales de los 
 - tope de 5% para determinados gastos administrativos;
 - cobertura de faltantes con otros gastos de las cajas, con exclusión de FOVIS, FONIÑEZ y FOSFEC en el texto examinado.
 
+### Numeración por versión (corrección 17-12-2026)
+
+El artículo de cajas a ADRES es el 22 en el texto radicado, el 28 en la ponencia de primer debate (p. 454 del PDF) y el 32 en el texto aprobado en primer debate y en la ponencia de segundo debate (`research/2026-12-17-temas-faltantes.md`). Las numeraciones de los artículos 37 a 39 por versión no se revisaron en esa investigación y no se modifican aquí.
+
 ### Segundo debate y votaciones parciales (corte 17 dic.)
 
 - La ponencia de segundo debate mayoritaria conservaba en sus artículos 32 y 37–39 los cambios anteriores, según seguimiento comparativo de ANIF.

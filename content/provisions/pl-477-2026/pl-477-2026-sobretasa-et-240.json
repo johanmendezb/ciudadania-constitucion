@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-sobretasa-et-240",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "sobretasa-de-renta"
+    ],
+    "label": "Sobretasa de renta (ET art. 240, parágrafos 2, 6 y 8)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-sobretasa-et-240-rad",
+      "provisionId": "pl-477-2026-sobretasa-et-240",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "57",
+      "heading": "Sobretasas y tasa mínima del impuesto de renta",
+      "fullText": null,
+      "plainSummary": "Reúne tres figuras distintas que no deben unificarse: la sobretasa de 5 puntos para renta líquida gravable alta (nueva desde la ponencia de primer debate), la sobretasa del sector financiero y afines, y la rebaja de la tarifa general que solo traía el texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 266-268"
+    },
+    {
+      "id": "pl-477-2026-sobretasa-et-240-pon",
+      "provisionId": "pl-477-2026-sobretasa-et-240",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "75",
+      "heading": "Sobretasas y tasa mínima del impuesto de renta",
+      "fullText": null,
+      "plainSummary": "Reúne tres figuras distintas que no deben unificarse: la sobretasa de 5 puntos para renta líquida gravable alta (nueva desde la ponencia de primer debate), la sobretasa del sector financiero y afines, y la rebaja de la tarifa general que solo traía el texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 486-489"
+    },
+    {
+      "id": "pl-477-2026-sobretasa-et-240-apr",
+      "provisionId": "pl-477-2026-sobretasa-et-240",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "78",
+      "heading": "Sobretasas y tasa mínima del impuesto de renta",
+      "fullText": null,
+      "plainSummary": "Reúne tres figuras distintas que no deben unificarse: la sobretasa de 5 puntos para renta líquida gravable alta (nueva desde la ponencia de primer debate), la sobretasa del sector financiero y afines, y la rebaja de la tarifa general que solo traía el texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 64-67 (OCR)"
+    },
+    {
+      "id": "pl-477-2026-sobretasa-et-240-seg",
+      "provisionId": "pl-477-2026-sobretasa-et-240",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "79",
+      "heading": "Sobretasas y tasa mínima del impuesto de renta",
+      "fullText": null,
+      "plainSummary": "Reúne tres figuras distintas que no deben unificarse: la sobretasa de 5 puntos para renta líquida gravable alta (nueva desde la ponencia de primer debate), la sobretasa del sector financiero y afines, y la rebaja de la tarifa general que solo traía el texto radicado. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 98-102 (OCR)"
+    }
+  ]
+}

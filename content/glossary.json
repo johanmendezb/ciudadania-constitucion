@@ -2,44 +2,56 @@
   {
     "id": "smlmv",
     "term": "SMLMV",
-    "definition": "Unidad en la que las propuestas sobre cuota monetaria de las cajas expresan los topes de ingreso: hasta 2 SMLMV para el salario individual y hasta 3 SMLMV para el ingreso combinado del trabajador y su cónyuge o compañero. La sigla no se expande porque las fuentes del proyecto no lo hacen. El valor oficial de SMLMV a usar en cálculos está pendiente.",
+    "definition": "Salario mínimo legal mensual vigente (SMLMV). El Decreto 1737 de 2015 usa la sigla con la expresión «Salarios Mínimos Mensuales Legales Vigentes (SMLMV)». Es la unidad en la que las propuestas sobre cuota monetaria de las cajas expresan los topes de ingreso: hasta 2 SMLMV para el salario individual y hasta 3 SMLMV para el ingreso combinado del trabajador y su cónyuge o compañero. El valor oficial de SMLMV a usar en cálculos está pendiente.",
     "defined": true,
-    "sourceIds": []
+    "sourceIds": [
+      "src-funcionpublica-decreto-1737-2015"
+    ]
   },
   {
     "id": "adres",
     "term": "ADRES",
-    "definition": "Destino al que el texto radicado proponía enviar 1 punto de los 4 puntos de aportes de las cajas (y la ponencia 0,5 puntos) para salud. Esa transferencia no es un descuento directo de nómina del trabajador: cambia la destinación del aporte parafiscal del empleador. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "definition": "Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES), nombre con el que la propia entidad se presenta en su sitio oficial. Es el destino al que el texto radicado proponía enviar 1 punto de los 4 puntos de aportes de las cajas (y la ponencia 0,5 puntos) para salud. Esa transferencia no es un descuento directo de nómina del trabajador: cambia la destinación del aporte parafiscal del empleador.",
     "defined": true,
-    "sourceIds": []
+    "sourceIds": [
+      "src-adres-quienes-somos"
+    ]
   },
   {
     "id": "fosfec",
     "term": "FOSFEC",
-    "definition": "Fondo con objeto y reglas propios, distinto de FOVIS y FONIÑEZ. Los artículos 33 y 34 de la ponencia de segundo debate proponían usar recursos y excedentes de este fondo en relación con aseguramiento y pasivos de salud, lo que tiene un efecto distinto a transferir parte del aporte general de las cajas. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "definition": "Fondo de Solidaridad de Fomento al Empleo y Protección al Cesante (FOSFEC), nombrado así en el artículo 2 de la Ley 1636 de 2013 como fuente de beneficios para la población cesante que cumpla los requisitos de acceso. Tiene objeto y reglas propios, distinto de FOVIS y FONIÑEZ. Los artículos 33 y 34 de la ponencia de segundo debate proponían usar recursos y excedentes de este fondo en relación con aseguramiento y pasivos de salud, lo que tiene un efecto distinto a transferir parte del aporte general de las cajas.",
     "defined": true,
-    "sourceIds": []
+    "sourceIds": [
+      "src-funcionpublica-ley-1636-2013"
+    ]
   },
   {
     "id": "fovis",
     "term": "FOVIS",
-    "definition": "Fondo con objeto y reglas propios, distinto de FONIÑEZ y FOSFEC. Una ponencia alternativa de segundo debate propuso que, del porcentaje residual de los recursos adicionales de FOVIS que no se destina al mínimo de vivienda de interés social, el 15% pasara a la Unidad Administrativa Especial de Alimentación Escolar para el PAE. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "definition": "Fondos Obligatorios para la Vivienda de Interés Social (FOVIS) de las cajas de compensación familiar, según el Decreto 1737 de 2015. Tiene objeto y reglas propios, distinto de FONIÑEZ y FOSFEC. Una ponencia alternativa de segundo debate propuso que, del porcentaje residual de los recursos adicionales de FOVIS que no se destina al mínimo de vivienda de interés social, el 15% pasara a la Unidad Administrativa Especial de Alimentación Escolar para el Programa de Alimentación Escolar (PAE).",
     "defined": true,
-    "sourceIds": []
+    "sourceIds": [
+      "src-funcionpublica-decreto-1737-2015"
+    ]
   },
   {
     "id": "foninez",
     "term": "FONIÑEZ",
-    "definition": "Fondo con objeto y reglas propios, distinto de FOVIS y FOSFEC. En el texto examinado, los faltantes de la cuota monetaria se cubrirían con otros gastos de las cajas, con exclusión de FOVIS, FONIÑEZ y FOSFEC. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "definition": "Fondo para la Atención Integral de la Niñez y Jornada Escolar Complementaria (FONIÑEZ), nombrado así en el artículo 1 del Decreto 1729 de 2008, que desarrolla el artículo 16 de la Ley 789 de 2002. Tiene objeto y reglas propios, distinto de FOVIS y FOSFEC. En el texto examinado, los faltantes de la cuota monetaria se cubrirían con otros gastos de las cajas, con exclusión de FOVIS, FONIÑEZ y FOSFEC.",
     "defined": true,
-    "sourceIds": []
+    "sourceIds": [
+      "src-funcionpublica-decreto-1729-2008"
+    ]
   },
   {
     "id": "pae",
     "term": "PAE",
-    "definition": "Programa para el que una ponencia alternativa de segundo debate propuso trasladar recursos a la Unidad Administrativa Especial de Alimentación Escolar (15% del porcentaje residual de los recursos adicionales de FOVIS). Era una propuesta alternativa, no una decisión aprobada. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "definition": "Programa de Alimentación Escolar (PAE), según el Ministerio de Educación Nacional. Una ponencia alternativa de segundo debate propuso trasladar recursos a la Unidad Administrativa Especial de Alimentación Escolar (15% del porcentaje residual de los recursos adicionales de FOVIS). Era una propuesta alternativa, no una decisión aprobada.",
     "defined": true,
-    "sourceIds": []
+    "sourceIds": [
+      "src-mineducacion-pae"
+    ]
   },
   {
     "id": "ponencia",
@@ -58,23 +70,29 @@
   {
     "id": "conciliacion",
     "term": "Conciliación",
-    "definition": "Las fuentes del proyecto no definen este término todavía. Se omite hasta contar con una fuente.",
-    "defined": false,
-    "sourceIds": []
+    "definition": "Trámite legislativo previsto en el artículo 161 de la Constitución: cuando surgen discrepancias entre las Cámaras sobre un proyecto, ambas integran comisiones de conciliadores con el mismo número de senadores y representantes, que procuran conciliar los textos y, si no es posible, definen por mayoría. El texto escogido se publica con al menos un día de anticipación y se somete a debate y aprobación de las respectivas plenarias. Si tras repetir el segundo debate persiste la diferencia, el proyecto se considera negado. No es la conciliación entre particulares.",
+    "defined": true,
+    "sourceIds": [
+      "src-funcionpublica-constitucion-1991"
+    ]
   },
   {
     "id": "sancion",
     "term": "Sanción",
-    "definition": "Las fuentes del proyecto no definen este término todavía. Se omite hasta contar con una fuente.",
-    "defined": false,
-    "sourceIds": []
+    "definition": "Aprobación del Gobierno a un proyecto de ley ya aprobado por ambas cámaras. La Constitución la exige para que un proyecto sea ley (art. 157). Cuando ambas cámaras lo aprueban, el proyecto pasa al Gobierno: si no lo objeta, dispone que se promulgue como ley; si lo objeta, lo devuelve a la cámara de origen (art. 165). El Gobierno tiene 6, 10 o hasta 20 días para devolverlo con objeciones según el proyecto tenga hasta 20 artículos, de 21 a 50, o más de 50; vencido el plazo sin objeciones, el Presidente debe sancionarlo y promulgarlo (art. 166). Si el Presidente incumple el deber de sancionar, lo hace el Presidente del Congreso (art. 168). Un proyecto no sancionado no es ley.",
+    "defined": true,
+    "sourceIds": [
+      "src-funcionpublica-constitucion-1991"
+    ]
   },
   {
     "id": "accion-publica-de-inconstitucionalidad",
     "term": "Acción pública de inconstitucionalidad",
     "definition": "Acción que reconoce la Constitución para que los ciudadanos pidan a la Corte Constitucional revisar normas dentro de su competencia. Se dirige contra normas demandables, no contra un simple proyecto en trámite, y exige un cargo constitucional claro, cierto, específico, pertinente y suficiente. No requiere acreditar un perjuicio personal.",
     "defined": true,
-    "sourceIds": ["src-minjusticia-legalapp-accion-publica"]
+    "sourceIds": [
+      "src-minjusticia-legalapp-accion-publica"
+    ]
   },
   {
     "id": "tutela",
@@ -88,13 +106,17 @@
     "term": "Decreto-ley",
     "definition": "Norma con fuerza de ley que expide el Presidente usando facultades extraordinarias concedidas por el Congreso. El Congreso puede modificar en todo tiempo los decretos-ley expedidos con esas facultades.",
     "defined": true,
-    "sourceIds": ["src-funcionpublica-constitucion-art150"]
+    "sourceIds": [
+      "src-funcionpublica-constitucion-art150"
+    ]
   },
   {
     "id": "facultades-extraordinarias",
     "term": "Facultades extraordinarias",
     "definition": "Habilitación excepcional que el Congreso puede dar al Presidente, hasta por seis meses, para expedir normas con fuerza de ley. Deben ser precisas, solicitadas expresamente por el Gobierno y aprobadas por mayoría absoluta de los miembros de ambas cámaras. No se pueden usar para expedir códigos, leyes estatutarias u orgánicas, ni para crear impuestos.",
     "defined": true,
-    "sourceIds": ["src-funcionpublica-constitucion-art150"]
+    "sourceIds": [
+      "src-funcionpublica-constitucion-art150"
+    ]
   }
 ]

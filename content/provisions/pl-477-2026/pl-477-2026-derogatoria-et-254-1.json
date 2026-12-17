@@ -1,0 +1,25 @@
+{
+  "provision": {
+    "id": "pl-477-2026-derogatoria-et-254-1",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "renta-personas-naturales"
+    ],
+    "label": "Derogatoria del ET art. 254-1 desde el año gravable 2027"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-derogatoria-et-254-1-seg",
+      "provisionId": "pl-477-2026-derogatoria-et-254-1",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "161 num. 12",
+      "heading": "Derogatorias (numeral 12)",
+      "fullText": null,
+      "plainSummary": "Deroga, a partir del año gravable 2027, el art. 254-1 del Estatuto Tributario (ponencia de segundo debate). No se localizó por número en la ponencia de primer debate ni en el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 194 (OCR)"
+    }
+  ]
+}

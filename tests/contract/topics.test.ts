@@ -17,8 +17,15 @@ const SECTIONS = [
 describe("content/topics (fichas ciudadanas)", () => {
   const topics = loadAllTopics();
 
-  it("hay dos fichas, validadas por Zod, en borrador y verificadas el 17-12-2026", () => {
-    expect(topics.map((t) => t.slug).sort()).toEqual(["articulo-7-facultades-extraordinarias", "cajas-de-compensacion"]);
+  it("hay seis fichas, validadas por Zod, en borrador y verificadas el 17-12-2026", () => {
+    expect(topics.map((t) => t.slug).sort()).toEqual([
+      "articulo-7-facultades-extraordinarias",
+      "cajas-de-compensacion",
+      "cotizacion-salud-por-tramos",
+      "exoneracion-aportes-3-smlmv",
+      "renta-personas-naturales",
+      "sobretasa-de-renta",
+    ]);
     for (const t of topics) {
       expect(t.editorialStatus, t.id).toBe("draft");
       expect(t.lastVerifiedAt, t.id).toBe("2026-12-17");
@@ -93,6 +100,56 @@ describe("content/topics (fichas ciudadanas)", () => {
   });
 });
 
+const OCR_MARKER = "(cifra leída por OCR, pendiente de revisión manual)";
+const OCR_SOURCES = new Set(["src-camara-texto-aprobado-primer-debate-pdf", "src-camara-ponencia-segundo-debate-pdf"]);
+const NEW_TOPICS = ["renta-personas-naturales", "exoneracion-aportes-3-smlmv", "cotizacion-salud-por-tramos", "sobretasa-de-renta"];
+
+describe("fichas nuevas de la etapa 3", () => {
+  const topics = loadAllTopics().filter((t) => NEW_TOPICS.includes(t.slug));
+
+  it("hay cuatro fichas nuevas", () => {
+    expect(topics.map((t) => t.slug).sort()).toEqual([...NEW_TOPICS].sort());
+  });
+
+  it("cada ficha nueva tiene al menos una fuente oficial", () => {
+    for (const t of topics) {
+      const official = t.sourceIds.filter((id) => reg.sources.find((s) => s.id === id)?.officiality === "official");
+      expect(official.length, t.id).toBeGreaterThanOrEqual(1);
+    }
+  });
+
+  it("toda cifra leida de AP1 o P2 (OCR) lleva el marcador en la misma linea del MDX", () => {
+    let checked = 0;
+    for (const t of topics) {
+      for (const id of t.claimIds ?? []) {
+        const claim = reg.claims.find((c) => c.id === id)!;
+        // Cifras: numeros que no son solo la sigla de la version (P1, P2, AP1).
+        const hasFigure = /\d/.test(claim.text.replace(/\b(AP1|P1|P2)\b/g, ""));
+        if (!hasFigure || !claim.sourceIds.some((s) => OCR_SOURCES.has(s))) continue;
+        const lines = t.body.split("\n").filter((l) => l.includes(`{/* claim:${id} */}`));
+        expect(lines.length, `${t.id}: ${id} no aparece en el MDX`).toBeGreaterThan(0);
+        for (const l of lines) expect(l, `${t.id}: ${id}`).toContain(OCR_MARKER);
+        checked++;
+      }
+    }
+    expect(checked).toBeGreaterThan(10);
+  });
+
+  it("las afirmaciones nuevas son borradores y no tienen disposiciones con texto transcrito", () => {
+    for (const t of topics) {
+      for (const id of t.claimIds ?? []) expect(reg.claims.find((c) => c.id === id)?.editorialStatus, id).toBe("draft");
+      expect(t.body, t.id).toContain("<PendienteVerificacion>");
+    }
+  });
+
+  it("lo etiquetado como prensa o fuente secundaria no usa certeza oficial", () => {
+    const press = new Set(reg.sources.filter((s) => s.officiality !== "official").map((s) => s.id));
+    for (const c of reg.claims.filter((x) => x.id.startsWith("c-"))) {
+      if (c.sourceIds.every((s) => press.has(s))) expect(["official_text", "official_vote"], c.id).not.toContain(c.certainty);
+    }
+  });
+});
+
 describe("content/legal-paths.json y glosario", () => {
   it("rutas: arbol A/B/C y tres canales con las URL exactas de docs/06", () => {
     const p = getLegalPaths();
@@ -106,10 +163,16 @@ describe("content/legal-paths.json y glosario", () => {
     expect(p.mustNot.length).toBeGreaterThan(0);
   });
 
-  it("glosario: los 14 terminos pedidos, con los no definidos marcados como omitidos", () => {
+  it("glosario: los 14 terminos pedidos; los de siglas, conciliacion y sancion llevan fuente oficial", () => {
     const g = loadAllContent().glossary;
+    const srcs = loadAllContent().sources;
     expect(g).toHaveLength(14);
-    expect(g.filter((e) => !e.defined).map((e) => e.id).sort()).toEqual(["conciliacion", "sancion"]);
+    expect(g.filter((e) => !e.defined).map((e) => e.id).sort()).toEqual([]);
+    for (const id of ["smlmv", "adres", "fosfec", "fovis", "foninez", "pae", "conciliacion", "sancion"]) {
+      const e = g.find((x) => x.id === id)!;
+      expect(e.sourceIds.length, id).toBeGreaterThan(0);
+      for (const sid of e.sourceIds) expect(srcs.find((s) => s.id === sid)?.officiality, sid).toBe("official");
+    }
     for (const e of g) expect(e.definition + e.term, e.id).not.toContain("—");
     expect(g.some((e) => e.term.includes("EJEMPLO FICTICIO"))).toBe(false);
   });

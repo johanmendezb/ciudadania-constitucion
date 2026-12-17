@@ -8,6 +8,7 @@
 > 3. El conteo de artículos eliminados en la Cámara sigue siendo una discrepancia abierta entre fuentes de prensa. No se resuelve aquí.
 > 4. Todo número de artículo lleva ahora su versión (texto radicado, ponencia de primer debate, texto aprobado en primer debate, ponencia de segundo debate). **Advertencia:** el artículo 22 de la ponencia de segundo debate trata un asunto distinto del artículo 22 del texto radicado; no son la misma disposición.
 > 5. Se añadieron datos que faltaban (cifras del Senado sobre el archivo, recortes de nómina y contratos), cada uno con su etiqueta de fuente. Lo que viene solo de prensa se marca "reporte de prensa".
+> 6. Numeración de cajas a ADRES: art. de cajas a ADRES es el 28 en la ponencia de primer debate (p. 454) y el 32 en el texto aprobado y en la ponencia de segundo debate; corregido según research/2026-12-17-temas-faltantes.md.
 
 ## Identificación
 
@@ -51,7 +52,8 @@ Hay que distinguir las versiones. Cada número de artículo se lee solo dentro d
 | Versión y artículo | Propuesta | Estado conocido al 17-12-2026 |
 |---|---|---|
 | Art. 22 del texto radicado | Destinar 1 punto de los 4 puntos de aportes de cajas a salud/ADRES. | No era el texto de segundo debate. Que ese número 22 del radicado sea el de cajas no se pudo verificar con las fuentes de la auditoría (`docs/20`, contradicción 3); falta contrastarlo con el PDF de radicación y el comparador de ANIF. |
-| Art. 32 de la ponencia de primer debate y del texto aprobado en primer debate (según ANIF, fuente secundaria) | Reducir la transferencia a 0,5 puntos. | Conservado como art. 32 en la ponencia de segundo debate. Reportado como retirado en Senado (art. 32 de la ponencia de segundo debate) y también caído en Cámara según seguimiento de prensa del 17 dic. |
+| Art. 28 de la ponencia de primer debate (p. 454 del PDF, fuente oficial; ANIF lo lista como "Arts. 28, 33, 34 y 35") | Reducir la transferencia a 0,5 puntos. | Pasó a ser el art. 32 del texto aprobado en primer debate y de la ponencia de segundo debate (aprobado: p. 35 del PDF, leído por OCR, pendiente de revisión manual).
+| Art. 32 del texto aprobado en primer debate y de la ponencia de segundo debate | Reducir la transferencia a 0,5 puntos. | Conservado como art. 32 en la ponencia de segundo debate. Reportado como retirado en Senado (art. 32 de la ponencia de segundo debate) y también caído en Cámara según seguimiento de prensa del 17 dic. |
 | Arts. 37 a 39 de la ponencia de segundo debate (la ponencia de primer debate proponía estos cambios sin que `docs/05` dé su numeración) | Umbrales de subsidio monetario, tope administrativo y ajuste con otros gastos. | Retirados en Senado según reporte de prensa de la noche del 16 dic.; estado de cada uno en Cámara por verificar en actas/registro oficial. |
 | Arts. 33 y 34 de la ponencia de segundo debate | Cambios transitorios de destinación/excedentes FOSFEC para obligaciones/pasivos de salud. | No aparecen en la lista de 13 retirados del Senado reportada por Infobae; verificar texto/estado por cámara. No afirmar que todo el bloque de cajas desapareció. |
 | Art. 35 propuesto en la ponencia alternativa de segundo debate de Andrea Vargas | Trasladar 15% de recursos residuales de programas de FOVIS al PAE, manteniendo al menos 50% a vivienda. | Propuesta alternativa, no confundir con ponencia mayoritaria ni con texto aprobado. |
