@@ -76,7 +76,7 @@ test("pagina de perfil: temas con enlace al tema completo", async ({ page }) => 
 test("tema: pregunta como H1, estado en palabras y ficha completa", async ({ page }) => {
   await page.goto("/temas/sobretasa-de-renta/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("?");
-  await expect(page.getByRole("heading", { level: 2, name: "¿En qué va?" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "¿En qué va en el Congreso?" })).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: "Para profundizar" })).toBeVisible();
   await expect(page.getByText("Todavía no es ley.")).toBeVisible();
 });
@@ -111,4 +111,24 @@ test("menu movil: se abre y navega", async ({ page }) => {
   await expect(toggle).toHaveAttribute("aria-expanded", "true");
   await page.getByRole("navigation", { name: "Principal" }).getByRole("link", { name: "Temas" }).click();
   await expect(page).toHaveURL(/\/temas\/$/);
+});
+
+const TOPIC_SLUGS = [
+  "articulo-7-facultades-extraordinarias",
+  "cajas-de-compensacion",
+  "renta-personas-naturales",
+  "exoneracion-aportes-3-smlmv",
+  "cotizacion-salud-por-tramos",
+  "sobretasa-de-renta",
+];
+
+test("tema en movil: el primer ejemplo empieza en las primeras dos pantallas y la pagina es escaneable", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 800 });
+  for (const slug of TOPIC_SLUGS) {
+    await page.goto(`/temas/${slug}/`);
+    const y = await page.locator("main article").first().evaluate((el) => el.getBoundingClientRect().top + window.scrollY);
+    expect(y, `${slug}: primer ejemplo`).toBeLessThan(1700);
+    const h = await page.evaluate(() => document.documentElement.scrollHeight);
+    expect(h, `${slug}: altura total`).toBeLessThan(9000);
+  }
 });

@@ -63,9 +63,9 @@ export function ExampleCard({
   const provision = pv ? reg.provisions.find((p) => p.id === pv.provisionId) : undefined;
   const project = provision ? reg.projects.find((p) => p.id === provision.projectId) : undefined;
   return (
-    <article className="card overflow-hidden">
-      <header className="flex items-start gap-3 border-b border-line bg-surface2 p-4 md:p-5">
-        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-primarysoft text-primaryink">
+    <article className="card overflow-hidden text-[15px] leading-[1.45] md:text-base md:leading-[1.6]">
+      <header className="flex items-start gap-3 border-b border-line bg-surface2 p-3 md:p-5">
+        <span className="grid h-10 w-10 shrink-0 md:h-12 md:w-12 place-items-center rounded-full bg-primarysoft text-primaryink">
           <Icon name={iconForPersona(example.persona)} size={26} />
         </span>
         <div className="space-y-1">
@@ -74,27 +74,27 @@ export function ExampleCard({
               Ejemplo
             </span>
           </p>
-          <H className="text-xl font-semibold">{gloss(example.persona)}</H>
+          <H className="text-lg font-semibold md:text-xl">{gloss(example.persona)}</H>
           <p className="text-muted">{gloss(example.situation)}</p>
         </div>
       </header>
       <div className="grid gap-px bg-line md:grid-cols-2">
-        <section aria-label="Hoy" className="space-y-1 bg-surface p-4 md:p-5">
+        <section aria-label="Hoy" className="space-y-1 bg-surface p-3 md:p-5">
           <p className="text-sm font-bold uppercase tracking-wide text-muted">Hoy</p>
           <p>{gloss(example.today)}</p>
         </section>
-        <section aria-label="Con la propuesta" className="space-y-1 bg-primarysoft p-4 md:p-5">
+        <section aria-label="Con la propuesta" className="space-y-1 bg-primarysoft p-3 md:p-5">
           <p className="text-sm font-bold uppercase tracking-wide text-primaryink">Con la propuesta</p>
           <p className="text-ink">{gloss(example.proposal)}</p>
         </section>
       </div>
       {example.amounts && example.amounts.length > 0 ? (
-        <div className="border-t border-line bg-surface px-4 py-3 text-sm md:px-5">
+        <div className="border-t border-line bg-surface px-3 py-2 text-sm md:px-5">
           <p className="font-semibold">En pesos de 2026</p>
           <ul className="mt-1 list-disc space-y-0.5 pl-5">
             {example.amounts.map((a) => (
               <li key={a.label}>
-                {a.label}: {formatQuantity(a.value)} {a.unit} (≈ {formatCop(amountToCop(a.value, a.unit))} en valores de 2026)
+                {a.label}: {formatQuantity(a.value)} {a.unit} (≈ {formatCop(amountToCop(a.value, a.unit))})
               </li>
             ))}
           </ul>
@@ -106,12 +106,12 @@ export function ExampleCard({
       </div>
       <div className="divide-y divide-line border-t border-line">
         {example.calculation !== undefined && example.calculation !== null ? (
-          <details className="group px-4 md:px-5">
+          <details className="group px-3 md:px-5">
             <summary className="flex items-center gap-2 py-2 font-medium"><Icon name="calculo" size={18} />Ver el cálculo</summary>
             <div className="space-y-2 pb-4 text-sm"><Calculation value={example.calculation} /></div>
           </details>
         ) : null}
-        <details className="group px-4 md:px-5">
+        <details className="group px-3 md:px-5">
           <summary className="flex items-center gap-2 py-2 font-medium"><Icon name="libro" size={18} />Fuente</summary>
           <div className="space-y-2 pb-4 text-sm">
             <p><strong>Base de la propuesta:</strong> {basis.label}.</p>

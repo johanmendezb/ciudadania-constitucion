@@ -53,7 +53,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
   const profiles = PROFILES.filter((p) => c.profiles.includes(p.id));
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-8 md:space-y-12">
       <div className="space-y-5">
         <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Temas", href: "/temas/" }, { label: c.question }]} />
         <h1 className="max-w-[28ch] text-3xl font-semibold leading-tight md:text-5xl">{c.question}</h1>
@@ -85,26 +85,8 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         ) : null}
       </div>
 
-      <TopicStatus topic={topic} />
-
       {c.structured ? (
         <>
-          {c.whoIsAffected.length > 0 || c.whoIsNot.length > 0 ? (
-            <section aria-labelledby="a-quien" className="space-y-4">
-              <h2 id="a-quien" className="text-2xl font-semibold">¿A quién afecta?</h2>
-              <div className="grid gap-4 md:grid-cols-2">
-                <div className="card space-y-3 border-primary p-5">
-                  <h3 className="flex items-center gap-2 text-lg font-semibold text-primaryink"><Icon name="si" size={22} />Sí te podría afectar si...</h3>
-                  <ul className="list-disc space-y-2 pl-5">{c.whoIsAffected.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
-                </div>
-                <div className="card space-y-3 p-5">
-                  <h3 className="flex items-center gap-2 text-lg font-semibold text-muted"><Icon name="no" size={22} />No necesariamente si...</h3>
-                  <ul className="list-disc space-y-2 pl-5">{c.whoIsNot.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
-                </div>
-              </div>
-            </section>
-          ) : null}
-
           <section aria-labelledby="ejemplos" className="space-y-4">
             <h2 id="ejemplos" className="text-2xl font-semibold">Ejemplos para entenderlo</h2>
             {c.examples.length > 0 ? (
@@ -124,17 +106,43 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             )}
           </section>
 
-          {c.notMeaning.length > 0 ? (
-            <section aria-labelledby="no-significa" className="space-y-3">
-              <h2 id="no-significa" className="text-2xl font-semibold">Lo que no significa</h2>
-              <ul className="prose-civic list-disc space-y-2 pl-5">{c.notMeaning.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
+          {c.whoIsAffected.length > 0 || c.whoIsNot.length > 0 ? (
+            <section aria-labelledby="a-quien" className="space-y-4">
+              <h2 id="a-quien" className="text-2xl font-semibold">¿A quién afecta?</h2>
+              <div className="grid gap-4 md:grid-cols-2">
+                <div className="card space-y-2 border-primary p-4 md:space-y-3 md:p-5">
+                  <h3 className="flex items-center gap-2 text-lg font-semibold text-primaryink"><Icon name="si" size={22} />Sí te podría afectar si...</h3>
+                  <ul className="list-disc space-y-1.5 pl-5 leading-snug md:leading-relaxed">{c.whoIsAffected.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
+                </div>
+                <div className="card space-y-2 p-4 md:space-y-3 md:p-5">
+                  <h3 className="flex items-center gap-2 text-lg font-semibold text-muted"><Icon name="no" size={22} />No necesariamente si...</h3>
+                  <ul className="list-disc space-y-1.5 pl-5 leading-snug md:leading-relaxed">{c.whoIsNot.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
+                </div>
+              </div>
             </section>
           ) : null}
 
+          {c.notMeaning.length > 0 ? (
+            <section aria-labelledby="no-significa" className="space-y-3">
+              <h2 id="no-significa" className="text-2xl font-semibold">Lo que no significa</h2>
+              <ul className="prose-civic list-disc space-y-1.5 pl-5 leading-snug md:leading-relaxed">{c.notMeaning.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
+            </section>
+          ) : null}
+
+        </>
+      ) : null}
+
+      <TopicStatus topic={topic} />
+
+      {c.structured ? (
+        <>
           {c.pending.length > 0 ? (
-            <section aria-labelledby="falta" className="space-y-3 rounded-2xl border border-cautionline bg-cautionsoft p-5 text-cautionink">
+            <section aria-labelledby="falta" className="space-y-2 rounded-2xl border border-cautionline bg-cautionsoft px-4 py-3 text-cautionink md:px-5">
               <h2 id="falta" className="text-2xl font-semibold">Lo que falta verificar</h2>
-              <ul className="list-disc space-y-2 pl-5">{c.pending.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
+              <details>
+                <summary className="py-1 font-medium">Ver los {c.pending.length} puntos pendientes</summary>
+                <ul className="list-disc space-y-2 pb-2 pl-5 pt-2">{c.pending.map((w) => <li key={w}>{gloss(w)}</li>)}</ul>
+              </details>
             </section>
           ) : null}
         </>
@@ -163,7 +171,10 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         {c.structured ? (
           <div className="space-y-2">
             <h3 className="text-lg font-semibold">Fuentes de este tema</h3>
-            <SourceList sources={getSourcesByIds(topic.sourceIds)} />
+            <details className="card px-4 md:px-5">
+              <summary className="py-2 font-medium">Ver fuentes ({topic.sourceIds.length})</summary>
+              <div className="pb-4"><SourceList sources={getSourcesByIds(topic.sourceIds)} /></div>
+            </details>
           </div>
         ) : null}
         {project ? <p><Link href={`/proyectos/${project.slug}/`}>Ver el proyecto completo: versiones, artículos e historial</Link></p> : null}
