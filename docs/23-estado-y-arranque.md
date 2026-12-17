@@ -1,6 +1,6 @@
 # Estado del proyecto y arranque de un chat nuevo
 
-**Actualizado:** 17-12-2026 · **Rama/punta:** `etapa-3` en el commit de cierre (padre `f296dda`). No existe rama `main`: la historia lineal es `etapa-0` → `etapa-1` → `etapa-2` → `etapa-3`.
+**Actualizado:** 17-12-2026 · **Repositorio:** https://github.com/johanmendezb/ciudadania-constitucion (privado). Trabajo sobre `main`; las ramas `etapa-0` a `etapa-3` se conservan como historia de cada etapa.
 
 Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `docs/17-implementation-proposal.md` y el estado de la última etapa (`docs/22-stage-3-status.md`).
 
