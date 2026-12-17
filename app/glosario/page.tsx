@@ -14,7 +14,7 @@ export default function GlossaryPage() {
   const omitted = entries.filter((e) => !e.defined);
   return (
     <>
-      <h1 className="text-2xl font-bold">Glosario</h1>
+      <h1 className="text-3xl font-semibold md:text-4xl">Glosario</h1>
       <p>
         Términos usados en las fichas, explicados con lo que dicen los documentos del proyecto y, cuando hay fuente oficial,
         con enlace a ella. Un término sin fuente aparece al final como omitido.
@@ -26,10 +26,10 @@ export default function GlossaryPage() {
             <dd>
               {e.definition}
               {e.sourceIds.length > 0 ? (
-                <span className="block text-sm text-slate-700">
+                <span className="block text-sm text-muted">
                   Fuente:{" "}
                   {getSourcesByIds(e.sourceIds).map((s) => (
-                    <a key={s.id} className="text-blue-900 underline" href={s.url} rel="noopener noreferrer">{s.title}</a>
+                    <a key={s.id} className="" href={s.url} rel="noopener noreferrer">{s.title}</a>
                   ))}
                 </span>
               ) : null}
@@ -39,7 +39,7 @@ export default function GlossaryPage() {
       </dl>
       {omitted.length > 0 ? (
         <section aria-labelledby="omitidos" className="space-y-2">
-          <h2 id="omitidos" className="text-xl font-semibold">Términos omitidos por falta de fuente</h2>
+          <h2 id="omitidos" className="text-2xl font-semibold">Términos omitidos por falta de fuente</h2>
           <ul className="list-disc space-y-1 pl-6">
             {omitted.map((e) => (
               <li key={e.id}><strong>{e.term}:</strong> {e.definition}</li>

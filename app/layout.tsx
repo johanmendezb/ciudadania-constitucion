@@ -1,44 +1,69 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import localFont from "next/font/local";
 import { isPreview } from "@/lib/mode";
+import { MobileNotice } from "@/ui/MobileNotice";
 import { PreviewBanner } from "@/ui/PreviewBanner";
 import { ProjectStatusBanner } from "@/ui/ProjectStatusBanner";
 import { SiteFooter } from "@/ui/SiteFooter";
+import { SiteNav, type NavItem } from "@/ui/SiteNav";
 import "./globals.css";
+
+// Fuentes autoalojadas (latin, variables): sin peticiones a terceros.
+const body = localFont({
+  src: "./fonts/SourceSans3-latin.woff2",
+  weight: "400 700",
+  variable: "--font-body",
+  display: "swap",
+});
+const display = localFont({
+  src: "./fonts/Fraunces-latin.woff2",
+  weight: "100 900",
+  variable: "--font-display",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: { default: "Ciudadanía y Constitución", template: "%s | Ciudadanía y Constitución" },
-  description: "Información ciudadana sobre normas colombianas, con fuentes y estado de trámite.",
+  description: "Entiende con ejemplos claros cómo te podría afectar la Ley de Rescate Económico, un proyecto de ley en trámite.",
   // En builds de revisión (preview) el sitio no debe indexarse.
   ...(isPreview() ? { robots: { index: false, follow: false } } : {}),
 };
 
+function navItems(): NavItem[] {
+  if (!isPreview()) {
+    return [
+      { href: "/", label: "Inicio" },
+      { href: "/seguimiento/", label: "Seguimiento" },
+    ];
+  }
+  return [
+    { href: "/", label: "Inicio" },
+    { href: "/como-me-afecta/", label: "Cómo me afecta" },
+    { href: "/temas/", label: "Temas" },
+    { href: "/rutas-ciudadanas/", label: "Herramientas ciudadanas" },
+    { href: "/seguimiento/", label: "Seguimiento" },
+  ];
+}
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es-CO">
-      <body className="min-h-screen bg-white text-slate-900">
+    <html lang="es-CO" className={`${body.variable} ${display.variable}`}>
+      <body className="min-h-screen bg-bg text-ink antialiased">
         <a
           href="#contenido"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:bg-white focus:p-2"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-surface focus:p-3"
         >
           Saltar al contenido
         </a>
-        <PreviewBanner />
-        <ProjectStatusBanner />
-        <header className="border-b border-slate-300 px-4 py-3">
-          <nav aria-label="Principal" className="mx-auto flex max-w-4xl gap-4">
-            <Link className="font-semibold underline" href="/">Inicio</Link>
-            {isPreview() ? (
-              <>
-                <Link className="underline" href="/rutas-ciudadanas/">Rutas ciudadanas</Link>
-                <Link className="underline" href="/glosario/">Glosario</Link>
-              </>
-            ) : null}
-            <Link className="underline" href="/fuentes-y-metodologia/">Fuentes y metodología</Link>
-            <Link className="underline" href="/seguimiento/">Seguimiento</Link>
-          </nav>
+        <div className="hidden sm:contents">
+          <PreviewBanner />
+          <ProjectStatusBanner />
+        </div>
+        <MobileNotice />
+        <header className="border-b border-line bg-surface">
+          <SiteNav items={navItems()} />
         </header>
-        <main id="contenido" className="mx-auto max-w-4xl space-y-6 px-4 py-6">
+        <main id="contenido" className="mx-auto max-w-5xl space-y-6 px-4 py-8 md:py-12">
           {children}
         </main>
         <SiteFooter />

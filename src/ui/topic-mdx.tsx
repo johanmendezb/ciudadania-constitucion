@@ -2,7 +2,7 @@ import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { getRegistry } from "@/content/loader";
 import { getProvisionData, getSourcesByIds, getVersion } from "@/content/queries";
 import type { Topic } from "@/content/topics";
-import { deriveProvisionStatus } from "@/domain/status/derive";
+import { provisionStatusById } from "@/lib/topic-status";
 import { formatDate } from "@/lib/format";
 import { CORPORATION_SHORT, EVENT_TYPE_LABELS } from "@/lib/labels";
 import { CertaintyLabel } from "./CertaintyLabel";
@@ -12,7 +12,7 @@ import { StatusBadge } from "./StatusBadge";
 /** Ejemplo etiquetado siempre como ilustrativo y solo de la propuesta (docs/09, docs/04 §3, docs/05 §3). */
 function EjemploIlustrativo({ children }: { children?: ReactNode }) {
   return (
-    <div className="space-y-2 rounded border-2 border-dashed border-slate-500 bg-slate-50 p-4">
+    <div className="space-y-2 rounded-xl border-2 border-dashed border-line bg-surface2 p-4">
       <p className="font-semibold">Ejemplo ilustrativo, solo propuesta</p>
       {children}
     </div>
@@ -22,7 +22,7 @@ function EjemploIlustrativo({ children }: { children?: ReactNode }) {
 /** Lo que la investigacion no pudo verificar: visible, nunca mezclado con el texto principal. */
 function PendienteVerificacion({ children }: { children?: ReactNode }) {
   return (
-    <div className="space-y-2 rounded border-2 border-amber-700 bg-amber-50 p-4">
+    <div className="space-y-2 rounded-xl border-2 border-cautionline bg-cautionsoft p-4 text-cautionink">
       <p className="font-semibold">Pendiente de verificación</p>
       {children}
     </div>
@@ -41,7 +41,7 @@ function EstadoDerivadoFor({ topic }: { topic: Topic }) {
         return (
           <section key={id} aria-labelledby={`estado-${id}`} className="space-y-2">
             <h3 id={`estado-${id}`} className="font-semibold">{provision.label}</h3>
-            <StatusBadge status={deriveProvisionStatus(id, events)} />
+            <StatusBadge status={provisionStatusById(id, topic.projectId)} />
             {own.length > 0 ? (
               <ul className="list-disc space-y-1 pl-6 text-sm">
                 {own.map((e) => (
@@ -78,7 +78,7 @@ function TextoOficialFor({ topic }: { topic: Topic }) {
             {provisionVersions.map((pv) => {
               const version = getVersion(pv.legislativeVersionId);
               return (
-                <div key={pv.id} className="space-y-1 rounded border border-slate-300 p-3">
+                <div key={pv.id} className="space-y-1 rounded-xl border border-line p-3">
                   <p className="text-sm font-medium">
                     Art. {pv.articleNumber}, versión: {version ? version.name.replace(/ \(.*$/, "") : pv.legislativeVersionId}
                   </p>
@@ -90,10 +90,10 @@ function TextoOficialFor({ topic }: { topic: Topic }) {
                         Texto oficial transcrito de {getSourcesByIds([pv.sourceId])[0]?.title ?? pv.sourceId}
                         {pv.sourceLocator ? `, ${pv.sourceLocator}` : ""}
                         {pv.textOrigin === "ocr" ? (
-                          <strong className="ml-1 block text-amber-950">Transcripción por OCR, pendiente de cotejo manual</strong>
+                          <strong className="ml-1 block text-cautionink">Transcripción por OCR, pendiente de cotejo manual</strong>
                         ) : null}
                       </figcaption>
-                      <blockquote className="space-y-2 border-l-4 border-slate-400 pl-3">
+                      <blockquote className="space-y-2 border-l-4 border-line pl-3">
                         {pv.fullText.split(/\n{2,}/).map((para, i) => (
                           <p key={i} className="whitespace-pre-line">{para}</p>
                         ))}
@@ -127,7 +127,7 @@ function FuentesTemaFor({ topic }: { topic: Topic }) {
 /** Mapa de componentes para MDX, atado a la ficha que se renderiza. */
 export function topicComponents(topic: Topic) {
   return {
-    h2: (props: ComponentPropsWithoutRef<"h2">) => <h2 className="mt-6 text-xl font-semibold" {...props} />,
+    h2: (props: ComponentPropsWithoutRef<"h2">) => <h2 className="mt-8 text-xl font-semibold" {...props} />,
     p: (props: ComponentPropsWithoutRef<"p">) => <p className="my-2" {...props} />,
     ul: (props: ComponentPropsWithoutRef<"ul">) => <ul className="list-disc space-y-1 pl-6" {...props} />,
     EjemploIlustrativo,

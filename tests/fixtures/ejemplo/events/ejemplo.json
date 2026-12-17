@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ejemplo-ev-radicado",
+    "projectId": "ejemplo",
+    "date": "2000-01-01",
+    "corporation": "chamber",
+    "eventType": "filed",
+    "certainty": "illustrative_example",
+    "sourceIds": ["ejemplo-fuente-proyecto"]
+  },
+  {
+    "id": "ejemplo-ev-a-comisiones",
+    "projectId": "ejemplo",
+    "provisionId": "ejemplo-disposicion-a",
+    "date": "2000-02-01",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "illustrative_example",
+    "sourceIds": ["ejemplo-fuente-ponencia"]
+  },
+  {
+    "id": "ejemplo-ev-a-camara-original",
+    "projectId": "ejemplo",
+    "provisionId": "ejemplo-disposicion-a",
+    "date": "2000-03-01",
+    "corporation": "chamber",
+    "eventType": "approved",
+    "certainty": "illustrative_example",
+    "sourceIds": ["ejemplo-fuente-acta"],
+    "discrepancyNote": "[EJEMPLO] Fecha registrada por error; rectificada en el evento siguiente."
+  },
+  {
+    "id": "ejemplo-ev-a-camara-correccion",
+    "projectId": "ejemplo",
+    "provisionId": "ejemplo-disposicion-a",
+    "date": "2000-03-02",
+    "corporation": "chamber",
+    "eventType": "approved",
+    "certainty": "illustrative_example",
+    "sourceIds": ["ejemplo-fuente-acta"],
+    "supersedesEventId": "ejemplo-ev-a-camara-original",
+    "discrepancyNote": "[EJEMPLO] Corrige la fecha del evento anterior sin borrar su historia."
+  },
+  {
+    "id": "ejemplo-ev-b-comisiones",
+    "projectId": "ejemplo",
+    "provisionId": "ejemplo-disposicion-b",
+    "date": "2000-02-01",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "illustrative_example",
+    "sourceIds": ["ejemplo-fuente-ponencia"]
+  }
+]

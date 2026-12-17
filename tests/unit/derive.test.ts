@@ -144,3 +144,35 @@ describe("official_record (D-024)", () => {
     expect(formatStatusLabel(s)).toContain("Hecho oficial (no es votación)");
   });
 });
+
+describe("deriveProvisionStatus: herencia del primer debate (ampliacion de D-023)", () => {
+  const project = ev({ id: "pj1", provisionId: undefined, corporation: "joint_committees", eventType: "approved", date: "2000-12-03", certainty: "reported_vote" });
+  const plenary = ev({ id: "pj2", provisionId: undefined, corporation: "chamber", eventType: "approved", date: "2000-12-16", certainty: "official_record" });
+
+  it("hereda la aprobacion de comisiones si esta en el texto de primer debate, con certeza de origen y marca", () => {
+    const s = deriveProvisionStatus("a", [project], { inFirstDebateText: true });
+    expect(s.joint_committees).toMatchObject({ eventId: "pj1", certainty: "reported_vote", inheritedFromProject: true });
+    expect(s.pending).not.toContain("first_debate");
+    expect(formatStatusLabel(s)).toContain("(aplica a todo el texto aprobado en primer debate)");
+  });
+
+  it("NO hereda si la disposicion no esta en el texto aprobado en primer debate", () => {
+    const s = deriveProvisionStatus("a", [project], { inFirstDebateText: false });
+    expect(s.joint_committees).toBeNull();
+    expect(s.pending).toContain("first_debate");
+    expect(deriveProvisionStatus("a", [project]).joint_committees).toBeNull();
+  });
+
+  it("los eventos de plenaria del proyecto no se propagan", () => {
+    const s = deriveProvisionStatus("a", [plenary], { inFirstDebateText: true });
+    expect(s.chamber).toBeNull();
+    expect(s.pending).toContain("chamber_plenary");
+  });
+
+  it("el evento propio de comisiones manda sobre el del proyecto", () => {
+    const own = ev({ id: "own", corporation: "joint_committees", eventType: "approved", date: "2000-12-03", certainty: "official_record" });
+    const s = deriveProvisionStatus("a", [project, own], { inFirstDebateText: true });
+    expect(s.joint_committees).toMatchObject({ eventId: "own" });
+    expect(s.joint_committees?.inheritedFromProject).toBeUndefined();
+  });
+});

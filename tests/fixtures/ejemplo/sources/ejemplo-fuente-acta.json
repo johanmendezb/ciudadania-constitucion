@@ -1,0 +1,11 @@
+{
+  "id": "ejemplo-fuente-acta",
+  "title": "[EJEMPLO] Acta de demostración",
+  "publisher": "Editor de ejemplo",
+  "sourceType": "minutes",
+  "officiality": "secondary",
+  "url": "https://example.org/ejemplo/acta",
+  "publishedAt": "2000-03-02",
+  "accessedAt": "2000-03-03",
+  "notes": "Fuente inventada para pruebas. No existe."
+}

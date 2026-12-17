@@ -52,16 +52,16 @@ test("renta ET 241: el comparador no mezcla camaras y cada version conserva su n
 });
 
 test("ficha de tema con texto OCR: etiqueta de fuente, pagina y advertencia de OCR", async ({ page }) => {
-  await page.goto("/temas/articulo-7-facultades-extraordinarias/");
+  await page.goto("/proyectos/pl-477-2026/articulos/pl-477-2026-art-7-facultades-extraordinarias/");
   await expect(page.getByText(/Texto oficial transcrito de .*, p\. 30-32/).first()).toBeVisible();
   await expect(page.getByText("Transcripción por OCR, pendiente de cotejo manual").first()).toBeVisible();
 });
 
-test("ficha de cajas: estado derivado muestra eliminacion reportada en Camara y Senado, y numeracion de primer debate", async ({ page }) => {
+test("ficha de cajas: estado derivado muestra eliminacion reportada en Camara y Senado", async ({ page }) => {
   await page.goto("/temas/cajas-de-compensacion/");
+  await page.evaluate(() => document.querySelectorAll("details").forEach((d) => d.setAttribute("open", "")));
   const body = page.locator("main");
   await expect(body.getByText(/Eliminado por proposición \(la Cámara de Representantes\)/).first()).toBeVisible();
   await expect(body.getByText(/Eliminado por proposición \(el Senado\)/).first()).toBeVisible();
   await expect(body.getByText("Votación reportada por prensa, pendiente de acta").first()).toBeVisible();
-  await expect(body.getByText(/Art\. 33, versión: .*primer debate/).first()).toBeVisible();
 });

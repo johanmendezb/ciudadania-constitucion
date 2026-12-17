@@ -1,0 +1,11 @@
+{
+  "id": "ejemplo-fuente-proyecto",
+  "title": "[EJEMPLO] Texto radicado del proyecto de demostración",
+  "publisher": "Editor de ejemplo",
+  "sourceType": "bill_text",
+  "officiality": "secondary",
+  "url": "https://example.org/ejemplo/proyecto",
+  "publishedAt": "2000-01-01",
+  "accessedAt": "2000-01-02",
+  "notes": "Fuente inventada para pruebas. No existe."
+}

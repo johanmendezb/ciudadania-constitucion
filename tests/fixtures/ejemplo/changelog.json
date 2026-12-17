@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ejemplo-cambio-1",
+    "date": "2000-03-03",
+    "summary": "[EJEMPLO] Rectificación de la fecha de un evento de demostración.",
+    "affectedIds": [
+      "ejemplo-ev-a-camara-original"
+    ]
+  }
+]

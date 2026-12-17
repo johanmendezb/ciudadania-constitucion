@@ -1,3 +1,4 @@
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { buildRegistry, ContentValidationError, emptyRaw, filterForMode, loadAllContent } from "@/content/loader";
 import type { RawContent } from "@/content/loader";
@@ -6,19 +7,30 @@ describe("contenido real de content/", () => {
   const reg = loadAllContent();
 
   const REAL = "pl-477-2026";
-  const example = (id: string) => id.startsWith("ejemplo-ficticio");
 
   it("carga y pasa validacion e integridad referencial", () => {
     expect(reg.projects.length).toBeGreaterThan(0);
     expect(reg.events.length).toBeGreaterThanOrEqual(5);
   });
 
-  it("todo el contenido del ejemplo ficticio sigue marcado como ficticio", () => {
-    for (const p of reg.projects.filter((x) => example(x.id))) expect(p.title).toMatch(/^\[EJEMPLO FICTICIO\]/);
-    for (const v of reg.versions.filter((x) => example(x.projectId))) expect(v.certainty).toBe("illustrative_example");
-    for (const e of reg.events.filter((x) => example(x.projectId))) expect(e.certainty).toBe("illustrative_example");
-    for (const c of reg.claims.filter((x) => example(x.id))) expect(c.certainty).toBe("illustrative_example");
-    for (const s of reg.sources.filter((x) => example(x.id))) expect(s.url).toContain("example.org");
+  it("content/ solo contiene el proyecto real: el proyecto de ejemplo vive en tests/fixtures/ejemplo", () => {
+    expect(reg.projects.map((p) => p.id)).toEqual([REAL]);
+    for (const e of reg.events) expect(e.projectId).toBe(REAL);
+  });
+
+  it("el fixture de ejemplo carga con el mismo cargador y todo queda marcado como ejemplo", () => {
+    const ex = loadAllContent(path.join(process.cwd(), "tests", "fixtures", "ejemplo"));
+    const isExample = (id: string) => id.startsWith("ejemplo");
+    expect(ex.projects.length).toBeGreaterThan(0);
+    for (const p of ex.projects) {
+      expect(isExample(p.id)).toBe(true);
+      expect(p.title).toMatch(/^\[EJEMPLO\]/);
+    }
+    for (const v of ex.versions) expect(v.certainty).toBe("illustrative_example");
+    for (const e of ex.events) expect(e.certainty).toBe("illustrative_example");
+    for (const c of ex.claims) expect(c.certainty).toBe("illustrative_example");
+    for (const s of ex.sources) expect(s.url).toContain("example.org");
+    expect(JSON.stringify(ex).toLowerCase()).not.toContain("ficticio");
   });
 
   describe("pl-477-2026 (Etapa 1)", () => {

@@ -4,15 +4,10 @@ import { buildTopics, filterTopicsForMode, loadAllTopics, readRawTopics, getLega
 import { TopicFrontmatter } from "@/content/schema";
 
 const reg = loadAllContent();
-const SECTIONS = [
-  "En una frase",
-  "A quién podría afectar",
-  "Ejemplo",
-  "Estado",
-  "Qué dice el artículo",
-  "Qué no significa",
-  "Fuentes y método",
-];
+const SECTIONS = ["En pocas palabras", "Ejemplos", "Cómo va en el Congreso", "Lo que no significa", "Para profundizar"];
+const OCR_MARKER = "(cifra leída por OCR, pendiente de revisión manual)";
+const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+const SOURCE_BASIS_OCR = new Set(["src-camara-texto-aprobado-primer-debate-pdf", "src-camara-ponencia-segundo-debate-pdf"]);
 
 describe("content/topics (fichas ciudadanas)", () => {
   const topics = loadAllTopics();
@@ -33,27 +28,20 @@ describe("content/topics (fichas ciudadanas)", () => {
     }
   });
 
-  it("el cuerpo sigue las 7 partes de la ficha ciudadana, en orden", () => {
+  it("el cuerpo sigue las 5 secciones de lenguaje claro, en orden", () => {
     for (const t of topics) {
       const headings = [...t.body.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
       expect(headings, t.id).toEqual(SECTIONS);
     }
   });
 
-  it("'En una frase' tiene como maximo 80 palabras", () => {
+  it("'En pocas palabras' es corto y el cuerpo no usa la palabra ficticio", () => {
     for (const t of topics) {
-      const m = /## En una frase\n+([\s\S]*?)\n## /.exec(t.body);
-      const words = (m?.[1] ?? "").trim().split(/\s+/).length;
-      expect(words, t.id).toBeGreaterThan(5);
-      expect(words, t.id).toBeLessThanOrEqual(80);
-    }
-  });
-
-  it("el estado y el texto salen de componentes, no escritos a mano; el ejemplo va etiquetado", () => {
-    for (const t of topics) {
-      expect(t.body, t.id).toContain("<EstadoDerivado />");
-      expect(t.body, t.id).toContain("<TextoOficial />");
-      expect(t.body, t.id).toContain("<EjemploIlustrativo>");
+      const m = /## En pocas palabras\n+([\s\S]*?)\n## /.exec(t.body);
+      const words = wordCount(m?.[1] ?? "");
+      expect(words, t.id).toBeGreaterThan(20);
+      expect(words, t.id).toBeLessThanOrEqual(130);
+      expect(t.body.toLowerCase(), t.id).not.toContain("ficticio");
     }
   });
 
@@ -100,55 +88,110 @@ describe("content/topics (fichas ciudadanas)", () => {
   });
 });
 
-const OCR_MARKER = "(cifra leída por OCR, pendiente de revisión manual)";
-const OCR_SOURCES = new Set(["src-camara-texto-aprobado-primer-debate-pdf", "src-camara-ponencia-segundo-debate-pdf"]);
-const NEW_TOPICS = ["renta-personas-naturales", "exoneracion-aportes-3-smlmv", "cotizacion-salud-por-tramos", "sobretasa-de-renta"];
+describe("contrato de lenguaje claro (docs/27)", () => {
+  const topics = loadAllTopics();
 
-describe("fichas nuevas de la etapa 3", () => {
-  const topics = loadAllTopics().filter((t) => NEW_TOPICS.includes(t.slug));
-
-  it("hay cuatro fichas nuevas", () => {
-    expect(topics.map((t) => t.slug).sort()).toEqual([...NEW_TOPICS].sort());
+  it("la pregunta ciudadana, el resumen (max 45 palabras) y los perfiles son validos", () => {
+    for (const t of topics) {
+      expect(t.question.startsWith("¿") && t.question.endsWith("?"), t.id).toBe(true);
+      expect(wordCount(t.summary), `${t.id}: summary`).toBeLessThanOrEqual(45);
+      expect(wordCount(t.summary), `${t.id}: summary`).toBeGreaterThan(15);
+      expect(t.summary.toLowerCase(), t.id).toMatch(/propuesta/);
+      expect(t.profiles.length, t.id).toBeGreaterThan(0);
+      expect(t.whoIsAffected.length, t.id).toBeGreaterThan(0);
+      expect(t.whoIsNot.length, t.id).toBeGreaterThan(0);
+      expect(t.notMeaning.length, t.id).toBeGreaterThan(0);
+    }
   });
 
-  it("cada ficha nueva tiene al menos una fuente oficial", () => {
+  it("cada ficha tiene entre 2 y 4 ejemplos y cada sourceId existe", () => {
+    for (const t of topics) {
+      expect(t.examples.length, t.id).toBeGreaterThanOrEqual(2);
+      expect(t.examples.length, t.id).toBeLessThanOrEqual(4);
+      for (const ex of t.examples) {
+        expect(reg.sources.some((s) => s.id === ex.sourceId), `${t.id}: ${ex.persona}: fuente ${ex.sourceId}`).toBe(true);
+        if (ex.provisionVersionId) {
+          const pv = reg.provisionVersions.find((v) => v.id === ex.provisionVersionId);
+          expect(pv, `${t.id}: ${ex.persona}: ${ex.provisionVersionId}`).toBeDefined();
+          expect(t.provisionIds, t.id).toContain(pv!.provisionId);
+        }
+      }
+    }
+  });
+
+  it("todo ejemplo con cifra leida por OCR lleva el marcador en proposal o calculation", () => {
+    let ocr = 0;
+    for (const t of topics) {
+      for (const ex of t.examples) {
+        if (ex.basis !== "texto-ocr") continue;
+        ocr++;
+        expect(OCR_SOURCES_OK(ex.sourceId), `${t.id}: ${ex.persona}: la base OCR debe citar un PDF oficial`).toBe(true);
+        const hasNumber = /\d/.test([ex.situation, ex.today, ex.proposal, ex.takeaway, ex.calculation ?? ""].join(" "));
+        if (hasNumber) expect((ex.proposal + " " + (ex.calculation ?? "")).includes(OCR_MARKER), `${t.id}: ${ex.persona}`).toBe(true);
+      }
+    }
+    expect(ocr).toBeGreaterThan(10);
+  });
+
+  it("los ejemplos con base 'prensa' citan una fuente que no es oficial", () => {
+    for (const t of topics)
+      for (const ex of t.examples.filter((e) => e.basis === "prensa"))
+        expect(reg.sources.find((s) => s.id === ex.sourceId)?.officiality, `${t.id}: ${ex.persona}`).not.toBe("official");
+  });
+
+  it("los ejemplos no expresan montos en pesos ni prometen resultados", () => {
+    for (const t of topics) {
+      for (const ex of t.examples) {
+        const text = [ex.persona, ex.situation, ex.today, ex.proposal, ex.takeaway, ex.calculation ?? ""].join(" ");
+        expect(text, `${t.id}: ${ex.persona}`).not.toMatch(/\$\s?\d|\bCOP\b|\bpesos\b/i);
+        expect(text.toLowerCase(), `${t.id}: ${ex.persona}`).not.toMatch(/vas a pagar|vas a perder|seguro que|garantizado/);
+        expect(text.toLowerCase(), t.id).not.toContain("ficticio");
+        expect(text, t.id).not.toContain("—");
+      }
+    }
+  });
+
+  it("mientras la ley vigente no este verificada, la regla actual lo dice con la frase fija", () => {
+    for (const t of topics)
+      for (const ex of t.examples)
+        expect(ex.today.startsWith("Regla actual: pendiente de verificar en la ley vigente"), `${t.id}: ${ex.persona}`).toBe(true);
+  });
+
+  it("todo el frontmatter nuevo y el cuerpo estan libres de rayas largas y de la palabra ficticio", () => {
+    for (const r of readRawTopics()) {
+      expect(r.source, r.file).not.toContain("—");
+      expect(r.source.toLowerCase(), r.file).not.toContain("ficticio");
+    }
+  });
+
+  it("el esquema rechaza perfiles, ejemplos y bases invalidos", () => {
+    const t = topics[0]!;
+    const { body, ...fm } = t;
+    void body;
+    expect(TopicFrontmatter.safeParse({ ...fm, profiles: ["marciano"] }).success).toBe(false);
+    expect(TopicFrontmatter.safeParse({ ...fm, examples: [{ persona: "x" }] }).success).toBe(false);
+    expect(TopicFrontmatter.safeParse({ ...fm, examples: [{ ...t.examples[0]!, basis: "rumor" }] }).success).toBe(false);
+  });
+
+  it("cada ficha tiene al menos una fuente oficial", () => {
     for (const t of topics) {
       const official = t.sourceIds.filter((id) => reg.sources.find((s) => s.id === id)?.officiality === "official");
       expect(official.length, t.id).toBeGreaterThanOrEqual(1);
     }
   });
 
-  it("toda cifra leida de AP1 o P2 (OCR) lleva el marcador en la misma linea del MDX", () => {
-    let checked = 0;
-    for (const t of topics) {
-      for (const id of t.claimIds ?? []) {
-        const claim = reg.claims.find((c) => c.id === id)!;
-        // Cifras: numeros que no son solo la sigla de la version (P1, P2, AP1).
-        const hasFigure = /\d/.test(claim.text.replace(/\b(AP1|P1|P2)\b/g, ""));
-        if (!hasFigure || !claim.sourceIds.some((s) => OCR_SOURCES.has(s))) continue;
-        const lines = t.body.split("\n").filter((l) => l.includes(`{/* claim:${id} */}`));
-        expect(lines.length, `${t.id}: ${id} no aparece en el MDX`).toBeGreaterThan(0);
-        for (const l of lines) expect(l, `${t.id}: ${id}`).toContain(OCR_MARKER);
-        checked++;
-      }
-    }
-    expect(checked).toBeGreaterThan(10);
-  });
-
-  it("las afirmaciones nuevas son borradores y no tienen disposiciones con texto transcrito", () => {
-    for (const t of topics) {
-      for (const id of t.claimIds ?? []) expect(reg.claims.find((c) => c.id === id)?.editorialStatus, id).toBe("draft");
-      expect(t.body, t.id).toContain("<PendienteVerificacion>");
-    }
-  });
-
-  it("lo etiquetado como prensa o fuente secundaria no usa certeza oficial", () => {
-    const press = new Set(reg.sources.filter((s) => s.officiality !== "official").map((s) => s.id));
-    for (const c of reg.claims.filter((x) => x.id.startsWith("c-"))) {
-      if (c.sourceIds.every((s) => press.has(s))) expect(["official_text", "official_vote"], c.id).not.toContain(c.certainty);
-    }
+  it("el estado de cada ficha se deriva de eventos y las fichas de cajas reflejan la eliminacion reportada", () => {
+    const cajas = topics.find((t) => t.slug === "cajas-de-compensacion")!;
+    const all = (cajas.summary + cajas.notMeaning.join(" ") + cajas.body).toLowerCase();
+    expect(all).toContain("prensa");
+    expect(all).toContain("acta");
+    expect(cajas.body).toMatch(/33 y 34/);
   });
 });
+
+function OCR_SOURCES_OK(id: string): boolean {
+  return SOURCE_BASIS_OCR.has(id);
+}
 
 describe("content/legal-paths.json y glosario", () => {
   it("rutas: arbol A/B/C y tres canales con las URL exactas de docs/06", () => {
@@ -174,6 +217,6 @@ describe("content/legal-paths.json y glosario", () => {
       for (const sid of e.sourceIds) expect(srcs.find((s) => s.id === sid)?.officiality, sid).toBe("official");
     }
     for (const e of g) expect(e.definition + e.term, e.id).not.toContain("—");
-    expect(g.some((e) => e.term.includes("EJEMPLO FICTICIO"))).toBe(false);
+    expect(g.some((e) => /ficticio/i.test(e.term + e.definition))).toBe(false);
   });
 });

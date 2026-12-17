@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getRegistry } from "@/content/loader";
 import { getProjectBySlug, getProvisionData, getSourcesByIds, getVersion } from "@/content/queries";
-import { deriveProvisionStatus } from "@/domain/status/derive";
+import { provisionStatusById } from "@/lib/topic-status";
 import { PLACEHOLDER, withPlaceholder } from "@/lib/static-params";
 import { EmptyContent } from "@/ui/EmptyContent";
 import { CORPORATION_SHORT, STAGE_LABELS } from "@/lib/labels";
+import { Breadcrumbs } from "@/ui/Breadcrumbs";
 import { CertaintyLabel } from "@/ui/CertaintyLabel";
 import { SourceList } from "@/ui/SourceList";
 import { StatusBadge } from "@/ui/StatusBadge";
@@ -39,7 +39,6 @@ export default async function ProvisionPage({ params }: { params: Promise<Params
   const { provision, provisionVersions } = getProvisionData(provisionId);
   if (slug === PLACEHOLDER && !project) return <EmptyContent />;
   if (!project || !provision || provision.projectId !== project.id) notFound();
-  const events = getRegistry().events.filter((e) => e.projectId === project.id);
   const versionLabel = (legislativeVersionId: string) => {
     const v = getVersion(legislativeVersionId);
     return v ? `${v.name} · ${STAGE_LABELS[v.stage]} · ${CORPORATION_SHORT[v.corporation]}` : legislativeVersionId;
@@ -56,22 +55,20 @@ export default async function ProvisionPage({ params }: { params: Promise<Params
         }],
   );
   return (
-    <>
-      <p>
-        <Link className="text-blue-900 underline" href={`/proyectos/${project.slug}/`}>← {project.title}</Link>
-      </p>
-      <h1 className="text-2xl font-bold">{provision.label}</h1>
-      <StatusBadge status={deriveProvisionStatus(provision.id, events)} />
+    <div className="space-y-6">
+      <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Para profundizar" }, { label: project.popularName ?? project.title, href: `/proyectos/${project.slug}/` }, { label: provision.label }]} />
+      <h1 className="text-3xl font-semibold md:text-4xl">{provision.label}</h1>
+      <StatusBadge status={provisionStatusById(provision.id, project.id)} />
       {provisionVersions.map((pv) => {
         const version = getVersion(pv.legislativeVersionId);
         return (
-          <section key={pv.id} aria-labelledby={`h-${pv.id}`} className="space-y-2 rounded border border-slate-300 p-4">
+          <section key={pv.id} aria-labelledby={`h-${pv.id}`} className="space-y-2 rounded-xl border border-line p-4">
             <h2 id={`h-${pv.id}`} className="text-lg font-semibold">
               Artículo {pv.articleNumber}
               {pv.heading ? `: ${pv.heading}` : ""}
             </h2>
             {version ? (
-              <p className="text-sm text-slate-700">
+              <p className="text-sm text-muted">
                 {version.name} · {STAGE_LABELS[version.stage]} · {CORPORATION_SHORT[version.corporation]}{" "}
                 <CertaintyLabel certainty={version.certainty} />
               </p>
@@ -84,10 +81,10 @@ export default async function ProvisionPage({ params }: { params: Promise<Params
                   Texto oficial transcrito de {getSourcesByIds([pv.sourceId])[0]?.title ?? pv.sourceId}
                   {pv.sourceLocator ? `, ${pv.sourceLocator}` : ""}
                   {pv.textOrigin === "ocr" ? (
-                    <strong className="ml-1 block text-amber-950">Transcripción por OCR, pendiente de cotejo manual</strong>
+                    <strong className="ml-1 block text-cautionink">Transcripción por OCR, pendiente de cotejo manual</strong>
                   ) : null}
                 </figcaption>
-                <blockquote className="space-y-2 border-l-4 border-slate-400 pl-3">
+                <blockquote className="space-y-2 border-l-4 border-line pl-3">
                   {pv.fullText.split(/\n{2,}/).map((para, i) => (
                     <p key={i} className="whitespace-pre-line">{para}</p>
                   ))}
@@ -105,6 +102,6 @@ export default async function ProvisionPage({ params }: { params: Promise<Params
         );
       })}
       <VersionComparator versions={comparable} />
-    </>
+    </div>
   );
 }

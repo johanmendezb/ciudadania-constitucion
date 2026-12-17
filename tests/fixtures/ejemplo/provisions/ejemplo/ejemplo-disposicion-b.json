@@ -1,0 +1,32 @@
+{
+  "provision": {
+    "id": "ejemplo-disposicion-b",
+    "projectId": "ejemplo",
+    "topicIds": [],
+    "label": "[EJEMPLO] Disposición B"
+  },
+  "versions": [
+    {
+      "id": "ejemplo-disposicion-b-radicado",
+      "provisionId": "ejemplo-disposicion-b",
+      "legislativeVersionId": "ejemplo-radicado",
+      "articleNumber": "2",
+      "heading": "[EJEMPLO] Definiciones",
+      "fullText": "[EJEMPLO] Texto inventado de la disposición B en la versión radicada.",
+      "sourceId": "ejemplo-fuente-proyecto",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ejemplo-disposicion-b-primer-debate",
+      "provisionId": "ejemplo-disposicion-b",
+      "legislativeVersionId": "ejemplo-primer-debate",
+      "articleNumber": "3",
+      "heading": "[EJEMPLO] Definiciones",
+      "fullText": "[EJEMPLO] Texto inventado de la disposición B tras el primer debate.",
+      "sourceId": "ejemplo-fuente-ponencia",
+      "verificationStatus": "discrepancy",
+      "editorialStatus": "draft"
+    }
+  ]
+}

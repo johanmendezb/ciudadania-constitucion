@@ -1,13 +1,5 @@
 [
   {
-    "id": "ejemplo-ficticio-cambio-1",
-    "date": "2000-03-03",
-    "summary": "[EJEMPLO FICTICIO] Rectificación de la fecha de un evento de demostración.",
-    "affectedIds": [
-      "ejemplo-ficticio-ev-a-camara-original"
-    ]
-  },
-  {
     "id": "correccion-2026-12-17-fecha-votaciones-senado",
     "date": "2026-12-17",
     "summary": "Las votaciones del Senado ocurrieron en la noche del 16 de diciembre; los reportes de prensa son del 17. Antes se fechaban por la fecha del reporte.",

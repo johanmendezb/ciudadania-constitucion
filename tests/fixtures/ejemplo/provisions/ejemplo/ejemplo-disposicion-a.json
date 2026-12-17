@@ -1,0 +1,35 @@
+{
+  "provision": {
+    "id": "ejemplo-disposicion-a",
+    "projectId": "ejemplo",
+    "topicIds": [],
+    "label": "[EJEMPLO] Disposición A"
+  },
+  "versions": [
+    {
+      "id": "ejemplo-disposicion-a-radicado",
+      "provisionId": "ejemplo-disposicion-a",
+      "legislativeVersionId": "ejemplo-radicado",
+      "articleNumber": "1",
+      "heading": "[EJEMPLO] Objeto",
+      "fullText": "[EJEMPLO] Texto inventado de la disposición A en la versión radicada. No es contenido jurídico.",
+      "plainSummary": "[EJEMPLO] Resumen inventado.",
+      "sourceId": "ejemplo-fuente-proyecto",
+      "sourceLocator": "página ficticia 1",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "ejemplo-disposicion-a-primer-debate",
+      "provisionId": "ejemplo-disposicion-a",
+      "legislativeVersionId": "ejemplo-primer-debate",
+      "articleNumber": "2",
+      "heading": "[EJEMPLO] Objeto",
+      "fullText": null,
+      "changesFromPrevious": "[EJEMPLO] La numeración cambia de 1 a 2 para ilustrar que la disposición es estable aunque el número varíe.",
+      "sourceId": "ejemplo-fuente-ponencia",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

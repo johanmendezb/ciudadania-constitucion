@@ -3,11 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getRegistry } from "@/content/loader";
 import { getProjectBySlug, getProjectData, getSourcesByIds } from "@/content/queries";
-import { deriveProjectStatus, deriveProvisionStatus } from "@/domain/status/derive";
+import { deriveProjectStatus } from "@/domain/status/derive";
+import { provisionStatusById } from "@/lib/topic-status";
 import { PLACEHOLDER, withPlaceholder } from "@/lib/static-params";
 import { EmptyContent } from "@/ui/EmptyContent";
 import { formatDate } from "@/lib/format";
 import { CORPORATION_SHORT, EVENT_TYPE_LABELS, STAGE_LABELS } from "@/lib/labels";
+import { Breadcrumbs } from "@/ui/Breadcrumbs";
 import { CertaintyLabel } from "@/ui/CertaintyLabel";
 import { SourceList } from "@/ui/SourceList";
 import { StatusBadge } from "@/ui/StatusBadge";
@@ -34,18 +36,19 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
   const { versions, provisions, events } = getProjectData(project.id);
   const publicEvents = [...events].sort((a, b) => (a.date < b.date ? -1 : 1));
   return (
-    <>
-      <h1 className="text-2xl font-bold">{project.title}</h1>
+    <div className="space-y-8">
+      <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Para profundizar" }, { label: project.popularName ?? project.title }]} />
+      <h1 className="text-3xl font-semibold md:text-4xl">{project.title}</h1>
       <p>{project.summary}</p>
       <StatusBadge status={deriveProjectStatus(project.id, events)} />
 
       <section aria-labelledby="versiones" className="space-y-3">
-        <h2 id="versiones" className="text-xl font-semibold">Versiones del texto</h2>
-        <ol className="space-y-3 border-l-4 border-slate-300 pl-4">
+        <h2 id="versiones" className="text-2xl font-semibold">Versiones del texto</h2>
+        <ol className="space-y-3 border-l-4 border-line pl-4">
           {versions.map((v) => (
             <li key={v.id}>
               <p className="font-medium">{v.name}</p>
-              <p className="text-sm text-slate-700">
+              <p className="text-sm text-muted">
                 {STAGE_LABELS[v.stage]} · {CORPORATION_SHORT[v.corporation]}
                 {v.publishedAt ? ` · ${formatDate(v.publishedAt)}` : ""}
                 {v.isMajority ? "" : " · no es la ponencia mayoritaria"}
@@ -57,26 +60,26 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
       </section>
 
       <section aria-labelledby="disposiciones" className="space-y-3">
-        <h2 id="disposiciones" className="text-xl font-semibold">Disposiciones</h2>
+        <h2 id="disposiciones" className="text-2xl font-semibold">Disposiciones</h2>
         <ul className="space-y-4">
           {provisions.map((pr) => (
             <li key={pr.id} className="space-y-2">
-              <Link className="font-medium text-blue-900 underline" href={`/proyectos/${project.slug}/articulos/${pr.id}/`}>
+              <Link className="font-medium" href={`/proyectos/${project.slug}/articulos/${pr.id}/`}>
                 {pr.label}
               </Link>
-              <StatusBadge status={deriveProvisionStatus(pr.id, events)} />
+              <StatusBadge status={provisionStatusById(pr.id, project.id)} />
             </li>
           ))}
         </ul>
       </section>
 
       <section aria-labelledby="eventos" className="space-y-3">
-        <h2 id="eventos" className="text-xl font-semibold">Historial de eventos</h2>
+        <h2 id="eventos" className="text-2xl font-semibold">Historial de eventos</h2>
         <ul className="space-y-2 text-sm">
           {publicEvents.map((e) => {
             const superseded = events.some((o) => o.supersedesEventId === e.id);
             return (
-              <li key={e.id} className="rounded border border-slate-300 p-2">
+              <li key={e.id} className="rounded-xl border border-line p-2">
                 {formatDate(e.date)}{e.endDate ? ` al ${formatDate(e.endDate)}` : ""} · {CORPORATION_SHORT[e.corporation]} · {EVENT_TYPE_LABELS[e.eventType]}{" "}
                 <CertaintyLabel certainty={e.certainty} />
                 {superseded ? <strong> (sustituido por una rectificación posterior)</strong> : null}
@@ -88,9 +91,9 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
       </section>
 
       <section aria-labelledby="fuentes" className="space-y-3">
-        <h2 id="fuentes" className="text-xl font-semibold">Fuentes</h2>
+        <h2 id="fuentes" className="text-2xl font-semibold">Fuentes</h2>
         <SourceList sources={getSourcesByIds(project.sourceIds)} />
       </section>
-    </>
+    </div>
   );
 }

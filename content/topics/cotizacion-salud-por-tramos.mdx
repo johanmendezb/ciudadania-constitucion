@@ -1,7 +1,7 @@
 ---
 id: cotizacion-salud-por-tramos
 slug: cotizacion-salud-por-tramos
-title: "Cotización a salud por tramos de ingreso"
+title: "Cotización a salud: cuánto aportaría cada quien según su ingreso"
 projectId: pl-477-2026
 provisionIds:
   - pl-477-2026-salud-ley-100-art-204
@@ -33,77 +33,79 @@ sourceIds:
   - src-infobae-plenarias-20261217
   - src-actualicese-ponencia-segundo-debate-20261215
   - src-funcionpublica-decreto-1737-2015
+question: "¿Me descontarían más para salud?"
+summary: "Es una propuesta que todavía se discute en el Congreso. El porcentaje de salud que paga el trabajador subiría por tramos según cuántos salarios mínimos gane, y los independientes tendrían tasas escalonadas. El aporte del empleador seguiría en 8,5%."
+profiles:
+  - trabajador
+  - independiente
+  - empresa
+whoIsAffected:
+  - "Trabajadores con contrato que ganen más de 2 SMLMV al mes. SMLMV es el salario mínimo mensual que el Gobierno fija cada año. El proyecto radicado dice que el aumento no aplica a quienes ganan 2 SMLMV o menos."
+  - "Trabajadores independientes, porque la tabla se aplica sobre su ingreso base de cotización (IBC), que es el ingreso sobre el que calculan su aporte."
+  - "Personas de regímenes especiales y de excepción (sistemas de salud propios de ciertos grupos), porque su aporte subiría 1,5 o 2,5 puntos según el ingreso."
+whoIsNot:
+  - "Trabajadores con contrato que ganen hasta 2 SMLMV: la tabla propuesta les deja 4%."
+  - "Empleadores: según el texto, su aporte se mantiene en 8,5%. Cómo se combina con la exoneración de aportes no se calculó."
+  - "El Gobierno dijo en la ponencia de primer debate que los independientes solo pagarían más si ganan más de 5 SMLMV; no se verificó que el articulado lo diga."
+examples:
+  - persona: "Laura, cajera, gana 1,5 salarios mínimos"
+    situation: "Trabaja con contrato y su ingreso base de cotización es 1,5 SMLMV al mes."
+    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy el trabajador aporta 4%."
+    proposal: "Estaría en el tramo de más de 1 y hasta 2 SMLMV, con 4%. Aportaría unos 0,06 SMLMV al mes. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Según la tabla, el porcentaje de Laura no cambiaría frente al 4% que indica la exposición de motivos (por verificar)."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-salud-ley-100-art-204-seg
+    calculation: "1) Ingreso: 1,5 SMLMV, tramo de más de 1 y hasta 2 SMLMV, 4%. 2) Aporte = 1,5 x 4% = 0,06 SMLMV al mes. Se supone que el ingreso base de cotización es igual a su sueldo."
+  - persona: "Camilo, profesional de una empresa, gana 4,5 salarios mínimos"
+    situation: "Trabaja con contrato y su ingreso base de cotización es 4,5 SMLMV al mes."
+    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy el trabajador aporta 4%."
+    proposal: "Estaría en el tramo de más de 4 y hasta 5 SMLMV, con 6%. Aportaría unos 0,27 SMLMV al mes, frente a 0,18 SMLMV con el 4% que indica la exposición de motivos. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Camilo podría aportar unos 0,09 SMLMV más al mes, menos de una décima parte de un salario mínimo."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-salud-ley-100-art-204-seg
+    calculation: "1) Tramo de más de 4 y hasta 5 SMLMV: 6%. 2) Propuesta: 4,5 x 6% = 0,27 SMLMV. 3) Con el 4% de la exposición de motivos: 4,5 x 4% = 0,18 SMLMV. 4) Diferencia: 0,27 - 0,18 = 0,09 SMLMV al mes. Se supone que el porcentaje del tramo se aplica a todo el ingreso base de cotización, como dice el texto, y que ese ingreso es su sueldo."
+  - persona: "Sandra, diseñadora independiente, ingresa 8 salarios mínimos al mes"
+    situation: "Es independiente. Su ingreso base de cotización sería el 40% de sus ingresos, según la exposición de motivos del radicado y lo dicho por el Gobierno en la ponencia de primer debate."
+    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy el independiente aporta 12,5% sobre un ingreso base equivalente al 40% de sus ingresos."
+    proposal: "Su ingreso base sería de 3,2 SMLMV, en el tramo de más de 2 y hasta 4 SMLMV, con 13%. Aportaría unos 0,416 SMLMV al mes, frente a 0,40 SMLMV con el 12,5%. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Sandra podría aportar unos 0,016 SMLMV más al mes, una diferencia pequeña."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-salud-ley-100-art-204-seg
+    calculation: "1) Ingreso base: 40% x 8 = 3,2 SMLMV. 2) Tramo de más de 2 y hasta 4 SMLMV: 13%. 3) Propuesta: 3,2 x 13% = 0,416 SMLMV. 4) Con 12,5%: 3,2 x 12,5% = 0,40 SMLMV. 5) Diferencia: 0,016 SMLMV al mes."
+notMeaning:
+  - "No es un cálculo exacto para una persona: falta el tope máximo del ingreso base de cotización y el valor del salario mínimo de 2027."
+  - "El aporte del empleador de 8,5% no sube en esta tabla. Para empleadores exonerados hay una combinación con la exoneración de aportes que no se calculó."
+  - "Las cifras de recaudo del proyecto radicado no son el efecto del texto actual."
+  - "No es ley. Un proyecto no es norma vigente, y un artículo aprobado en una cámara no es automáticamente parte de la ley final."
+pending:
+  - "Texto vigente del artículo 204 de la Ley 100 de 1993 y del artículo 10 de la Ley 1122 de 2007: no consultados en fuente primaria."
+  - "El inicio del artículo en el texto aprobado y en la ponencia de segundo debate se perdió en la lectura automática (OCR); falta lectura visual del PDF."
+  - "Si el articulado final aclara que los independientes pagan más solo desde 5 SMLMV, como dijo el Gobierno."
+  - "Tope máximo del ingreso base de cotización."
+  - "Cifras de recaudo del proyecto radicado y de ANIF: no se usan."
+  - "Estado en ambas cámaras por acta o registro oficial."
+  - "Revisión de una persona experta en derecho laboral y seguridad social: pendiente."
 ---
 
-## En una frase
+## En pocas palabras
 
-El proyecto propone que la cotización a salud a cargo del trabajador dependiente aumente por tramos según sus salarios mínimos mensuales legales vigentes (SMLMV), mientras la del empleador se mantiene en 8,5%, y que los independientes cotizen con tasas escalonadas sobre su ingreso base de cotización (IBC). Es una propuesta en trámite: la cotización vigente no cambia mientras no haya ley sancionada y publicada.
+Hoy, según la exposición de motivos del proyecto, el trabajador con contrato aporta 4% de su ingreso a salud y el empleador 8,5% (por verificar en la ley vigente). El proyecto propone una tabla con porcentajes que suben por tramos para el trabajador: 4% hasta 2 SMLMV, 4,5% de 2 a 3, 5% de 3 a 4, 6% de 4 a 5, y así hasta 9% entre 20 y 25 SMLMV. Para independientes iría de 12,5% a 15,5%. SMLMV es el salario mínimo mensual que fija el Gobierno cada año.
 
-## A quién podría afectar
+## Ejemplos
 
-Hipótesis con respaldo en la exposición de motivos del radicado, no cálculo.
+Cada ejemplo muestra una persona, el porcentaje que le tocaría en la tabla propuesta y la diferencia con lo que dice la exposición de motivos del proyecto sobre hoy.
 
-- Trabajadores dependientes con ingreso mayor a 2 SMLMV. El radicado afirma que "el incremento en las tasas de cotización no aplica a los trabajadores con ingresos iguales o inferiores a 2 SMLMV". {/* claim:c-sal-75 */}
-- Trabajadores independientes, porque la tabla se aplica sobre su IBC. La ponencia de primer debate registra la aclaración del Gobierno de que el IBC es el 40% del ingreso y que solo pagarían más quienes ganen más de 5 SMLMV, "lo que se precisará en el articulado"; no se verificó que el articulado lo precise. {/* claim:c-sal-p1-ibc40 */}
-- Afiliados a regímenes especiales y de excepción, por el incremento adicional previsto.
+## Cómo va en el Congreso
 
-## Ejemplo
+Sigue en trámite: la prensa del 17 de diciembre de 2026 dice que la Cámara no alcanzó a votarlo, y no hay estado reportado en el Senado.
 
-<EjemploIlustrativo>
+## Lo que no significa
 
-Esta ficha no incluye ningún ejemplo numérico. Calcular cuánto aumentaría la cotización de un trabajador concreto exige su IBC, el tope máximo de IBC y el valor del SMLMV de 2027, y todavía no existe una prueba unitaria con fórmula visible. Por eso no se calcula.
+Los ejemplos no son un cálculo para una persona real, y nada de esto es ley todavía.
 
-</EjemploIlustrativo>
+## Para profundizar
 
-## Estado
-
-El texto de cada disposición figura en el texto aprobado en primer debate por las comisiones económicas conjuntas (3 y 4 de diciembre de 2026), publicado por la Cámara. Es un hecho oficial, no una votación verificada con acta. Cada número de artículo vale solo dentro de su versión.
-
-<EstadoDerivado />
-
-Estado en las plenarias, solo por prensa y sin acta oficial:
-
-- Prensa (La Silla Vacía, 17-12): la Cámara "no alcanzó a votar" la cotización a salud por tramos. No hay estado reportado para el Senado, y el artículo no figura entre los aprobados ni los retirados que reporta Infobae. {/* claim:c-sal-lasilla */}
-- Fuente secundaria (ANIF, corte 15-12): las tablas de trabajadores e independientes "quedaron iguales (art. 31)" entre la ponencia de primer debate y el texto aprobado, y la ponencia de segundo debate no cambia. La lectura del art. 31 en las páginas 61 y 62 de la ponencia de segundo debate coincide (cifra leída por OCR, pendiente de revisión manual). {/* claim:c-sal-anif */}
-- Prensa (Actualícese, 15-12): describe "porcentajes progresivos según el nivel de ingresos medido en salarios mínimos" y, para independientes, tasas "de 12,5 % a 15,5 %" (cifra leída por OCR, pendiente de revisión manual). {/* claim:c-sal-actualicese */}
-- No hay conciliación, sanción ni publicación. Un proyecto no es norma vigente.
-
-## Qué dice el artículo
-
-Lo que propone el texto de cada versión (fuente oficial), para el art. 204 de la Ley 100 de 1993: radicado art. 21, ponencia de primer debate art. 27, texto aprobado art. 31 y ponencia de segundo debate art. 31.
-
-- Trabajador dependiente en la ponencia de primer debate, el texto aprobado y la ponencia de segundo debate (cotización del trabajador, por rango de ingreso en SMLMV): hasta 1, 4%; más de 1 a 2, 4%; más de 2 a 3, 4,5%; más de 3 a 4, 5%; más de 4 a 5, 6%; más de 5 a 10, 7%; más de 10 a 15, 8%; más de 15 a 20, 8,5%; más de 20 a 25, 9%. (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-sal-p1-tabla */}
-- Trabajador dependiente en el texto radicado: hasta 1, 4%; más de 1 a 2, 4%; más de 2 a 4, 5,5%; más de 4 a 5, 6%; más de 5 a 10, 6,5%; más de 10 a 15, 7%; más de 15 a 20, 7,5%; más de 20 a 25, 8%. {/* claim:c-sal-rad-tabla */}
-- Empleador: la cotización se mantiene en 8,5% (la ponencia de primer debate trae "del 8.5%"). {/* claim:c-sal-empleador */}
-- Independientes (tasa sobre su IBC), igual en las cuatro versiones: 12,5% hasta 2 SMLMV; 13% de 2 a 4; 13,5% de 4 a 5; 14% de 5 a 10; 14,5% de 10 a 15; 15% de 15 a 20; 15,5% de 20 a 25. (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-sal-indep */}
-- La ponencia de primer debate y el texto aprobado dicen que la tabla de independientes se aplica "con su Ingreso Base de Cotización (IBC), calculado conforme a las disposiciones legales vigentes". (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-sal-ibc */}
-- Regímenes especiales y de excepción: el aporte a cargo del empleador "se mantendrá en el 1,5%" y el de los trabajadores se incrementa en 1,5 puntos para IBC mayor a 2 y hasta 3 SMLMV y en 2,5 puntos para IBC mayor a 3 SMLMV. (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-sal-especiales */}
-- Vigencia: "a partir del primero (1°) de enero del año 2027" (ponencia de primer debate), condicionada a que la ley esté sancionada. {/* claim:c-sal-vigencia */}
-- Régimen actual, según la exposición de motivos del radicado (no el texto vigente del art. 204): el trabajador dependiente aporta 4% y el empleador 8,5%; el independiente cubre 12,5% sobre un IBC equivalente al 40% de sus ingresos. {/* claim:c-sal-vigente-rad */}
-- Dato de la ponencia de segundo debate relacionado: el art. 31 también modifica el parágrafo 4 de la exoneración de aportes (ver la ficha de exoneración de aportes).
-
-<TextoOficial />
-
-<PendienteVerificacion>
-
-- Texto vigente del art. 204 de la Ley 100 de 1993 y del art. 10 de la Ley 1122 de 2007 en fuente primaria: no consultados.
-- Inicio del art. 31 del texto aprobado y de la ponencia de segundo debate: el OCR perdió las primeras líneas, incluida la tasa del empleador de 8,5%; falta lectura visual.
-- Si el articulado final precisa que los independientes solo pagan más desde 5 SMLMV, como anunció el Gobierno en la ponencia de primer debate.
-- Tope máximo de IBC.
-- El radicado trae en su exposición una Tabla 2 con rangos y tasas que no coincide con el articulado: son dos formas de presentar el esquema del radicado, y no se usó la Tabla 2.
-- Cifras de recaudo: la ponencia de primer debate cita "recaudo cercano a $4,8 billones por empleados y $0,2 billones por independientes" para la propuesta del Gobierno con tarifas "desde el 4 % hasta el 8 %", y ANIF +0,27% del PIB en 2027; son cifras del radicado, no de las ponencias. No se usan. {/* claim:c-sal-recaudo */}
-- Estado en ambas cámaras por acta o registro oficial.
-- Revisión profesional laboral y de seguridad social: pendiente.
-
-</PendienteVerificacion>
-
-## Qué no significa
-
-- No es un cálculo del aumento de la cotización de una persona concreta: exige IBC, tope de IBC y SMLMV de 2027.
-- La cotización del empleador de 8,5% no sube en estas tablas; para empleadores exonerados hay una interacción con la exoneración de aportes que no se calculó.
-- Las cifras de recaudo del radicado no son el efecto del texto de las ponencias.
-- Un artículo aprobado en una cámara no es automáticamente parte de la ley final, y un proyecto no es norma vigente.
-
-## Fuentes y método
-
-<FuentesTema />
+- [Cotización a salud (Ley 100, art. 204)](/proyectos/pl-477-2026/articulos/pl-477-2026-salud-ley-100-art-204/)

@@ -1,6 +1,145 @@
 @import "tailwindcss";
 
-:focus-visible {
-  outline: 3px solid #1d4ed8;
-  outline-offset: 2px;
+/* Tokens de diseno. Paleta calida y neutral (verde azulado + ambar); el rojo solo para advertencias. */
+:root {
+  color-scheme: light dark;
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --surface-2: #f3eee5;
+  --ink: #1b2a2a;
+  --muted: #465453;
+  --line: #ddd5c5;
+  --primary: #0f6b5c;
+  --on-primary: #ffffff;
+  --primary-soft: #dcefe9;
+  --primary-ink: #0a4d42;
+  --accent-soft: #fff1c9;
+  --accent-ink: #5c3d00;
+  --accent-line: #d89b1d;
+  --caution-soft: #fff4d6;
+  --caution-ink: #5c3d00;
+  --caution-line: #b9801a;
+  --danger-soft: #fdecea;
+  --danger-ink: #7a1f1f;
+  --danger-line: #b3382f;
+  --shadow: 0 1px 2px rgb(27 42 42 / 0.06), 0 6px 18px rgb(27 42 42 / 0.07);
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111a19;
+    --surface: #182322;
+    --surface-2: #1f2d2c;
+    --ink: #eaf1ef;
+    --muted: #b0bfbc;
+    --line: #314240;
+    --primary: #5cc9b0;
+    --on-primary: #08201c;
+    --primary-soft: #1a3a35;
+    --primary-ink: #8fe0cd;
+    --accent-soft: #3a2f10;
+    --accent-ink: #f6dc94;
+    --accent-line: #c8921c;
+    --caution-soft: #342a10;
+    --caution-ink: #f3d68a;
+    --caution-line: #a8791d;
+    --danger-soft: #3a1c1c;
+    --danger-ink: #f7bcbc;
+    --danger-line: #c2554b;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 6px 18px rgb(0 0 0 / 0.3);
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-onprimary: var(--on-primary);
+  --color-primarysoft: var(--primary-soft);
+  --color-primaryink: var(--primary-ink);
+  --color-accentsoft: var(--accent-soft);
+  --color-accentink: var(--accent-ink);
+  --color-accentline: var(--accent-line);
+  --color-cautionsoft: var(--caution-soft);
+  --color-cautionink: var(--caution-ink);
+  --color-cautionline: var(--caution-line);
+  --color-dangersoft: var(--danger-soft);
+  --color-dangerink: var(--danger-ink);
+  --color-dangerline: var(--danger-line);
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-display), ui-serif, Georgia, serif;
+  --shadow-card: var(--shadow);
+}
+
+html {
+  font-size: 18px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+@layer base {
+  a {
+    color: var(--primary-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  button, summary { cursor: pointer; }
+  summary { min-height: 44px; }
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+abbr[title] {
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
+
+/* Componentes reutilizables */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.card-link { text-decoration: none; color: inherit; display: block; transition: transform 0.15s, border-color 0.15s; }
+.card-link:hover { border-color: var(--primary); transform: translateY(-2px); }
+.card-link:hover .card-title { text-decoration: underline; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 44px; padding: 0.55rem 1.1rem; border-radius: 999px; font-weight: 600;
+  background: var(--primary); color: var(--on-primary); text-decoration: none;
+}
+.btn:hover { filter: brightness(1.08); text-decoration: none; }
+.btn-ghost { background: transparent; color: var(--primary-ink); border: 2px solid var(--primary); }
+.prose-civic { max-width: 68ch; }
+.prose-civic p, .prose-civic ul, .prose-civic ol { margin-block: 0.75rem; }

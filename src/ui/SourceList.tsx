@@ -12,14 +12,14 @@ export function SourceList({ sources }: { sources: Source[] }) {
   return (
     <ul className="space-y-3">
       {sources.map((s) => (
-        <li key={s.id} id={s.id} className="rounded border border-slate-300 p-3">
-          <a className="font-medium text-blue-900 underline" href={s.url} rel="noopener noreferrer">
+        <li key={s.id} id={s.id} className="rounded-xl border border-line bg-surface p-3">
+          <a className="font-medium" href={s.url} rel="noopener noreferrer">
             {s.title}
           </a>
-          <p className="text-sm text-slate-700">
+          <p className="text-sm text-muted">
             {s.publisher} · {OFFICIALITY[s.officiality]} · consultada el {formatDate(s.accessedAt)}
           </p>
-          {s.notes ? <p className="text-sm text-slate-700">{s.notes}</p> : null}
+          {s.notes ? <p className="text-sm text-muted">{s.notes}</p> : null}
         </li>
       ))}
     </ul>

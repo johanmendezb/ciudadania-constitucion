@@ -2,8 +2,10 @@ import { expect, test } from "@playwright/test";
 
 const ALL = [
   "/",
-  "/proyectos/ejemplo-ficticio/",
-  "/proyectos/ejemplo-ficticio/articulos/ejemplo-ficticio-disposicion-a/",
+  "/como-me-afecta/",
+  "/como-me-afecta/trabajador/",
+  "/como-me-afecta/empresa/",
+  "/temas/",
   "/proyectos/pl-477-2026/",
   "/proyectos/pl-477-2026/articulos/pl-477-2026-art-7-facultades-extraordinarias/",
   "/proyectos/pl-477-2026/articulos/pl-477-2026-cajas-adres/",
@@ -40,24 +42,6 @@ for (const path of ALL) {
   });
 }
 
-test("ficha del articulo 7: siete partes, ejemplo etiquetado y texto oficial transcrito", async ({ page }) => {
-  await page.goto("/temas/articulo-7-facultades-extraordinarias/");
-  const h2s = await page.getByRole("heading", { level: 2 }).allInnerTexts();
-  expect(h2s).toEqual([
-    "En una frase", "A quién podría afectar", "Ejemplo", "Estado", "Qué dice el artículo", "Qué no significa", "Fuentes y método",
-  ]);
-  await expect(page.getByText("Ejemplo ilustrativo, solo propuesta")).toBeVisible();
-  await expect(page.getByText("Texto oficial aún no transcrito")).toHaveCount(0);
-  await expect(page.getByText("Facultades extraordinarias para la reorganización y eficiencia del Estado").first()).toBeVisible();
-  await expect(page.getByText("Pendiente:").first()).toBeVisible();
-  await expect(page.getByText("105 a favor, 52 en contra")).toBeVisible();
-});
-
-test("ficha de cajas avisa que el art. 22 del radicado no es el de segundo debate", async ({ page }) => {
-  await page.goto("/temas/cajas-de-compensacion/");
-  await expect(page.getByText("no es el art. 22 de la ponencia de segundo debate")).toBeVisible();
-});
-
 test("rutas ciudadanas: arbol A/B/C, canales con URL exactas y lista de lo que no debe hacer", async ({ page }) => {
   await page.goto("/rutas-ciudadanas/");
   for (const letter of ["A.", "B.", "C."]) await expect(page.getByRole("heading", { level: 3, name: new RegExp(`^${letter}`) })).toBeVisible();
@@ -72,31 +56,59 @@ test("glosario: siglas expandidas con fuente y sin terminos omitidos", async ({ 
   await expect(page.getByText("Tutela", { exact: true })).toBeVisible();
 });
 
-test("inicio: tres accesos y enlaces a las fichas", async ({ page }) => {
+test("inicio: selector de perfiles, temas y herramientas", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("link", { name: "Entiende los cambios" })).toBeVisible();
-  await expect(page.getByRole("button", { name: /Simula tu caso/ })).toBeDisabled();
-  await expect(page.getByRole("link", { name: "Conoce tus herramientas ciudadanas" })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Artículo 7: facultades extraordinarias/ })).toBeVisible();
-  await expect(page.getByRole("link", { name: /Cajas de compensación familiar y FOSFEC/ })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "¿Quién eres?" })).toBeVisible();
+  await expect(page.locator('main a[href^="/como-me-afecta/"]')).toHaveCount(7);
+  await expect(page.getByRole("heading", { level: 2, name: "Los temas más importantes" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Cómo usar esta página" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Ver mis herramientas ciudadanas" })).toBeVisible();
+  await expect(page.getByText("No necesitas presentar una tutela para ejercer tu ciudadanía")).toBeVisible();
+  expect(await page.locator('a[href^="/temas/"]').count()).toBeGreaterThanOrEqual(6);
 });
 
-for (const slug of ["renta-personas-naturales", "exoneracion-aportes-3-smlmv", "cotizacion-salud-por-tramos", "sobretasa-de-renta"]) {
-  test(`ficha ${slug}: siete partes, caja de pendientes y marcador de OCR`, async ({ page }) => {
-    await page.goto(`/temas/${slug}/`);
-    const h2s = await page.getByRole("heading", { level: 2 }).allInnerTexts();
-    expect(h2s).toEqual([
-      "En una frase", "A quién podría afectar", "Ejemplo", "Estado", "Qué dice el artículo", "Qué no significa", "Fuentes y método",
-    ]);
-    await expect(page.getByText("Pendiente de verificación", { exact: true })).toBeVisible();
-    await expect(page.getByText("Ejemplo ilustrativo, solo propuesta")).toBeVisible();
-    await expect(page.getByText("(cifra leída por OCR, pendiente de revisión manual)").first()).toBeVisible();
-  });
-}
+test("pagina de perfil: temas con enlace al tema completo", async ({ page }) => {
+  await page.goto("/como-me-afecta/trabajador/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("trabajador");
+  await expect(page.getByRole("link", { name: /Ver tema completo/ }).first()).toBeVisible();
+});
 
-test("inicio: enlaces a las cuatro fichas nuevas", async ({ page }) => {
+test("tema: pregunta como H1, estado en palabras y ficha completa", async ({ page }) => {
+  await page.goto("/temas/sobretasa-de-renta/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("?");
+  await expect(page.getByRole("heading", { level: 2, name: "¿En qué va?" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Para profundizar" })).toBeVisible();
+  await expect(page.getByText("Todavía no es ley.")).toBeVisible();
+});
+
+test("tema: un ejemplo con OCR muestra la advertencia en la fuente", async ({ page }) => {
+  await page.goto("/temas/sobretasa-de-renta/");
+  const ocr = page.locator("article", { hasText: "Texto oficial leído por OCR" }).first();
+  if ((await ocr.count()) === 0) test.skip(true, "ningun ejemplo con base texto-ocr");
+  await ocr.getByText("Fuente", { exact: true }).click();
+  await expect(ocr.getByText(/pendientes de cotejo manual/)).toBeVisible();
+});
+
+test("rutas ciudadanas: enlazadas desde la navegacion", async ({ page }) => {
   await page.goto("/");
-  for (const name of [/Impuesto de renta de personas naturales/, /Exoneración de aportes/, /Cotización a salud/, /Sobretasa de renta/]) {
-    await expect(page.getByRole("link", { name })).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "Principal" }).getByRole("link", { name: "Herramientas ciudadanas" })).toBeVisible();
+});
+
+test("ninguna pagina dice 'ficticio'", async ({ page }) => {
+  for (const path of ALL) {
+    await page.goto(path);
+    const text = await page.locator("body").innerText();
+    expect(text.toLowerCase(), path).not.toContain("ficticio");
   }
+});
+
+test("menu movil: se abre y navega", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.goto("/");
+  const toggle = page.getByRole("button", { name: "Menú" });
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await toggle.click();
+  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  await page.getByRole("navigation", { name: "Principal" }).getByRole("link", { name: "Temas" }).click();
+  await expect(page).toHaveURL(/\/temas\/$/);
 });

@@ -33,9 +33,9 @@ export function VersionComparator({ versions }: { versions: ComparableVersion[] 
   const anyOcr = base?.textOrigin === "ocr" || after?.textOrigin === "ocr";
 
   return (
-    <section aria-labelledby={`${baseId}-h`} className="space-y-3 rounded border border-slate-300 p-4">
+    <section aria-labelledby={`${baseId}-h`} className="space-y-3 rounded-xl border border-line p-4">
       <h2 id={`${baseId}-h`} className="text-lg font-semibold">Comparar versiones</h2>
-      <p className="text-sm text-slate-700">
+      <p className="text-sm text-muted">
         Elija dos versiones de esta disposición. Se muestra qué palabras se quitaron y cuáles se agregaron al pasar del
         texto base al texto comparado. Cada versión conserva su propia cámara y etapa: este comparador no mezcla textos.
       </p>
@@ -44,7 +44,7 @@ export function VersionComparator({ versions }: { versions: ComparableVersion[] 
           <label htmlFor={baseId} className="block text-sm font-medium">Versión base</label>
           <select
             id={baseId}
-            className="mt-1 rounded border border-slate-500 bg-white p-2"
+            className="mt-1 rounded-xl border border-line bg-surface p-2"
             value={baseKey}
             onChange={(e) => setBaseKey(e.target.value)}
           >
@@ -57,7 +57,7 @@ export function VersionComparator({ versions }: { versions: ComparableVersion[] 
           <label htmlFor={afterId} className="block text-sm font-medium">Versión comparada</label>
           <select
             id={afterId}
-            className="mt-1 rounded border border-slate-500 bg-white p-2"
+            className="mt-1 rounded-xl border border-line bg-surface p-2"
             value={afterKey}
             onChange={(e) => setAfterKey(e.target.value)}
           >
@@ -68,7 +68,7 @@ export function VersionComparator({ versions }: { versions: ComparableVersion[] 
         </div>
       </div>
       {anyOcr ? (
-        <p className="rounded border-2 border-amber-800 bg-amber-50 p-2 text-sm text-amber-950">
+        <p className="rounded-xl border-2 border-cautionline bg-cautionsoft text-cautionink p-2 text-sm text-cautionink">
           Al menos una de las versiones es una transcripción por OCR, pendiente de cotejo manual. Algunas diferencias
           pueden ser errores de lectura y no cambios reales del texto.
         </p>
@@ -91,7 +91,7 @@ export function VersionComparator({ versions }: { versions: ComparableVersion[] 
           data-testid="diff-output"
           tabIndex={0}
           aria-label="Diferencias entre las dos versiones"
-          className="whitespace-pre-wrap rounded border border-slate-400 p-3 leading-relaxed"
+          className="whitespace-pre-wrap rounded-xl border border-line p-3 leading-relaxed"
         >
           {result.parts.map((p, i) =>
             p.kind === "added" ? (

@@ -1,7 +1,7 @@
 ---
 id: exoneracion-aportes-3-smlmv
 slug: exoneracion-aportes-3-smlmv
-title: "Exoneración de aportes de empleadores hasta 3 SMLMV"
+title: "Aportes de nómina de las empresas: qué cambiaría con el tope de 3 salarios mínimos"
 projectId: pl-477-2026
 provisionIds:
   - pl-477-2026-aportes-et-114-1
@@ -35,78 +35,86 @@ sourceIds:
   - src-funcionpublica-ley-1636-2013
   - src-funcionpublica-ley-789-2002
   - src-funcionpublica-decreto-1737-2015
+question: "¿Mi empresa pagaría más aportes por la nómina?"
+summary: "Es una propuesta que todavía se discute en el Congreso. Las empresas que declaran renta quedarían exoneradas de ciertos aportes por los empleados que ganen hasta 3 salarios mínimos, y pagarían tarifas propias solo sobre lo que pase de ahí."
+profiles:
+  - empresa
+whoIsAffected:
+  - "Empresas y sociedades que declaran renta y tienen empleados que ganan más de 3 SMLMV. SMLMV es el salario mínimo mensual que el Gobierno fija cada año. Pagarían aportes solo sobre la parte del sueldo que pase de 3 SMLMV."
+  - "Personas naturales que son empleadoras y tienen menos de 2 o más de 5 trabajadores: el texto dice que no tendrían derecho a la exoneración."
+  - "Entidades del régimen tributario especial (por ejemplo, ciertas entidades sin ánimo de lucro): el texto dice que la exoneración del SENA y del ICBF no les aplica."
+  - "El SENA (Servicio Nacional de Aprendizaje) y el ICBF (Instituto Colombiano de Bienestar Familiar), porque otro artículo propone que sus recursos no bajen del nivel de 2026 ajustado por inflación más 2 puntos."
+whoIsNot:
+  - "Empresas que declaran renta y solo tienen empleados que ganan hasta 3 SMLMV: seguirían exoneradas, según el texto."
+  - "Personas naturales empleadoras con entre 2 y 5 trabajadores: el texto las deja exoneradas en las mismas condiciones."
+  - "Los trabajadores: este artículo habla de lo que paga el empleador, no de lo que se le descuenta al trabajador."
+examples:
+  - persona: "Una panadería con 8 empleados"
+    situation: "Es una sociedad que declara renta. Sus 8 empleados ganan entre 1 y 2 SMLMV."
+    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy la exoneración llegaría hasta 10 SMLMV, pero no es el texto de la ley vigente."
+    proposal: "Desde el 1 de enero de 2027, si la ley se sanciona, estaría exonerada de los aportes al SENA y al ICBF y de la cotización de salud a cargo del empleador por cada trabajador que gane hasta 3 SMLMV. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Para estos empleados la propuesta mantendría la exoneración. Si hoy es así, no habría cambio en este caso (por verificar)."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-aportes-et-114-1-seg
+  - persona: "Un estudio de arquitectura con un empleado de 5 SMLMV"
+    situation: "Es una sociedad que declara renta. Uno de sus empleados gana 5 SMLMV al mes."
+    today: "Regla actual: pendiente de verificar en la ley vigente. Si fuera cierto lo que dice la exposición de motivos del radicado (exoneración hasta 10 SMLMV), hoy no pagaría estos aportes por ese empleado."
+    proposal: "Pagaría solo sobre lo que pase de 3 SMLMV: salud 15%, ICBF 6% y SENA 4%. Serían unos 0,50 SMLMV al mes por ese empleado, o sea medio salario mínimo. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "La empresa podría pagar más por empleados de sueldo alto, y solo por la parte que pase de 3 SMLMV."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-aportes-et-114-1-seg
+    calculation: "1) Exceso sobre el tope: 5 - 3 = 2 SMLMV. 2) Salud: 2 x 15% = 0,30 SMLMV. 3) ICBF: 2 x 6% = 0,12 SMLMV. 4) SENA: 2 x 4% = 0,08 SMLMV. 5) Total mensual: 0,30 + 0,12 + 0,08 = 0,50 SMLMV. Se supone que la base de cada aporte es el sueldo completo; el texto dice que la base y sus límites se determinan por las normas de cada aporte."
+  - persona: "Jairo, dueño de una ferretería con 3 empleados"
+    situation: "Jairo es persona natural, no una sociedad, y tiene 3 trabajadores."
+    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de hoy para personas naturales empleadoras no están en las fuentes de este sitio."
+    proposal: "El texto dice que las personas naturales que emplean de 2 a 5 trabajadores estarían exoneradas de los aportes al SENA, al ICBF y a salud, en las condiciones del artículo. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Con 3 trabajadores, Jairo quedaría dentro del grupo exonerado."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-aportes-et-114-1-seg
+  - persona: "Rosa, dueña de un restaurante con 7 empleados"
+    situation: "Rosa es persona natural y tiene 7 trabajadores."
+    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de hoy para personas naturales empleadoras no están en las fuentes de este sitio."
+    proposal: "El texto dice que las personas naturales que emplean a más de 5 trabajadores no tendrían derecho a la exoneración. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Con 7 trabajadores, Rosa quedaría fuera de la exoneración; el texto no mira cuánto gana cada uno para este punto."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-aportes-et-114-1-seg
+notMeaning:
+  - "No es un cálculo de lo que pagaría una empresa concreta ni de cuánto se ahorraría o gastaría."
+  - "No se debe usar la cifra de recaudo del proyecto radicado como el efecto del texto actual."
+  - "La propuesta de una reunión del 14 de diciembre no es texto del proyecto."
+  - "No es ley. Un proyecto no es norma vigente, y un artículo aprobado en una cámara no es automáticamente parte de la ley final."
+  - "No hay fuente que respalde que esto cambie los sueldos o la contratación; no se afirma."
+pending:
+  - "Texto vigente del artículo 114-1 del Estatuto Tributario (el tope de 10 SMLMV de hoy): no consultado en fuente primaria."
+  - "Cómo se combina con las tarifas especiales de los parágrafos del artículo 240: se leyó, pero no se analizó su efecto."
+  - "Si en la plenaria se votó otra propuesta del 14 de diciembre sobre salud con tarifas por tramos: no verificado."
+  - "Cifras de recaudo: la prensa y ANIF dan números distintos, de otras versiones; no se usan."
+  - "Estado en el Senado por acta o registro oficial."
+  - "Revisión de una persona experta en derecho laboral y seguridad social: pendiente."
 ---
 
-## En una frase
+## En pocas palabras
 
-Desde la ponencia de primer debate, el proyecto propone que los empleadores no paguen aportes al Servicio Nacional de Aprendizaje (SENA), al Instituto Colombiano de Bienestar Familiar (ICBF) ni cotización de salud por trabajadores que devenguen hasta 3 salarios mínimos mensuales legales vigentes (SMLMV), y que paguen tarifas marginales solo sobre el exceso. El texto radicado llegaba a 2 SMLMV. Es una propuesta en trámite.
+Hoy, según la exposición de motivos del proyecto, muchas empresas no pagan ciertos aportes por los empleados que ganan menos de 10 SMLMV (por verificar). El proyecto propone que esa exoneración llegue hasta 3 SMLMV y que, por lo que pase de ahí, la empresa pague tarifas propias: 15% de salud, 6% al ICBF y 4% al SENA. Empezaría el 1 de enero de 2027 si la ley se sanciona.
 
-## A quién podría afectar
+## Ejemplos
 
-Hipótesis, no cálculo.
+Cada ejemplo muestra un tipo de empleador y qué diría el texto. Donde la regla de hoy no está en nuestras fuentes, lo decimos.
 
-- Empleadores personas jurídicas y asimiladas declarantes de renta con trabajadores que devenguen más de 3 SMLMV, que pasarían a pagar tarifas marginales sobre el exceso.
-- Personas naturales empleadoras con menos de 2 o más de 5 trabajadores, que quedarían sin exoneración.
-- Entidades del régimen tributario especial, a las que no les aplica la exoneración de SENA e ICBF según el texto de la ponencia de primer debate. {/* claim:c-apor-rtesp */}
-- Beneficiarios de SENA e ICBF, por el piso de recursos de la disposición relacionada.
+## Cómo va en el Congreso
 
-No hay fuente que respalde efectos indirectos en contratación o salarios de quienes ganan más; esa posibilidad no se afirma.
+Sigue en trámite: la prensa del 17 de diciembre de 2026 dice que la Cámara no alcanzó a votarlo, y no hay estado reportado en el Senado.
 
-## Ejemplo
+## Lo que no significa
 
-<EjemploIlustrativo>
+No es un cálculo para una empresa real y nada de esto es ley todavía.
 
-Esta ficha no incluye ningún ejemplo numérico. La investigación no contiene ejemplos verificados y no existe aún una prueba unitaria con fórmula visible. Por eso no se calcula cuánto pagaría un empleador concreto.
+## Para profundizar
 
-</EjemploIlustrativo>
-
-## Estado
-
-El texto de cada disposición figura en el texto aprobado en primer debate por las comisiones económicas conjuntas (3 y 4 de diciembre de 2026), publicado por la Cámara. Es un hecho oficial, no una votación verificada con acta. Cada número de artículo vale solo dentro de su versión.
-
-<EstadoDerivado />
-
-Estado en las plenarias, solo por prensa y sin acta oficial:
-
-- Prensa (La Silla Vacía, 17-12): la Cámara "no alcanzó a votar" el artículo que "exonera de aportes de nómina hasta 3 salarios mínimos". Infobae no incluye el art. 29 ni el 31 entre los artículos aprobados por la Cámara el 16-12. {/* claim:c-apor-lasilla */}
-- Senado: La Silla Vacía no reporta estado; el artículo no figura entre los 33 aprobados ni entre los 13 retirados que reporta Infobae (prensa).
-- Fuente secundaria (ANIF, corte 15-12): la ponencia de segundo debate no cambia este tema frente al texto aprobado. La lectura de las páginas 59 a 62 de la ponencia de segundo debate coincide (cifra leída por OCR, pendiente de revisión manual). {/* claim:c-apor-anif-igual */}
-- No hay conciliación, sanción ni publicación. Un proyecto no es norma vigente.
-
-## Qué dice el artículo
-
-Lo que propone el texto de cada versión (fuente oficial). El artículo se refiere al ET 114-1.
-
-- Texto radicado, art. 20: exoneración total de SENA, ICBF y cotización de salud solo para trabajadores de hasta 2 SMLMV. Entre 2 y 3 SMLMV: SENA 1%, ICBF 1% y salud 4%. Por encima de 3 SMLMV, "no se aplicará exoneración alguna". Las personas naturales con 2 a 5 trabajadores quedaban exoneradas. {/* claim:c-apor-rad-art20 */}
-- Ponencia de primer debate, art. 26: exoneración total hasta 3 SMLMV ("hasta tres (3) salarios mínimos legales mensuales vigentes (SMLMV)"). Por encima, el empleador paga "únicamente sobre el exceso" de 3 SMLMV con tarifas marginales de salud 15%, ICBF 6% y SENA 4%. Personas naturales con 2 a 5 trabajadores, exoneradas; con menos de 2 o más de 5, sin exoneración. {/* claim:c-apor-p1-art26 */}
-- Texto aprobado en primer debate (art. 29) y ponencia de segundo debate (art. 29): mismo contenido que el art. 26 de la ponencia de primer debate. (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-apor-ap1-p2-igual */}
-- Concordancia con el art. 204 de la Ley 100 de 1993: en el radicado y en la ponencia de primer debate el par. 4 fijaba 4% de salud para trabajadores de más de 2 y hasta 3 SMLMV; en el texto aprobado (art. 31) y en la ponencia de segundo debate (art. 31) ese 4% desaparece y el par. 4 queda con exoneración hasta 3 SMLMV y cotización sobre el exceso a la tarifa marginal del 114-1 (15%). La ponencia de primer debate tenía así una inconsistencia interna (art. 26 exoneraba hasta 3 SMLMV, art. 27 par. 4 aún fijaba 4%), corregida en el texto aprobado. (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-apor-par4-ley100 */}
-- Fecha de inicio: "A partir del 1 de enero de 2027" (art. 26 de la ponencia de primer debate y art. 29 del texto aprobado), condicionada a sanción y publicación previas. (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-apor-fecha-2027 */}
-- Piso de recursos (art. 30 del texto aprobado y de la ponencia de segundo debate, nuevo en el texto aprobado): la suma de recursos propios y aporte de la Nación de SENA e ICBF no sería menor a la de 2026, ajustada por la variación del índice de precios al consumidor (IPC) más 2 puntos. (cifra leída por OCR, pendiente de revisión manual) {/* claim:c-apor-art30 */}
-- Régimen actual, según la exposición de motivos del radicado y ANIF (no el texto vigente): la exoneración llegaría hoy hasta 10 SMLMV. Interpretación. {/* claim:c-apor-vigente-10 */}
-
-<TextoOficial />
-
-<PendienteVerificacion>
-
-- Texto vigente del ET 114-1 (el umbral de 10 SMLMV) en fuente primaria: no consultado.
-- Propuesta del 14 de diciembre: la ponencia de segundo debate registra que los ponentes y el Ministerio de Hacienda mencionaron "Aportes a salud del empleado con una exención hasta los 3SMLMV y tarifas marginales" (cifra leída por OCR, pendiente de revisión manual). Es una propuesta de reunión, no texto incorporado al articulado; si pasó a una proposición de plenaria, no está verificado. {/* claim:c-apor-reunion-14-12 */}
-- Cifras de recaudo: La Silla Vacía suma exoneración y cotización por tramos en "unos $12,4 billones" (prensa, cálculo preliminar). ANIF cita +0,56% del PIB en 2027 y +0,41% en 2028 para este pilar y dice que el Gobierno estimaba $12,0 billones en 2027; son cifras del radicado o de la negociación, no del texto de la ponencia de segundo debate. No se usan como impacto. {/* claim:c-apor-recaudo */}
-- Interacción con los parágrafos 3 y 4 del ET 114-1 (tarifas de los parágrafos 1 a 4 del ET 240 y numerales 1 y 2 del ET 240-1): el texto se leyó, pero su efecto en cada régimen no se analizó.
-- Si los parágrafos del ET 114-1 cambian entre versiones: leídos, no comparados línea a línea.
-- Estado en el Senado por acta o registro oficial.
-- Revisión profesional laboral y de seguridad social: pendiente.
-
-</PendienteVerificacion>
-
-## Qué no significa
-
-- No es un cálculo del aporte de un empleador ni del ahorro o costo para una empresa concreta.
-- No se deben usar las cifras de recaudo del radicado como impacto del texto de la ponencia de segundo debate.
-- La propuesta de la reunión del 14 de diciembre no es texto del proyecto.
-- Que la ponencia de primer debate explique que "acordamos moderar el umbral de 2 SMLMV" es contexto de la discusión, no norma.
-- Un artículo aprobado en una cámara no es automáticamente parte de la ley final, y un proyecto no es norma vigente.
-
-## Fuentes y método
-
-<FuentesTema />
+- [Exoneración de aportes (Estatuto Tributario, art. 114-1)](/proyectos/pl-477-2026/articulos/pl-477-2026-aportes-et-114-1/)
+- [Piso de recursos del SENA y del ICBF](/proyectos/pl-477-2026/articulos/pl-477-2026-aportes-piso-sena-icbf/)
+- [Cotización a salud (Ley 100, art. 204)](/proyectos/pl-477-2026/articulos/pl-477-2026-salud-ley-100-art-204/)

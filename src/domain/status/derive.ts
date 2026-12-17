@@ -30,6 +30,8 @@ export type LatestEvent = {
   certainty: Certainty;
   sourceIds: string[];
   discrepancyNote?: string;
+  /** El evento es del proyecto (sin disposicion) y se aplica por la regla de D-023 (ampliacion): texto aprobado en primer debate. */
+  inheritedFromProject?: boolean;
 };
 
 export type CorporationKey = "chamber" | "senate" | "joint_committees";
@@ -61,7 +63,7 @@ function targets(c: Corporation): CorporationKey[] {
 }
 
 /** Nucleo comun: deriva el estado a partir de un conjunto de eventos ya filtrado. */
-export function deriveStatusFromEvents(events: LegislativeEvent[]): DerivedStatus {
+export function deriveStatusFromEvents(events: LegislativeEvent[], inheritedIds: ReadonlySet<string> = new Set()): DerivedStatus {
   const ordered = sortChrono(events);
   const supersededIds = new Set(ordered.flatMap((e) => (e.supersedesEventId ? [e.supersedesEventId] : [])));
   const history = ordered.map((e) => ({ ...e, superseded: supersededIds.has(e.id) }));
@@ -73,6 +75,7 @@ export function deriveStatusFromEvents(events: LegislativeEvent[]): DerivedStatu
       latest[key] = {
         eventId: e.id, date: e.date, eventType: e.eventType, certainty: e.certainty,
         sourceIds: e.sourceIds, discrepancyNote: e.discrepancyNote,
+        ...(inheritedIds.has(e.id) ? { inheritedFromProject: true } : {}),
       };
     }
   }
@@ -99,24 +102,52 @@ export function deriveStatusFromEvents(events: LegislativeEvent[]): DerivedStatu
   };
 }
 
+export type ProvisionStatusOptions = {
+  /** La disposicion tiene una ProvisionVersion en la version legislativa de etapa first_debate_approved. */
+  inFirstDebateText?: boolean;
+};
+
 /**
  * Estado de una disposicion: sus propios eventos mas los eventos de todo el proyecto
- * que solo pueden aplicar a la norma completa (sancion y publicacion).
+ * que solo pueden aplicar a la norma completa.
+ *
+ * - Sancion y publicacion (D-023): se heredan siempre.
+ * - Ampliacion de D-023: un evento `approved` de las comisiones conjuntas sin disposicion
+ *   (aprobacion del texto en primer debate) se aplica a la disposicion SOLO si esta tiene una
+ *   ProvisionVersion en el texto aprobado en primer debate (`inFirstDebateText`). Un articulo que
+ *   no estaba en ese texto no hereda la aprobacion. Si la disposicion ya tiene su propio evento
+ *   de comisiones, manda el propio. Los eventos de plenaria del proyecto NO se propagan.
+ *   Se conserva la certeza del evento de origen y el estado marca `inheritedFromProject`.
  */
-export function deriveProvisionStatus(provisionId: string, events: LegislativeEvent[]): DerivedStatus {
-  return deriveStatusFromEvents(
-    events.filter(
-      (e) =>
-        e.provisionId === provisionId ||
-        (e.provisionId === undefined && (e.eventType === "sanctioned" || e.eventType === "published")),
-    ),
+export function deriveProvisionStatus(
+  provisionId: string,
+  events: LegislativeEvent[],
+  opts: ProvisionStatusOptions = {},
+): DerivedStatus {
+  const own = events.filter((e) => e.provisionId === provisionId);
+  const hasOwnCommittee = own.some((e) => e.eventType === "approved" && e.corporation === "joint_committees");
+  const inherited = events.filter(
+    (e) =>
+      e.provisionId === undefined &&
+      (e.eventType === "sanctioned" ||
+        e.eventType === "published" ||
+        (opts.inFirstDebateText === true &&
+          !hasOwnCommittee &&
+          e.eventType === "approved" &&
+          e.corporation === "joint_committees")),
   );
+  const propagated = new Set(
+    inherited.filter((e) => e.eventType === "approved").map((e) => e.id),
+  );
+  return deriveStatusFromEvents([...own, ...inherited], propagated);
 }
 
 /** Estado a nivel de proyecto: solo eventos sin disposicion asociada. */
 export function deriveProjectStatus(projectId: string, events: LegislativeEvent[]): DerivedStatus {
   return deriveStatusFromEvents(events.filter((e) => e.projectId === projectId && e.provisionId === undefined));
 }
+
+export const INHERITED_NOTE = "(aplica a todo el texto aprobado en primer debate)";
 
 function describeEvent(key: CorporationKey, ev: LatestEvent): string {
   const who = CORPORATION_LABELS[key];
@@ -127,7 +158,8 @@ function describeEvent(key: CorporationKey, ev: LatestEvent): string {
     ev.eventType === "approved"
       ? `Aprobado por ${who} el ${when}`
       : `${EVENT_TYPE_LABELS[ev.eventType]} (${who}) el ${when}`;
-  return `${text} [${cert}].${withNote}`;
+  const scope = ev.inheritedFromProject ? ` ${INHERITED_NOTE}` : "";
+  return `${text} [${cert}]${scope}.${withNote}`;
 }
 
 /** Texto en espanol: siempre dice quien, cuando y que falta. Nunca un "Aprobado" suelto. */
