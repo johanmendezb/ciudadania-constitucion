@@ -62,3 +62,12 @@ Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `d
 5. **`output: "export"` falla con `generateStaticParams` vacío**: por eso existe la página `sin-contenido-publicado`.
 6. **Los agentes constructores rellenan huecos si el prompt lo permite.** Funcionó prohibirlo explícitamente, pedir listas de "lo que quedó fuera" y verificar con `pnpm check` y `grep` sobre el resultado.
 7. **Railway CLI con token de proyecto:** `set -a && . ./.env && set +a && railway status` (sin imprimir el token).
+
+## Actualización 17-12-2026 (tarde): rediseño "¿Cómo me afecta?"
+
+- El sitio se organiza por perfiles (`/como-me-afecta/[perfil]`) y por temas como preguntas (D-030). La documentación del rediseño está en `docs/28-rediseno.md`.
+- Hay 22 ejemplos de personas concretas que comparan "hoy" (ley vigente consolidada, `research/2026-12-17-reglas-vigentes.md`) con "con la propuesta". De ellos, 16 están completos, 5 son parciales y 1 está pendiente (Fuerza Pública). Los pesos se calculan en código con el SMLMV y la UVT de 2026 (D-032).
+- En las fichas los ejemplos van primero; el estado por artículo, lo que falta verificar y las fuentes van plegados. En móvil, cada ficha mide menos de 9.000 px y el primer ejemplo empieza antes de 1.700 px (prueba e2e).
+- El estado de cada tema se calcula sobre su disposición principal. Vacío abierto: el artículo 7 no está ubicado en el texto aprobado en primer debate (D-033).
+- La vista previa de https://revision-juridica-production.up.railway.app quedó desplegada con el commit `0ec2d74`.
+- Pendiente: fichas de IVA y consumo (el perfil "hogar" no tiene temas), y la regla vigente de la Fuerza Pública y de la base de cotización de independientes.
