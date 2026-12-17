@@ -16,6 +16,16 @@ export type TopicProfile = z.infer<typeof TopicProfile>;
 export const ExampleBasis = z.enum(["texto-oficial", "texto-ocr", "prensa"]);
 export type ExampleBasis = z.infer<typeof ExampleBasis>;
 
+export const AmountUnit = z.enum(["SMLMV", "UVT"]);
+
+/** Monto estructurado de un ejemplo: la UI lo convierte a pesos de 2026 con src/lib/units.ts (D-032). */
+export const TopicAmount = z.object({
+  label: z.string().min(1),
+  value: z.number().positive(),
+  unit: AmountUnit,
+});
+export type TopicAmount = z.infer<typeof TopicAmount>;
+
 /** Ejemplo con una persona reconocible. La UI lo muestra con una etiqueta pequena "Ejemplo". */
 export const TopicExample = z.object({
   persona: z.string().min(1),
@@ -25,8 +35,11 @@ export const TopicExample = z.object({
   takeaway: z.string().min(1),
   basis: ExampleBasis,
   sourceId: Id,
+  /** Fuente primaria de la regla vigente ("Hoy"). Si falta, `today` dice "pendiente de verificar". */
+  todaySourceId: Id.optional(),
   provisionVersionId: Id.optional(),
   calculation: z.string().min(1).optional(),
+  amounts: z.array(TopicAmount).optional(),
 });
 export type TopicExample = z.infer<typeof TopicExample>;
 

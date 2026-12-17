@@ -3,6 +3,7 @@ import { getRegistry } from "@/content/loader";
 import { getSourcesByIds } from "@/content/queries";
 import type { CitizenExample } from "@/lib/citizen";
 import { formatDate } from "@/lib/format";
+import { amountToCop, formatCop, formatQuantity } from "@/lib/units";
 import { Icon, iconForPersona } from "./icons";
 
 const BASIS: Record<CitizenExample["basis"], { label: string; note: string; warn: boolean }> = {
@@ -56,6 +57,7 @@ export function ExampleCard({
   const H = headingLevel === 3 ? "h3" : "h4";
   const basis = BASIS[example.basis];
   const source = getSourcesByIds([example.sourceId])[0];
+  const todaySource = example.todaySourceId ? getSourcesByIds([example.todaySourceId])[0] : undefined;
   const reg = getRegistry();
   const pv = example.provisionVersionId ? reg.provisionVersions.find((x) => x.id === example.provisionVersionId) : undefined;
   const provision = pv ? reg.provisions.find((p) => p.id === pv.provisionId) : undefined;
@@ -86,6 +88,18 @@ export function ExampleCard({
           <p className="text-ink">{gloss(example.proposal)}</p>
         </section>
       </div>
+      {example.amounts && example.amounts.length > 0 ? (
+        <div className="border-t border-line bg-surface px-4 py-3 text-sm md:px-5">
+          <p className="font-semibold">En pesos de 2026</p>
+          <ul className="mt-1 list-disc space-y-0.5 pl-5">
+            {example.amounts.map((a) => (
+              <li key={a.label}>
+                {a.label}: {formatQuantity(a.value)} {a.unit} (≈ {formatCop(amountToCop(a.value, a.unit))} en valores de 2026)
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
       <div className="flex items-start gap-3 border-t border-accentline bg-accentsoft p-4 text-accentink md:p-5">
         <span className="mt-0.5 shrink-0"><Icon name="info" size={22} /></span>
         <p className="font-semibold">{gloss(example.takeaway)}</p>
@@ -100,7 +114,7 @@ export function ExampleCard({
         <details className="group px-4 md:px-5">
           <summary className="flex items-center gap-2 py-2 font-medium"><Icon name="libro" size={18} />Fuente</summary>
           <div className="space-y-2 pb-4 text-sm">
-            <p><strong>Base del ejemplo:</strong> {basis.label}.</p>
+            <p><strong>Base de la propuesta:</strong> {basis.label}.</p>
             <p
               className={`rounded-lg border p-2 ${basis.warn ? "border-cautionline bg-cautionsoft text-cautionink" : "border-line bg-surface2 text-muted"}`}
             >
@@ -114,6 +128,13 @@ export function ExampleCard({
             ) : (
               <p>Fuente: {example.sourceId}</p>
             )}
+            {todaySource ? (
+              <p>
+                <strong>Regla de hoy:</strong>{" "}
+                <a href={todaySource.url} rel="noopener noreferrer">{todaySource.title}</a>
+                <span className="block text-muted">{todaySource.publisher} · consultada el {formatDate(todaySource.accessedAt)}</span>
+              </p>
+            ) : null}
             {pv && project && provision ? (
               <p>
                 <a href={`/proyectos/${project.slug}/articulos/${provision.id}/`}>Ver el artículo {pv.articleNumber} y su texto exacto</a>

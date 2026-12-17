@@ -8,46 +8,49 @@
 
 ## Reglas de los ejemplos
 
-Montos solo en SMLMV o UVT. Toda cuenta va paso a paso en `calculation`. Si la regla de hoy no está en las fuentes, `today` empieza con "Regla actual: pendiente de verificar en la ley vigente" (el contrato lo exige mientras no haya fuente primaria de la ley vigente).
+Las cantidades se escriben en SMLMV o UVT; los pesos nunca van en el contenido. La tarjeta los calcula en código a partir del campo estructurado `amounts` (`src/lib/units.ts`: SMLMV 2026 $1.750.905, Decreto 1469 de 2025; UVT 2026 $52.374, Resolución DIAN 000238 de 2025) y los muestra como "En pesos de 2026" (D-032). Toda cuenta va paso a paso en `calculation`. El lado "Hoy" cita la ley vigente con `todaySourceId` (se ve en la sección Fuente); si falta una parte, `today` dice "pendiente de verificar" solo para esa parte, y sin `todaySourceId` el contrato exige esa frase. La base `texto-ocr` y el marcador de OCR se mantienen en el lado de la propuesta. Fuente de las reglas vigentes: `research/2026-12-17-reglas-vigentes.md`.
 
 ## Ejemplos, fuente y base
 
 Todos usan la ponencia de segundo debate (PDF oficial, leída por OCR), base `texto-ocr`, con el marcador en `proposal`. Ninguno usa base `prensa`.
 
-| Ficha | Ejemplo | Disposición | Regla de hoy |
+| Ficha | Ejemplo | Fuente de la regla de hoy (todaySourceId) | Estado |
 |---|---|---|---|
-| Renta | Andrés (1.000 UVT: 25,2 UVT) | renta-et-241-tabla-seg | pendiente |
-| Renta | Laura (no declara) | renta-et-592-declarantes-seg | pendiente |
-| Renta | Sofía (tope 630 UVT) | renta-et-206-num-10-seg | pendiente; la exposición de motivos dice 790 UVT |
-| Renta | Camila (dividendos 500 UVT: 20 UVT) | renta-et-242-dividendos-seg | pendiente |
-| Aportes | Panadería, 8 empleados | aportes-et-114-1-seg | pendiente; exposición de motivos dice hasta 10 SMLMV |
-| Aportes | Estudio, empleado de 5 SMLMV (0,50 SMLMV al mes) | aportes-et-114-1-seg | pendiente; ídem |
-| Aportes | Jairo, 3 empleados | aportes-et-114-1-seg | pendiente |
-| Aportes | Rosa, 7 empleados | aportes-et-114-1-seg | pendiente |
-| Salud | Laura, 1,5 SMLMV (4%) | salud-ley-100-art-204-seg | pendiente; exposición dice 4% |
-| Salud | Camilo, 4,5 SMLMV (6%, +0,09 SMLMV) | salud-ley-100-art-204-seg | pendiente; exposición dice 4% |
-| Salud | Sandra, independiente (IBC 3,2 SMLMV, 13%) | salud-ley-100-art-204-seg | pendiente; exposición dice 12,5% sobre 40% |
-| Sobretasa | Empresa de 40.000 UVT (+2.000 UVT) | sobretasa-et-240-seg | pendiente |
-| Sobretasa | Panadería (500 UVT, no aplica) | sobretasa-et-240-seg | pendiente |
-| Sobretasa | Banco de 130.000 UVT (+6.500 UVT) | sobretasa-et-240-seg | pendiente; radicado: la sobretasa ya existe |
-| Cajas | Mónica (cumple topes de art. 37) | cajas-art-37-seg | pendiente |
-| Cajas | Julián (3,3 SMLMV, no cumple) | cajas-art-37-seg | pendiente |
-| Cajas | Empresa con nómina de 100 SMLMV (0,5 a salud) | cajas-adres-seg | pendiente |
-| Cajas | Ana, cesante (arts. 33 y 34) | fosfec-art-33-seg | pendiente |
-| Art. 7 | Pedro, contratista | art-7-seg | pendiente |
-| Art. 7 | Marta, carrera administrativa | art-7-seg | pendiente |
-| Art. 7 | Héctor, a dos años de pensión | art-7-seg | pendiente |
-| Art. 7 | Andrés, Fuerza Pública | art-7-seg | pendiente |
+| Renta | Andrés (hoy 0 UVT; propuesta 25,2 UVT) | ET art. 241 (DIAN) | completo; tabla leída de imagen, falta segunda lectura |
+| Renta | Laura (no declara en ambos casos; tope 1.400 hoy, 1.040 propuesto) | ET art. 592 (DIAN) | completo |
+| Renta | Sofía (tope 790 hoy, 630 propuesto) | ET art. 206 num. 10 (DIAN) | completo |
+| Renta | Camila (hoy 0 UVT; propuesta 20 UVT) | ET arts. 242, 331, 254-1 (DIAN) | completo, lectura de resumen pendiente de revisión tributaria |
+| Aportes | Panadería, 8 empleados (sin cambio) | ET art. 114-1 (DIAN) | completo |
+| Aportes | Estudio, empleado de 5 SMLMV (hoy exonerado; propuesta 0,50 SMLMV al mes) | ET art. 114-1 (DIAN) | completo |
+| Aportes | Jairo, 3 empleados (sin cambio) | ET art. 114-1 (DIAN) | completo |
+| Aportes | Rosa, 7 empleados (hoy exonerada; propuesta la deja fuera) | ET art. 114-1 (DIAN) | completo |
+| Salud | Laura, 1,5 SMLMV (4%, sin cambio) | Ley 100 art. 204 (Senado) | completo |
+| Salud | Camilo, 4,5 SMLMV (4% a 6%, +0,09 SMLMV) | Ley 100 art. 204 (Senado) | completo |
+| Salud | Sandra, independiente (12,5%; base del 40%) | Ley 100 art. 204 (Senado) | parcial: base del 40% pendiente |
+| Sobretasa | Empresa de 40.000 UVT (hoy sin sobretasa; +2.000 UVT) | ET art. 240 (DIAN) | completo |
+| Sobretasa | Panadería (sin cambio) | ET art. 240 (DIAN) | completo |
+| Sobretasa | Banco de 130.000 UVT (ya la paga hasta 2027; nuevo: 2028 a 2030) | ET art. 240 par. 2 (DIAN) | completo |
+| Cajas | Mónica (cumple hoy y con el art. 37) | Ley 789 art. 3 (Senado) | completo |
+| Cajas | Julián (3,3 SMLMV: cumple hoy, no con el art. 37) | Ley 789 art. 3 (Senado) | completo |
+| Cajas | Empresa con nómina de 100 SMLMV (4% a subsidio familiar; 0,5 a salud) | Ley 21 de 1982 art. 12 (Procuraduría) | parcial: reparto interno del 4% pendiente |
+| Cajas | Ana, cesante (arts. 33 y 34) | Ley 1636 de 2013 arts. 6 y 23 (Senado) | parcial: reglamento del FOSFEC pendiente |
+| Art. 7 | Pedro, contratista | Ley 80 de 1993 art. 32 (Senado) | parcial: regla general; jurisprudencia no leída |
+| Art. 7 | Marta, carrera administrativa | Ley 909 de 2004 art. 44 (Senado) | completo |
+| Art. 7 | Héctor, a dos años de pensión | Ley 790 de 2002 art. 12 (Senado) | parcial: regla de 2002, no permanente |
+| Art. 7 | Andrés, Fuerza Pública | ninguna | pendiente: sin regla vigente encontrada |
 
-Las cajas reflejan que, según prensa y sin acta, los arts. 32 y 37 a 39 fueron eliminados en ambas cámaras; los arts. 33 y 34 de FOSFEC no figuran en esas listas y no están verificados.
+Conteo de los 22 ejemplos: 16 con el lado "Hoy" completo, 5 parciales (Sandra, empresa de 100 SMLMV, Ana, Pedro, Héctor) y 1 pendiente (Andrés, Fuerza Pública). Las cajas reflejan que, según prensa y sin acta, los arts. 32 y 37 a 39 fueron eliminados en ambas cámaras; los arts. 33 y 34 de FOSFEC no figuran en esas listas y no están verificados.
 
 ## Pendiente de verificar (queda abierto)
 
-- La regla actual de los 22 ejemplos: falta el texto vigente del Estatuto Tributario, de la Ley 100 de 1993 y de la Ley 789 de 2002. Las cifras de hoy que aparecen vienen de la exposición de motivos del radicado (no es la ley) y están rotuladas así.
-- Valor de la UVT y del SMLMV de 2026 y 2027: no hay fuente, por eso no hay pesos.
-- Lectura visual de los PDF (OCR): todas las cifras citadas llevan el marcador.
-- Lectura de que la sobretasa de 5 puntos se aplica a toda la renta líquida gravable (no solo al exceso): revisión tributaria.
+- Segunda lectura humana de la tabla del art. 241 (leída de una imagen del normograma) y revisión tributaria de la lectura de dividendos (Camila).
+- Notas de vigencia del Normograma de la DIAN (se cargan por script y no se leyeron); el Gestor Normativo de Función Pública falló por certificado.
+- Ingreso base del 40% del independiente (Sandra): sin fuente primaria; art. 18 de la Ley 1122 derogado y art. 244 de la Ley 1955 reportado inexequible (C-068 de 2020, sin leer la sentencia).
+- Reparto interno del 4% de las cajas (Ley 789 art. 16) y reglamento del FOSFEC (Ana).
+- Jurisprudencia de contrato realidad (Pedro); regla vigente permanente de retiro cerca de la pensión (Héctor); reglas de la Fuerza Pública (Andrés).
+- Valor del SMLMV y la UVT de 2027: sin fuente; los pesos son de 2026. Estado final del proceso del Consejo de Estado sobre el Decreto 1469 de 2025 (el valor de 2026 es el mismo en el Decreto 159 de 2026).
+- Lectura de que la sobretasa de 5 puntos se aplica a toda la renta líquida gravable (no solo al exceso): revisión tributaria. La exposición de motivos habla de sobretasa financiera 2028 a 2030, que no coincide con la ley vigente (2023 a 2027).
 - Si el porcentaje de salud por tramo se aplica a todo el ingreso (lectura del texto) y el tope máximo del IBC.
 - Votaciones de los arts. 33 y 34 de FOSFEC y actas de las eliminaciones reportadas.
-- Contenido del art. 44 de la Ley 909 de 2004 y reglamentación de las protecciones del art. 7.
+- Lectura visual de los PDF (OCR): todas las cifras de la propuesta llevan el marcador.
 - Revisión profesional (tributaria, laboral, administrativa) de todas las fichas.

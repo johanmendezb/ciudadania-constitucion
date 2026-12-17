@@ -51,36 +51,54 @@ whoIsNot:
 examples:
   - persona: "Una panadería con 8 empleados"
     situation: "Es una sociedad que declara renta. Sus 8 empleados ganan entre 1 y 2 SMLMV."
-    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy la exoneración llegaría hasta 10 SMLMV, pero no es el texto de la ley vigente."
+    today: "Hoy el artículo 114-1 del Estatuto Tributario exonera a las sociedades que declaran renta de los aportes al SENA y al ICBF y de la cotización de salud del empleador, por cada trabajador que gane menos de 10 SMLMV. La panadería ya está exonerada por sus 8 empleados."
     proposal: "Desde el 1 de enero de 2027, si la ley se sanciona, estaría exonerada de los aportes al SENA y al ICBF y de la cotización de salud a cargo del empleador por cada trabajador que gane hasta 3 SMLMV. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Para estos empleados la propuesta mantendría la exoneración. Si hoy es así, no habría cambio en este caso (por verificar)."
+    takeaway: "Para estos empleados nada cambia: la exoneración sigue, porque ganan menos de 3 SMLMV. El tope bajaría de 10 a 3 SMLMV y solo afectaría a quienes ganen más."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-aportes-et-114-1-seg
+    amounts:
+      - label: "Sueldo máximo exonerado hoy (menos de)"
+        value: 10
+        unit: SMLMV
+      - label: "Sueldo máximo exonerado en la propuesta"
+        value: 3
+        unit: SMLMV
   - persona: "Un estudio de arquitectura con un empleado de 5 SMLMV"
     situation: "Es una sociedad que declara renta. Uno de sus empleados gana 5 SMLMV al mes."
-    today: "Regla actual: pendiente de verificar en la ley vigente. Si fuera cierto lo que dice la exposición de motivos del radicado (exoneración hasta 10 SMLMV), hoy no pagaría estos aportes por ese empleado."
+    today: "Hoy el artículo 114-1 del Estatuto Tributario la exonera de esos aportes por todo empleado que gane menos de 10 SMLMV. Con 5 SMLMV, hoy no paga SENA, ICBF ni la salud del empleador por ese empleado: 0 SMLMV al mes."
     proposal: "Pagaría solo sobre lo que pase de 3 SMLMV: salud 15%, ICBF 6% y SENA 4%. Serían unos 0,50 SMLMV al mes por ese empleado, o sea medio salario mínimo. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "La empresa podría pagar más por empleados de sueldo alto, y solo por la parte que pase de 3 SMLMV."
+    takeaway: "Por ese empleado, el estudio pasaría de no pagar estos aportes a pagar unos 0,50 SMLMV al mes, solo por la parte que pase de 3 SMLMV."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-aportes-et-114-1-seg
-    calculation: "1) Exceso sobre el tope: 5 - 3 = 2 SMLMV. 2) Salud: 2 x 15% = 0,30 SMLMV. 3) ICBF: 2 x 6% = 0,12 SMLMV. 4) SENA: 2 x 4% = 0,08 SMLMV. 5) Total mensual: 0,30 + 0,12 + 0,08 = 0,50 SMLMV. Se supone que la base de cada aporte es el sueldo completo; el texto dice que la base y sus límites se determinan por las normas de cada aporte."
+    calculation: "1) Hoy: 5 es menor que 10 SMLMV, aporte exonerado: 0 SMLMV. 2) Propuesta, exceso sobre el tope: 5 - 3 = 2 SMLMV. 3) Salud: 2 x 15% = 0,30 SMLMV. 4) ICBF: 2 x 6% = 0,12 SMLMV. 5) SENA: 2 x 4% = 0,08 SMLMV. 6) Total mensual: 0,30 + 0,12 + 0,08 = 0,50 SMLMV. Se supone que la base de cada aporte es el sueldo completo; el texto dice que la base y sus límites se determinan por las normas de cada aporte."
+    amounts:
+      - label: "Sueldo del empleado"
+        value: 5
+        unit: SMLMV
+      - label: "Aporte mensual con la propuesta"
+        value: 0.5
+        unit: SMLMV
   - persona: "Jairo, dueño de una ferretería con 3 empleados"
     situation: "Jairo es persona natural, no una sociedad, y tiene 3 trabajadores."
-    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de hoy para personas naturales empleadoras no están en las fuentes de este sitio."
+    today: "Hoy el artículo 114-1 del Estatuto Tributario exonera a las personas naturales empleadoras de los aportes al SENA, al ICBF y a salud por los empleados que ganen menos de 10 SMLMV, salvo a quienes emplean menos de dos trabajadores. Con 3 trabajadores, Jairo ya está exonerado."
     proposal: "El texto dice que las personas naturales que emplean de 2 a 5 trabajadores estarían exoneradas de los aportes al SENA, al ICBF y a salud, en las condiciones del artículo. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Con 3 trabajadores, Jairo quedaría dentro del grupo exonerado."
+    takeaway: "Para Jairo nada cambia: ya está exonerado hoy y seguiría exonerado."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-aportes-et-114-1-seg
   - persona: "Rosa, dueña de un restaurante con 7 empleados"
     situation: "Rosa es persona natural y tiene 7 trabajadores."
-    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de hoy para personas naturales empleadoras no están en las fuentes de este sitio."
+    today: "Hoy el artículo 114-1 del Estatuto Tributario solo deja fuera de la exoneración a las personas naturales que emplean menos de dos trabajadores. Con 7 trabajadores, Rosa ya está exonerada por los que ganen menos de 10 SMLMV."
     proposal: "El texto dice que las personas naturales que emplean a más de 5 trabajadores no tendrían derecho a la exoneración. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Con 7 trabajadores, Rosa quedaría fuera de la exoneración; el texto no mira cuánto gana cada uno para este punto."
+    takeaway: "Rosa es el caso donde sí cambia algo: pasaría de estar exonerada a quedar fuera, porque el tope de 5 trabajadores es nuevo. El texto no mira cuánto gana cada uno para este punto."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-aportes-et-114-1-seg
 notMeaning:
   - "No es un cálculo de lo que pagaría una empresa concreta ni de cuánto se ahorraría o gastaría."
@@ -89,7 +107,7 @@ notMeaning:
   - "No es ley. Un proyecto no es norma vigente, y un artículo aprobado en una cámara no es automáticamente parte de la ley final."
   - "No hay fuente que respalde que esto cambie los sueldos o la contratación; no se afirma."
 pending:
-  - "Texto vigente del artículo 114-1 del Estatuto Tributario (el tope de 10 SMLMV de hoy): no consultado en fuente primaria."
+  - "Notas de vigencia del artículo 114-1 del Estatuto Tributario en el normograma de la DIAN: no se leyeron; la regla de hoy se tomó del texto consolidado."
   - "Cómo se combina con las tarifas especiales de los parágrafos del artículo 240: se leyó, pero no se analizó su efecto."
   - "Si en la plenaria se votó otra propuesta del 14 de diciembre sobre salud con tarifas por tramos: no verificado."
   - "Cifras de recaudo: la prensa y ANIF dan números distintos, de otras versiones; no se usan."

@@ -63,40 +63,87 @@ whoIsNot:
 examples:
   - persona: "Andrés, ingeniero empleado"
     situation: "En el año su ingreso gravable (lo que le queda después de restar lo que la ley deja descontar) fue de 1.000 UVT."
-    today: "Regla actual: pendiente de verificar en la ley vigente. La tabla vigente no está en las fuentes de este sitio."
+    today: "Hoy la tabla del artículo 241 del Estatuto Tributario cobra 0% hasta 1.090 UVT. Con 1.000 UVT, Andrés pagaría 0 UVT de renta. (La tabla se leyó de una imagen del normograma; falta una segunda lectura humana.)"
     proposal: "La tabla propuesta pondría 0% a los primeros 720 UVT y 9% a lo que pase de 720 hasta 1.090 UVT. Andrés pagaría unos 25,2 UVT de renta. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Pagaría solo sobre la parte que pase de 720 UVT, y esa parte al 9%."
+    takeaway: "Hoy no pagaría renta por ese ingreso; con la propuesta pagaría unos 25,2 UVT, porque el tramo sin impuesto bajaría de 1.090 a 720 UVT."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-renta-et-241-tabla-seg
-    calculation: "1) Base gravable: 1.000 UVT. 2) Cae en el tramo de más de 720 y hasta 1.090 UVT, con tarifa marginal de 9%. 3) Impuesto = (1.000 - 720) x 9% = 280 x 0,09 = 25,2 UVT. La fórmula (base en UVT - 720) x 9% está en el texto."
+    calculation: "1) Base gravable: 1.000 UVT. 2) Hoy: el tramo de 0% llega hasta 1.090 UVT, así que el impuesto es 0 UVT. 3) Propuesta: cae en el tramo de más de 720 y hasta 1.090 UVT, con tarifa marginal de 9%. 4) Impuesto = (1.000 - 720) x 9% = 280 x 0,09 = 25,2 UVT. La fórmula (base en UVT - 720) x 9% está en el texto de la propuesta."
+    amounts:
+      - label: "Ingreso gravable"
+        value: 1000
+        unit: UVT
+      - label: "Impuesto con la propuesta"
+        value: 25.2
+        unit: UVT
+      - label: "Tope del tramo sin impuesto hoy"
+        value: 1090
+        unit: UVT
+      - label: "Tope del tramo sin impuesto en la propuesta"
+        value: 720
+        unit: UVT
   - persona: "Laura, cajera de un supermercado"
     situation: "En el año tuvo ingresos brutos de 900 UVT, ingreso gravable de 600 UVT y patrimonio bruto de 1.000 UVT. No es responsable de IVA."
-    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de quién declara hoy no están en las fuentes de este sitio."
-    proposal: "Cumpliría los tres límites del texto, así que no tendría obligación de declarar renta, y su tarifa sería 0%. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Con ingresos y patrimonio como los de Laura, la propuesta no le exigiría declarar."
+    today: "Hoy el artículo 592 del Estatuto Tributario exime de declarar a quien no es responsable de IVA, tuvo ingresos brutos inferiores a 1.400 UVT y patrimonio bruto de hasta 4.500 UVT. Laura tampoco declara hoy."
+    proposal: "Los límites propuestos son: ingresos brutos inferiores a 1.040 UVT, ingreso gravable de hasta 720 UVT y patrimonio de hasta 4.500 UVT. Laura los cumple, así que no tendría obligación de declarar renta, y su tarifa sería 0%. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Para Laura nada cambia: no declara hoy y no declararía con la propuesta. El tope de ingresos bajaría de 1.400 a 1.040 UVT y afectaría a quien esté entre esas dos cifras."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-renta-et-592-declarantes-seg
-    calculation: "1) Ingresos brutos: 900 es menor que 1.040. 2) Ingreso gravable: 600 no pasa de 720. 3) Patrimonio bruto: 1.000 no pasa de 4.500. Cumple los tres, y la tarifa del tramo hasta 720 UVT es 0%."
+    calculation: "1) Hoy: ingresos brutos 900 es menor que 1.400; patrimonio 1.000 no pasa de 4.500. No declara. 2) Propuesta: 900 es menor que 1.040; ingreso gravable 600 no pasa de 720; patrimonio 1.000 no pasa de 4.500. Cumple los tres, y la tarifa del tramo hasta 720 UVT es 0%."
+    amounts:
+      - label: "Ingresos brutos"
+        value: 900
+        unit: UVT
+      - label: "Tope de ingresos para no declarar hoy"
+        value: 1400
+        unit: UVT
+      - label: "Tope de ingresos para no declarar en la propuesta"
+        value: 1040
+        unit: UVT
   - persona: "Sofía, gerente de ventas"
     situation: "Recibe pagos laborales por 4.000 UVT al año y no tiene otros descuentos ni ingresos exentos."
-    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que el tope de este descuento hoy sería de 790 UVT; no es el texto de la ley vigente."
+    today: "Hoy el artículo 206 numeral 10 del Estatuto Tributario deja descontar el 25% de los pagos laborales, con un tope de 790 UVT al año. A Sofía le corresponderían 790 UVT (el 25% serían 1.000 UVT, pero el tope manda)."
     proposal: "El descuento del 25% de los pagos laborales tendría un tope de 630 UVT al año, así que a Sofía se le descontarían 630 UVT antes de aplicar la tabla. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Para quien gana mucho, el descuento del 25% se frena en 630 UVT al año."
+    takeaway: "El descuento de Sofía bajaría de 790 a 630 UVT: 160 UVT menos para restar antes de calcular el impuesto."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-renta-et-206-num-10-seg
-    calculation: "1) 25% de 4.000 UVT = 1.000 UVT. 2) El texto limita ese descuento a 630 UVT al año. 3) Descuento aplicable: el menor de los dos, 630 UVT. El texto manda restar antes los demás descuentos; aquí se supone que no hay otros."
+    calculation: "1) 25% de 4.000 UVT = 1.000 UVT. 2) Hoy el tope es 790 UVT: el descuento es el menor de los dos, 790 UVT. 3) Propuesta: el tope es 630 UVT; el descuento es 630 UVT. 4) Diferencia: 790 - 630 = 160 UVT menos de descuento. No se calcula el límite global de rentas exentas y deducciones del artículo 336, ni el impuesto final. El texto manda restar antes los demás descuentos; aquí se supone que no hay otros."
+    amounts:
+      - label: "Pagos laborales"
+        value: 4000
+        unit: UVT
+      - label: "Tope del descuento hoy"
+        value: 790
+        unit: UVT
+      - label: "Tope del descuento en la propuesta"
+        value: 630
+        unit: UVT
+      - label: "Descuento que se perdería"
+        value: 160
+        unit: UVT
   - persona: "Camila, socia de una empresa familiar"
-    situation: "La empresa le paga dividendos por 500 UVT en el año, de utilidades que ya habían tributado."
-    today: "Regla actual: pendiente de verificar en la ley vigente. La tarifa vigente de dividendos no está en las fuentes de este sitio."
+    situation: "La empresa le paga dividendos por 500 UVT en el año, de utilidades que ya habían tributado. Se supone que no tiene otros ingresos."
+    today: "Hoy esos dividendos no tienen una tarifa propia: se suman a las demás rentas y pagan según la tabla del artículo 241 (0% hasta 1.090 UVT en total). Con 500 UVT, Camila pagaría 0 UVT. Es una lectura de resumen, pendiente de revisión tributaria; si tiene otros ingresos, el impuesto depende de la suma."
     proposal: "Los primeros 300 UVT de dividendos tendrían 0% y el exceso tendría 10%. Camila pagaría unos 20 UVT. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Los dividendos tendrían su propia tarifa, separada de la tabla general."
+    takeaway: "Si Camila no tiene otros ingresos, pasaría de pagar 0 a unos 20 UVT, porque los dividendos tendrían tarifa propia."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
     provisionVersionId: pl-477-2026-renta-et-242-dividendos-seg
-    calculation: "1) Dividendos: 500 UVT. 2) Exceso sobre 300 UVT: 500 - 300 = 200 UVT. 3) Impuesto = 200 x 10% = 20 UVT. Aplica a dividendos de utilidades que se consideraron ingreso no constitutivo de renta; los demás siguen otra regla."
+    calculation: "1) Hoy: dividendos 500 UVT, menos de 1.090 UVT, tramo de 0%: impuesto 0 UVT (el descuento del artículo 254-1 también daría 0). 2) Propuesta: exceso sobre 300 UVT = 500 - 300 = 200 UVT. 3) Impuesto = 200 x 10% = 20 UVT. Aplica a dividendos de utilidades que se consideraron ingreso no constitutivo de renta; los demás siguen otra regla."
+    amounts:
+      - label: "Dividendos"
+        value: 500
+        unit: UVT
+      - label: "Impuesto con la propuesta"
+        value: 20
+        unit: UVT
 notMeaning:
   - "No es un cálculo de lo que pagará una persona: depende de sus ingresos, descuentos, dependientes y del valor de la UVT de cada año."
   - "No es ley. Un proyecto no es norma vigente, y un artículo aprobado en una cámara no es automáticamente parte de la ley final."
@@ -104,8 +151,8 @@ notMeaning:
   - "La sobretasa a ingresos altos que se mencionó en la prensa no es texto de este proyecto."
   - "Una tarifa que se discutió en reuniones previas y aparece en un informe no está en el articulado leído; no debe tomarse como parte del proyecto."
 pending:
-  - "Valor de la UVT que se aplicaría y su equivalente en pesos: no verificado."
-  - "Texto vigente del Estatuto Tributario (arts. 206, 241, 242, 331, 336, 383 y 592): no consultado; lo que se dice de la regla actual viene de la exposición de motivos y de ANIF."
+  - "Valor de la UVT que se aplicaría si la ley rige: las equivalencias en pesos usan la UVT de 2026 (Resolución DIAN 000238 de 2025); el valor de 2027 no tiene fuente."
+  - "La tabla del artículo 241 vigente se leyó de una imagen del normograma de la DIAN: falta una segunda lectura humana. La lectura de dividendos (Camila) es un resumen pendiente de revisión tributaria. El artículo 383 (retención) no se leyó."
   - "Deducción de 72 UVT por dependiente: el proyecto radicado propone suprimirla, pero no se localizó el artículo que lo hace en las versiones leídas."
   - "Derogatoria del artículo 254-1 del Estatuto Tributario desde 2027: se lee en la ponencia de segundo debate (cifra leída por OCR, pendiente de revisión manual); falta confirmarla en las otras versiones."
   - "Qué pasa con las pensiones: la ponencia de primer debate cuenta un acuerdo de no gravarlas, pero la retención aplica a pensiones salvo las rentas exentas; interpretación pendiente."

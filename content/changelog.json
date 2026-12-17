@@ -1,5 +1,18 @@
 [
   {
+    "id": "correccion-2026-12-17-ejemplos-ley-vigente",
+    "date": "2026-12-17",
+    "summary": "Ejemplos corregidos con la ley vigente. La regla de hoy de cada ejemplo ahora cita su fuente y se agregan equivalencias en pesos de 2026 calculadas en código. Correcciones: el banco ya paga la sobretasa financiera hasta 2027 (lo nuevo sería 2028 a 2030); para declarar renta el tope de ingresos hoy es 1.400 UVT, no 1.040; la exoneración de aportes hoy cubre empleados de menos de 10 SMLMV y las personas naturales con 2 o más trabajadores ya están exoneradas (para Jairo nada cambia; Rosa sí perdería la exoneración); el subsidio familiar hoy llega a 4 SMLMV individual y 6 conjunto, no 2 y 3; Andrés (renta) hoy no pagaría; Sofía hoy descuenta hasta 790 UVT; Camila hoy pagaría 0 UVT si no tiene otros ingresos; Marta ya tiene hoy la protección del artículo 44 de la Ley 909. Siguen parciales: Sandra, empresa de 100 SMLMV, Ana, Pedro y Héctor; pendiente: Andrés (Fuerza Pública).",
+    "affectedIds": [
+      "renta-personas-naturales",
+      "sobretasa-de-renta",
+      "exoneracion-aportes-3-smlmv",
+      "cotizacion-salud-por-tramos",
+      "cajas-de-compensacion",
+      "articulo-7-facultades-extraordinarias"
+    ]
+  },
+  {
     "id": "correccion-2026-12-17-fecha-votaciones-senado",
     "date": "2026-12-17",
     "summary": "Las votaciones del Senado ocurrieron en la noche del 16 de diciembre; los reportes de prensa son del 17. Antes se fechaban por la fecha del reporte.",

@@ -112,6 +112,9 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
                 <p className="prose-civic text-muted">
                   Son casos con números sencillos para que veas la idea. No son el cálculo de tu caso.
                 </p>
+                <p className="prose-civic text-muted">
+                  Las equivalencias en pesos usan el salario mínimo y la UVT de 2026; si la ley se aprueba, aplicaría con los valores del año en que rija.
+                </p>
                 <div className="space-y-6">
                   {c.examples.map((e) => <ExampleCard key={e.persona + e.situation} example={e} gloss={gloss} />)}
                 </div>

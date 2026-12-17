@@ -151,10 +151,20 @@ describe("contrato de lenguaje claro (docs/27)", () => {
     }
   });
 
-  it("mientras la ley vigente no este verificada, la regla actual lo dice con la frase fija", () => {
+  it("cada ejemplo cita la fuente de la regla vigente o dice 'pendiente de verificar' en today", () => {
     for (const t of topics)
-      for (const ex of t.examples)
-        expect(ex.today.startsWith("Regla actual: pendiente de verificar en la ley vigente"), `${t.id}: ${ex.persona}`).toBe(true);
+      for (const ex of t.examples) {
+        if (ex.todaySourceId) expect(reg.sources.find((s) => s.id === ex.todaySourceId)?.officiality, `${t.id}: ${ex.persona}`).toBe("official");
+        else expect(ex.today, `${t.id}: ${ex.persona}`).toContain("pendiente de verificar");
+      }
+  });
+
+  it("los montos estructurados son positivos y no se repiten dentro de un ejemplo", () => {
+    for (const t of topics)
+      for (const ex of t.examples) {
+        const labels = (ex.amounts ?? []).map((a) => a.label);
+        expect(new Set(labels).size, `${t.id}: ${ex.persona}`).toBe(labels.length);
+      }
   });
 
   it("todo el frontmatter nuevo y el cuerpo estan libres de rayas largas y de la palabra ficticio", () => {

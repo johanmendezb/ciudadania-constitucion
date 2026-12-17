@@ -50,41 +50,77 @@ whoIsNot:
 examples:
   - persona: "Laura, cajera, gana 1,5 salarios mínimos"
     situation: "Trabaja con contrato y su ingreso base de cotización es 1,5 SMLMV al mes."
-    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy el trabajador aporta 4%."
+    today: "Hoy el artículo 204 de la Ley 100 de 1993, modificado por el artículo 10 de la Ley 1122 de 2007, fija la cotización en 12,5% del ingreso, con 4% a cargo del trabajador. Laura aporta 4%."
     proposal: "Estaría en el tramo de más de 1 y hasta 2 SMLMV, con 4%. Aportaría unos 0,06 SMLMV al mes. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Según la tabla, el porcentaje de Laura no cambiaría frente al 4% que indica la exposición de motivos (por verificar)."
+    takeaway: "El porcentaje de Laura no cambiaría: 4% hoy y 4% con la propuesta."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-senado-ley-100-1993-art-204
     provisionVersionId: pl-477-2026-salud-ley-100-art-204-seg
-    calculation: "1) Ingreso: 1,5 SMLMV, tramo de más de 1 y hasta 2 SMLMV, 4%. 2) Aporte = 1,5 x 4% = 0,06 SMLMV al mes. Se supone que el ingreso base de cotización es igual a su sueldo."
+    calculation: "1) Hoy: 1,5 x 4% = 0,06 SMLMV al mes. 2) Propuesta: ingreso 1,5 SMLMV, tramo de más de 1 y hasta 2 SMLMV, 4%; aporte = 1,5 x 4% = 0,06 SMLMV al mes. Se supone que el ingreso base de cotización es igual a su sueldo."
+    amounts:
+      - label: "Ingreso base de cotización"
+        value: 1.5
+        unit: SMLMV
+      - label: "Aporte mensual de Laura"
+        value: 0.06
+        unit: SMLMV
   - persona: "Camilo, profesional de una empresa, gana 4,5 salarios mínimos"
     situation: "Trabaja con contrato y su ingreso base de cotización es 4,5 SMLMV al mes."
-    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy el trabajador aporta 4%."
-    proposal: "Estaría en el tramo de más de 4 y hasta 5 SMLMV, con 6%. Aportaría unos 0,27 SMLMV al mes, frente a 0,18 SMLMV con el 4% que indica la exposición de motivos. (cifra leída por OCR, pendiente de revisión manual)"
+    today: "Hoy el artículo 204 de la Ley 100 de 1993, modificado por el artículo 10 de la Ley 1122 de 2007, fija 4% a cargo del trabajador. Camilo aporta 4,5 x 4% = 0,18 SMLMV al mes."
+    proposal: "Estaría en el tramo de más de 4 y hasta 5 SMLMV, con 6%. Aportaría unos 0,27 SMLMV al mes, frente a 0,18 SMLMV de hoy. (cifra leída por OCR, pendiente de revisión manual)"
     takeaway: "Camilo podría aportar unos 0,09 SMLMV más al mes, menos de una décima parte de un salario mínimo."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-senado-ley-100-1993-art-204
     provisionVersionId: pl-477-2026-salud-ley-100-art-204-seg
-    calculation: "1) Tramo de más de 4 y hasta 5 SMLMV: 6%. 2) Propuesta: 4,5 x 6% = 0,27 SMLMV. 3) Con el 4% de la exposición de motivos: 4,5 x 4% = 0,18 SMLMV. 4) Diferencia: 0,27 - 0,18 = 0,09 SMLMV al mes. Se supone que el porcentaje del tramo se aplica a todo el ingreso base de cotización, como dice el texto, y que ese ingreso es su sueldo."
+    calculation: "1) Hoy: 4,5 x 4% = 0,18 SMLMV. 2) Tramo propuesto de más de 4 y hasta 5 SMLMV: 6%. 3) Propuesta: 4,5 x 6% = 0,27 SMLMV. 4) Diferencia: 0,27 - 0,18 = 0,09 SMLMV al mes. Se supone que el porcentaje del tramo se aplica a todo el ingreso base de cotización, como dice el texto, y que ese ingreso es su sueldo."
+    amounts:
+      - label: "Ingreso base de cotización"
+        value: 4.5
+        unit: SMLMV
+      - label: "Aporte mensual hoy"
+        value: 0.18
+        unit: SMLMV
+      - label: "Aporte mensual con la propuesta"
+        value: 0.27
+        unit: SMLMV
+      - label: "Diferencia mensual"
+        value: 0.09
+        unit: SMLMV
   - persona: "Sandra, diseñadora independiente, ingresa 8 salarios mínimos al mes"
     situation: "Es independiente. Su ingreso base de cotización sería el 40% de sus ingresos, según la exposición de motivos del radicado y lo dicho por el Gobierno en la ponencia de primer debate."
-    today: "Regla actual: pendiente de verificar en la ley vigente. La exposición de motivos del proyecto radicado dice que hoy el independiente aporta 12,5% sobre un ingreso base equivalente al 40% de sus ingresos."
-    proposal: "Su ingreso base sería de 3,2 SMLMV, en el tramo de más de 2 y hasta 4 SMLMV, con 13%. Aportaría unos 0,416 SMLMV al mes, frente a 0,40 SMLMV con el 12,5%. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Sandra podría aportar unos 0,016 SMLMV más al mes, una diferencia pequeña."
+    today: "Hoy la cotización total es 12,5% del ingreso base (artículo 204 de la Ley 100 de 1993, modificado por la Ley 1122 de 2007). La regla de que el ingreso base del independiente sea el 40% de sus ingresos: pendiente de verificar en fuente primaria; no se encontró en las leyes consolidadas consultadas."
+    proposal: "Su ingreso base sería de 3,2 SMLMV, en el tramo de más de 2 y hasta 4 SMLMV, con 13%. Aportaría unos 0,416 SMLMV al mes, frente a 0,40 SMLMV con el 12,5% de hoy. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Sandra podría aportar unos 0,016 SMLMV más al mes, una diferencia pequeña. Esa cuenta supone el 40%, que sigue pendiente de verificar."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-senado-ley-100-1993-art-204
     provisionVersionId: pl-477-2026-salud-ley-100-art-204-seg
-    calculation: "1) Ingreso base: 40% x 8 = 3,2 SMLMV. 2) Tramo de más de 2 y hasta 4 SMLMV: 13%. 3) Propuesta: 3,2 x 13% = 0,416 SMLMV. 4) Con 12,5%: 3,2 x 12,5% = 0,40 SMLMV. 5) Diferencia: 0,016 SMLMV al mes."
+    calculation: "1) Ingreso base (supuesto del 40%, pendiente de verificar): 40% x 8 = 3,2 SMLMV. 2) Tramo de más de 2 y hasta 4 SMLMV: 13%. 3) Propuesta: 3,2 x 13% = 0,416 SMLMV. 4) Hoy, con 12,5%: 3,2 x 12,5% = 0,40 SMLMV. 5) Diferencia: 0,016 SMLMV al mes."
+    amounts:
+      - label: "Ingreso mensual"
+        value: 8
+        unit: SMLMV
+      - label: "Ingreso base supuesto"
+        value: 3.2
+        unit: SMLMV
+      - label: "Aporte mensual hoy"
+        value: 0.4
+        unit: SMLMV
+      - label: "Aporte mensual con la propuesta"
+        value: 0.416
+        unit: SMLMV
 notMeaning:
   - "No es un cálculo exacto para una persona: falta el tope máximo del ingreso base de cotización y el valor del salario mínimo de 2027."
   - "El aporte del empleador de 8,5% no sube en esta tabla. Para empleadores exonerados hay una combinación con la exoneración de aportes que no se calculó."
   - "Las cifras de recaudo del proyecto radicado no son el efecto del texto actual."
   - "No es ley. Un proyecto no es norma vigente, y un artículo aprobado en una cámara no es automáticamente parte de la ley final."
 pending:
-  - "Texto vigente del artículo 204 de la Ley 100 de 1993 y del artículo 10 de la Ley 1122 de 2007: no consultados en fuente primaria."
+  - "Regla del ingreso base del independiente (40% de sus ingresos): no se encontró en las leyes consolidadas consultadas; el artículo 18 de la Ley 1122 está derogado y el artículo 244 de la Ley 1955 de 2019 se reporta inexequible (C-068 de 2020, sin leer la sentencia)."
   - "El inicio del artículo en el texto aprobado y en la ponencia de segundo debate se perdió en la lectura automática (OCR); falta lectura visual del PDF."
   - "Si el articulado final aclara que los independientes pagan más solo desde 5 SMLMV, como dijo el Gobierno."
-  - "Tope máximo del ingreso base de cotización."
+  - "Tope máximo del ingreso base de cotización: la Ley 100 (parágrafo 3 del artículo 204) menciona 20 salarios mínimos; falta confirmar cómo se aplica."
   - "Cifras de recaudo del proyecto radicado y de ANIF: no se usan."
   - "Estado en ambas cámaras por acta o registro oficial."
   - "Revisión de una persona experta en derecho laboral y seguridad social: pendiente."
@@ -92,7 +128,7 @@ pending:
 
 ## En pocas palabras
 
-Hoy, según la exposición de motivos del proyecto, el trabajador con contrato aporta 4% de su ingreso a salud y el empleador 8,5% (por verificar en la ley vigente). El proyecto propone una tabla con porcentajes que suben por tramos para el trabajador: 4% hasta 2 SMLMV, 4,5% de 2 a 3, 5% de 3 a 4, 6% de 4 a 5, y así hasta 9% entre 20 y 25 SMLMV. Para independientes iría de 12,5% a 15,5%. SMLMV es el salario mínimo mensual que fija el Gobierno cada año.
+Hoy, según el artículo 204 de la Ley 100 de 1993 (modificado por la Ley 1122 de 2007), el trabajador con contrato aporta 4% de su ingreso a salud y el empleador 8,5%. El proyecto propone una tabla con porcentajes que suben por tramos para el trabajador: 4% hasta 2 SMLMV, 4,5% de 2 a 3, 5% de 3 a 4, 6% de 4 a 5, y así hasta 9% entre 20 y 25 SMLMV. Para independientes iría de 12,5% a 15,5%. SMLMV es el salario mínimo mensual que fija el Gobierno cada año.
 
 ## Ejemplos
 

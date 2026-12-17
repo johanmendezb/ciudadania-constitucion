@@ -42,38 +42,81 @@ whoIsNot:
 examples:
   - persona: "Mónica, gana 1,8 salarios mínimos; su pareja no tiene ingresos"
     situation: "Mónica trabaja 160 horas al mes y está afiliada a una caja de compensación."
-    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de hoy del subsidio familiar en dinero no están en las fuentes de este sitio."
+    today: "Hoy el artículo 3 de la Ley 789 de 2002 da el subsidio familiar en dinero a quien gane hasta 4 SMLMV, trabaje al menos 96 horas al mes y, sumado con su pareja, no pase de 6 SMLMV. Mónica cumple esos límites."
     proposal: "Con el artículo 37, cumpliría los límites de ingreso: gana menos de 2 SMLMV y, sumado con su pareja, no pasa de 3 SMLMV. Quedaría sujeta a las demás condiciones. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "Según el texto, Mónica seguiría dentro de los límites. Y según la prensa, ese artículo fue eliminado en ambas cámaras, sin acta oficial."
+    takeaway: "Para Mónica nada cambiaría en estos límites. Según la prensa, ese artículo fue eliminado en ambas cámaras, sin acta oficial."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-senado-ley-789-2002-art-3
     provisionVersionId: pl-477-2026-cajas-art-37-seg
-    calculation: "1) Su ingreso: 1,8 SMLMV, que no pasa de 2. 2) Horas: 160, que no es menos de 96. 3) Suma con su pareja: 1,8 + 0 = 1,8 SMLMV, que no pasa de 3."
+    calculation: "1) Hoy: 1,8 no pasa de 4; 160 horas no es menos de 96; suma con su pareja 1,8 + 0 = 1,8, que no pasa de 6. 2) Propuesta: 1,8 no pasa de 2; suma 1,8 no pasa de 3."
+    amounts:
+      - label: "Ingreso de Mónica"
+        value: 1.8
+        unit: SMLMV
+      - label: "Tope individual hoy"
+        value: 4
+        unit: SMLMV
+      - label: "Tope individual propuesto"
+        value: 2
+        unit: SMLMV
+      - label: "Tope de la pareja hoy"
+        value: 6
+        unit: SMLMV
+      - label: "Tope de la pareja propuesto"
+        value: 3
+        unit: SMLMV
   - persona: "Julián, gana 1,8 salarios mínimos; su pareja gana 1,5"
     situation: "Julián trabaja 160 horas al mes y está afiliado a una caja de compensación."
-    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de hoy del subsidio familiar en dinero no están en las fuentes de este sitio."
+    today: "Hoy el artículo 3 de la Ley 789 de 2002 pide ganar hasta 4 SMLMV y que, sumado con su pareja, no se pase de 6 SMLMV. Julián cumple: 1,8 y una suma de 3,3. El derecho también depende de otras condiciones, como las personas a cargo."
     proposal: "Con el artículo 37, cada uno estaría por debajo de 2 SMLMV, pero juntos suman 3,3 SMLMV, más de los 3 que permite el texto. No cumpliría el límite conjunto propuesto. (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "El ingreso de la pareja cuenta. Y según la prensa, ese artículo fue eliminado en ambas cámaras, sin acta oficial."
+    takeaway: "Es el caso donde el cambio importa: según el texto propuesto, Julián dejaría de cumplir el límite conjunto. Y según la prensa, ese artículo fue eliminado en ambas cámaras, sin acta oficial."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-senado-ley-789-2002-art-3
     provisionVersionId: pl-477-2026-cajas-art-37-seg
-    calculation: "1) Ingreso de Julián: 1,8 SMLMV, que no pasa de 2. 2) Suma con su pareja: 1,8 + 1,5 = 3,3 SMLMV. 3) 3,3 es mayor que 3: no cumple el límite conjunto."
+    calculation: "1) Suma con su pareja: 1,8 + 1,5 = 3,3 SMLMV. 2) Hoy: 1,8 no pasa de 4 y 3,3 no pasa de 6: cumple los límites. 3) Propuesta: 3,3 es mayor que 3: no cumple el límite conjunto."
+    amounts:
+      - label: "Ingreso de Julián"
+        value: 1.8
+        unit: SMLMV
+      - label: "Ingreso conjunto"
+        value: 3.3
+        unit: SMLMV
+      - label: "Tope conjunto hoy"
+        value: 6
+        unit: SMLMV
+      - label: "Tope conjunto propuesto"
+        value: 3
+        unit: SMLMV
   - persona: "Una empresa con una nómina de 100 salarios mínimos al mes"
-    situation: "Es un empleador que aporta a una caja de compensación. Se usa una nómina de 100 SMLMV mensuales solo para que la cuenta sea fácil."
-    today: "Regla actual: pendiente de verificar en la ley vigente. El texto habla de 4 puntos de aporte a la caja, pero no está verificado a qué se destinan hoy."
+    situation: "Es un empleador privado común que aporta a una caja de compensación. Se usa una nómina de 100 SMLMV mensuales solo para que la cuenta sea fácil."
+    today: "Hoy el artículo 12 de la Ley 21 de 1982 manda a los empleadores del sector privado aportar el 4% de la nómina «para proveer el pago de subsidio familiar». La empresa aporta 4 SMLMV, y la ley los destina a subsidio familiar, no a salud. Cómo se reparte internamente ese 4% (cuota monetaria, subsidio en especie, fondos): pendiente de verificar en otras normas."
     proposal: "Con el artículo 32, la empresa aportaría igual: 4 SMLMV al mes. De esos 4 puntos, medio punto (0,5 SMLMV) iría a salud por medio de la ADRES (la entidad que administra los recursos de salud). (cifra leída por OCR, pendiente de revisión manual)"
-    takeaway: "No sería un costo adicional para la empresa, sino un cambio de destino de parte de su aporte. Según la prensa, ese artículo fue eliminado en ambas cámaras, sin acta oficial."
+    takeaway: "No sería un costo adicional para la empresa, sino un cambio de destino de parte de su aporte: hoy el 4% va al subsidio familiar y la propuesta mandaría 0,5 puntos a salud. Según la prensa, ese artículo fue eliminado en ambas cámaras, sin acta oficial."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-procuraduria-ley-21-1982-arts-11-12
     provisionVersionId: pl-477-2026-cajas-adres-seg
-    calculation: "1) Aporte: 4 puntos de 100 SMLMV = 4 SMLMV. 2) Parte para salud: 0,5 puntos de 100 SMLMV = 0,5 SMLMV. 3) Esa parte es 0,5 de 4, o sea 12,5% del aporte, no de todos los ingresos de la caja."
+    calculation: "1) Aporte: 4 puntos de 100 SMLMV = 4 SMLMV, hoy y con la propuesta. 2) Parte para salud: 0,5 puntos de 100 SMLMV = 0,5 SMLMV. 3) Esa parte es 0,5 de 4, o sea 12,5% del aporte, no de todos los ingresos de la caja."
+    amounts:
+      - label: "Nómina mensual"
+        value: 100
+        unit: SMLMV
+      - label: "Aporte a la caja"
+        value: 4
+        unit: SMLMV
+      - label: "Parte que iría a salud"
+        value: 0.5
+        unit: SMLMV
   - persona: "Ana, quedó sin empleo y recibe apoyo del mecanismo de protección al cesante"
     situation: "Ana perdió su empleo y usa servicios de una caja de compensación financiados con el fondo FOSFEC (Fondo de Solidaridad de Fomento al Empleo y Protección al Cesante)."
-    today: "Regla actual: pendiente de verificar en la ley vigente. Las reglas de hoy del FOSFEC no están en las fuentes de este sitio."
+    today: "Hoy la Ley 1636 de 2013 (artículo 23) dice que las cajas de compensación administran el FOSFEC, del cual pagan el mecanismo de protección al cesante. Los porcentajes de uso y las condiciones los fija el reglamento del Gobierno: pendiente de verificar, no se leyó."
     proposal: "Los artículos 33 y 34 proponen que, por 5 años, las cajas usen los saldos no ejecutados del FOSFEC para deudas de salud, y que los excedentes disponibles al 31 de diciembre de 2026 vayan a aseguramiento en salud. El texto dice que se garantizan los beneficios para cesantes. (cifra leída por OCR, pendiente de revisión manual)"
     takeaway: "El texto dice que no se afectarían los beneficios de Ana, pero no se puede confirmar cómo funcionaría en la práctica. Y no se sabe si estos artículos fueron votados."
     basis: texto-ocr
     sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-senado-ley-1636-2013-arts-6-23
     provisionVersionId: pl-477-2026-fosfec-art-33-seg
 notMeaning:
   - "La transferencia a salud no es un descuento del sueldo del trabajador: es parte del aporte del empleador."
@@ -85,8 +128,8 @@ notMeaning:
 pending:
   - "Actas oficiales de las votaciones que eliminaron los artículos 32 y 37 a 39 en el Senado (noche del 16 de diciembre de 2026) y en la Cámara (hacia la medianoche entre el 16 y el 17): hoy solo hay reportes de prensa."
   - "Votación de los artículos 33 y 34 sobre FOSFEC en cada cámara: no verificada."
-  - "Reglas vigentes del subsidio familiar en dinero y del uso del aporte de las cajas: no consultadas en fuente primaria."
-  - "El requisito de 96 horas y qué ingresos se cuentan deben consultarse en la ley aplicable."
+  - "Cómo se reparte hoy el 4% de aporte a las cajas (Ley 789 de 2002, artículo 16) y el reglamento del FOSFEC: no se leyeron."
+  - "Qué ingresos se cuentan y las demás condiciones del subsidio familiar (personas a cargo, parágrafo 1 del artículo 3 de la Ley 789): no se analizaron."
   - "Texto de la propuesta alternativa sobre vivienda y alimentación escolar: no está transcrito en este sitio."
   - "Revisión de una persona experta en seguridad social: pendiente."
 ---
