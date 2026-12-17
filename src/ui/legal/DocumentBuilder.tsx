@@ -10,6 +10,7 @@ import type { DocumentContext } from "@/drafts/context";
 import { markdownToDocxBlob } from "@/drafts/docx-export";
 import { markdownToPrintHtml, parseMarkdown } from "@/drafts/markdown";
 import { DRAFT_NOTICE, EDITORIAL_MARK, type Field, type Template } from "@/drafts/schema";
+import { ArticlePicker } from "@/ui/legal/ArticlePicker";
 import { summaryFromSearch, type SimulatorSummary } from "@/drafts/summary";
 
 type Props = {
@@ -59,6 +60,7 @@ export function DocumentBuilder({ template, ctx, gateTexts, tutelaReasons, route
   const [text, setText] = useState<string | null>(null);
   const [draftInfo, setDraftInfo] = useState<Draft | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [initiallyOpen, setInitiallyOpen] = useState<string[]>([]);
 
   // El simulador puede enlazar con ?temas=&pv=: se preselecciona, nada se guarda.
   useEffect(() => {
@@ -69,8 +71,13 @@ export function DocumentBuilder({ template, ctx, gateTexts, tutelaReasons, route
       if (byPv) next[o.provisionId] = byPv.provisionVersionId;
       else if (o.topicSlugs.some((t) => s.topicSlugs.includes(t))) next[o.provisionId] = o.defaultProvisionVersionId;
     }
-    if (Object.keys(next).length > 0) setSelected(next);
-  }, [ctx.options]);
+    if (Object.keys(next).length > 0) {
+      setSelected(next);
+      const open = ctx.topicGroups.map((t) => t.slug).filter((slug) => ctx.options.some((o) => o.provisionId in next && o.topicSlugs.includes(slug)));
+      // El grupo de un artículo es su primer tema; abrimos ese (y los demás que lo contengan no estorban).
+      setInitiallyOpen(ctx.options.some((o) => o.provisionId in next && !o.topicSlugs.some((t) => open.includes(t))) ? [...open, "otros"] : open);
+    }
+  }, [ctx.options, ctx.topicGroups]);
 
   const set = (id: string, v: string) => setValues((x) => ({ ...x, [id]: v }));
   const tutelaGate = useMemo(() => evaluateTutelaGate(tutelaFrom(values)), [values]);
@@ -151,36 +158,14 @@ export function DocumentBuilder({ template, ctx, gateTexts, tutelaReasons, route
     let control: React.ReactNode;
     if (f.kind === "articles") {
       control = (
-        <div className="space-y-2" role="group" aria-labelledby={`${id}-l`}>
-          {ctx.options.map((o) => {
-            const on = o.provisionId in selected;
-            return (
-              <div key={o.provisionId} className="rounded-lg border border-line p-2">
-                <label className="flex min-h-11 items-center gap-3">
-                  <input type="checkbox" className="h-5 w-5" checked={on} onChange={(e) =>
-                    setSelected((s) => {
-                      const n = { ...s };
-                      if (e.target.checked) n[o.provisionId] = o.defaultProvisionVersionId; else delete n[o.provisionId];
-                      return n;
-                    })} />
-                  <span>{o.label}</span>
-                </label>
-                {on ? (
-                  <label className="ml-8 block text-sm">
-                    Versión del texto
-                    <select className={inputCls} value={selected[o.provisionId]} onChange={(e) => setSelected((s) => ({ ...s, [o.provisionId]: e.target.value }))}>
-                      {o.versions.map((v) => (
-                        <option key={v.provisionVersionId} value={v.provisionVersionId}>
-                          Art. {v.articleNumber}: {v.versionStageLabel}{v.ocr ? " (OCR)" : ""}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                ) : null}
-              </div>
-            );
-          })}
-        </div>
+        <ArticlePicker
+          options={ctx.options}
+          topicGroups={ctx.topicGroups}
+          selected={selected}
+          setSelected={setSelected}
+          initiallyOpen={initiallyOpen}
+          labelId={`${id}-l`}
+        />
       );
     } else if (f.kind === "textarea") {
       control = <textarea {...common} rows={5} className={inputCls} placeholder={f.placeholder} value={values[f.id] ?? ""} onChange={(e) => set(f.id, e.target.value)} />;

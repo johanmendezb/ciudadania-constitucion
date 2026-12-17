@@ -12,6 +12,8 @@ export type ArticleOption = {
   provisionId: string;
   label: string;
   topicSlugs: string[];
+  /** Descripcion corta en lenguaje claro (max ~80 caracteres) para el selector. */
+  shortLabel: string;
   versions: ArticleInfo[];
   defaultProvisionVersionId: string;
 };
@@ -23,8 +25,19 @@ export type DocumentContext = {
   /** Versiones de disposicion con texto oficial publicado y verificado (puerta de la accion publica). */
   demandable: Array<{ provisionVersionId: string; provisionId: string; articleNumber: string; fullText: string; label: string; sourceId: string }>;
   options: ArticleOption[];
+  /** Temas que agrupan las opciones, ya ordenados: eje estado primero, luego bolsillo, por prioridad. */
+  topicGroups: Array<{ slug: string; question: string; axis: string; priority: number }>;
   sources: Record<string, SourceRef>;
 };
+
+export function shortenLabel(text: string, max = 80): string {
+  let t = text.replace(/\s+/g, " ").trim();
+  if (t.length > max) t = t.replace(/\s*\([^()]*\)\s*$/, "").trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max - 1);
+  const at = cut.lastIndexOf(" ");
+  return `${cut.slice(0, at > 40 ? at : cut.length).replace(/[,;:\s]+$/, "")}…`;
+}
 
 export function buildDocumentContext(reg: Registry, topics: Topic[], projectId: string, template?: Template): DocumentContext {
   const project = reg.projects.find((p) => p.id === projectId);
@@ -51,6 +64,7 @@ export function buildDocumentContext(reg: Registry, topics: Topic[], projectId: 
     options.push({
       provisionId: prov.id,
       label: prov.label,
+      shortLabel: shortenLabel(prov.label),
       topicSlugs: topics.filter((t) => t.provisionIds.includes(prov.id)).map((t) => t.slug),
       versions,
       defaultProvisionVersionId: versions[versions.length - 1]!.provisionVersionId,
@@ -83,6 +97,10 @@ export function buildDocumentContext(reg: Registry, topics: Topic[], projectId: 
       sourceId: pv.sourceId,
     })),
     options,
+    topicGroups: [...topics]
+      .filter((t) => options.some((o) => o.topicSlugs.includes(t.slug)))
+      .sort((a, b) => (a.axis === b.axis ? a.priority - b.priority : a.axis === "estado" ? -1 : 1))
+      .map((t) => ({ slug: t.slug, question: t.question, axis: t.axis, priority: t.priority })),
     sources,
   };
 }

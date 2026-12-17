@@ -78,10 +78,45 @@ test("observacion a ponentes: genera, edita y descarga .md y .docx", async ({ pa
   expect(docx.suggestedFilename()).toBe("observacion-ponentes.docx");
 });
 
+test("selector de articulos: agrupado por tema, seleccionar todo el tema y busqueda", async ({ page }) => {
+  await page.goto("/documentos/observacion-ponentes/");
+  const groups = page.getByTestId("tema-grupo");
+  expect(await groups.count()).toBeGreaterThan(3);
+  // Cerrados por defecto: los artículos no se ven hasta abrir un tema.
+  await expect(page.getByRole("checkbox", { name: "Seleccionar todo el tema" }).first()).toBeHidden();
+  await expect(page.getByTestId("articulos-conteo")).toHaveText("Elegiste 0 artículos de 0 temas");
+  const first = groups.first();
+  await first.locator("summary").click();
+  const items = first.locator('input[type="checkbox"]');
+  const n = await items.count();
+  expect(n).toBeGreaterThan(1);
+  await first.getByRole("checkbox", { name: "Seleccionar todo el tema" }).check();
+  await expect(page.getByTestId("articulos-conteo")).toHaveText(`Elegiste ${n - 1} ${n - 1 === 1 ? "artículo" : "artículos"} de 1 tema`);
+  await first.getByRole("checkbox", { name: "Seleccionar todo el tema" }).uncheck();
+  await expect(page.getByTestId("articulos-conteo")).toHaveText("Elegiste 0 artículos de 0 temas");
+  // Búsqueda: filtra grupos y artículos.
+  const total = await groups.count();
+  await page.getByLabel("Buscar un tema o artículo").fill("gasolina");
+  const filtered = await groups.count();
+  expect(filtered).toBeGreaterThan(0);
+  expect(filtered).toBeLessThan(total);
+  await expect(page.getByRole("checkbox", { name: /IVA sobre gasolina/ })).toBeVisible();
+  await page.getByLabel("Buscar un tema o artículo").fill("zzzxxyy");
+  await expect(page.getByText("No hay temas ni artículos que coincidan")).toBeVisible();
+});
+
+test("selector de articulos: los temas preseleccionados se abren", async ({ page }) => {
+  await page.goto("/documentos/observacion-ponentes/?temas=articulo-7-facultades-extraordinarias");
+  const open = page.locator('[data-testid="tema-grupo"][open]');
+  await expect(open).toHaveCount(1);
+  await expect(page.getByTestId("articulos-conteo")).toContainText("Elegiste 1 artículo de 1 tema");
+});
+
 test("derecho de peticion cita el art. 23 y la Ley 1755", async ({ page }) => {
   await page.goto("/documentos/derecho-peticion/");
   await page.getByLabel(/¿A qué autoridad/).fill("Ministerio de Hacienda y Crédito Público");
-  await page.getByRole("checkbox", { name: /Artículo 7|facultades extraordinarias/ }).first().check();
+  await page.getByLabel("Buscar un tema o artículo").fill("Artículo 7");
+  await page.getByRole("checkbox", { name: /Artículo 7/ }).first().check();
   await page.getByRole("checkbox", { name: /Cuáles entidades/ }).check();
   await page.getByRole("button", { name: "Generar borrador" }).click();
   const v = await page.getByTestId("draft-text").inputValue();
