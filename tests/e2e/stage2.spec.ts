@@ -40,14 +40,15 @@ for (const path of ALL) {
   });
 }
 
-test("ficha del articulo 7: siete partes, ejemplo etiquetado y texto no transcrito", async ({ page }) => {
+test("ficha del articulo 7: siete partes, ejemplo etiquetado y texto oficial transcrito", async ({ page }) => {
   await page.goto("/temas/articulo-7-facultades-extraordinarias/");
   const h2s = await page.getByRole("heading", { level: 2 }).allInnerTexts();
   expect(h2s).toEqual([
     "En una frase", "A quién podría afectar", "Ejemplo", "Estado", "Qué dice el artículo", "Qué no significa", "Fuentes y método",
   ]);
   await expect(page.getByText("Ejemplo ilustrativo, solo propuesta")).toBeVisible();
-  await expect(page.getByText("Texto oficial aún no transcrito")).toBeVisible();
+  await expect(page.getByText("Texto oficial aún no transcrito")).toHaveCount(0);
+  await expect(page.getByText("Facultades extraordinarias para la reorganización y eficiencia del Estado").first()).toBeVisible();
   await expect(page.getByText("Pendiente:").first()).toBeVisible();
   await expect(page.getByText("105 a favor, 52 en contra")).toBeVisible();
 });

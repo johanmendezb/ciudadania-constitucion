@@ -10,6 +10,7 @@ import { CORPORATION_SHORT, STAGE_LABELS } from "@/lib/labels";
 import { CertaintyLabel } from "@/ui/CertaintyLabel";
 import { SourceList } from "@/ui/SourceList";
 import { StatusBadge } from "@/ui/StatusBadge";
+import { VersionComparator, type ComparableVersion } from "@/ui/VersionComparator";
 
 type Params = { slug: string; provisionId: string };
 
@@ -39,6 +40,21 @@ export default async function ProvisionPage({ params }: { params: Promise<Params
   if (slug === PLACEHOLDER && !project) return <EmptyContent />;
   if (!project || !provision || provision.projectId !== project.id) notFound();
   const events = getRegistry().events.filter((e) => e.projectId === project.id);
+  const versionLabel = (legislativeVersionId: string) => {
+    const v = getVersion(legislativeVersionId);
+    return v ? `${v.name} · ${STAGE_LABELS[v.stage]} · ${CORPORATION_SHORT[v.corporation]}` : legislativeVersionId;
+  };
+  const comparable: ComparableVersion[] = provisionVersions.flatMap((pv) =>
+    pv.fullText === null
+      ? []
+      : [{
+          id: pv.id,
+          label: versionLabel(pv.legislativeVersionId),
+          articleNumber: pv.articleNumber,
+          fullText: pv.fullText,
+          textOrigin: pv.textOrigin,
+        }],
+  );
   return (
     <>
       <p>
@@ -63,7 +79,20 @@ export default async function ProvisionPage({ params }: { params: Promise<Params
             {pv.fullText === null ? (
               <p className="italic">Texto oficial aún no transcrito</p>
             ) : (
-              <blockquote className="border-l-4 border-slate-400 pl-3">{pv.fullText}</blockquote>
+              <figure className="space-y-1">
+                <figcaption className="text-sm font-medium">
+                  Texto oficial transcrito de {getSourcesByIds([pv.sourceId])[0]?.title ?? pv.sourceId}
+                  {pv.sourceLocator ? `, ${pv.sourceLocator}` : ""}
+                  {pv.textOrigin === "ocr" ? (
+                    <strong className="ml-1 block text-amber-950">Transcripción por OCR, pendiente de cotejo manual</strong>
+                  ) : null}
+                </figcaption>
+                <blockquote className="space-y-2 border-l-4 border-slate-400 pl-3">
+                  {pv.fullText.split(/\n{2,}/).map((para, i) => (
+                    <p key={i} className="whitespace-pre-line">{para}</p>
+                  ))}
+                </blockquote>
+              </figure>
             )}
             {pv.plainSummary ? <p>Resumen: {pv.plainSummary}</p> : null}
             {pv.changesFromPrevious ? <p>Cambios frente a la versión anterior: {pv.changesFromPrevious}</p> : null}
@@ -75,6 +104,7 @@ export default async function ProvisionPage({ params }: { params: Promise<Params
           </section>
         );
       })}
+      <VersionComparator versions={comparable} />
     </>
   );
 }

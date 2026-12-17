@@ -36,13 +36,26 @@ describe("contenido real de content/", () => {
       expect(events.length).toBeGreaterThan(0);
     });
 
-    it("ninguna ProvisionVersion tiene fullText ni esta verificada o publicada todavia", () => {
+    it("ninguna ProvisionVersion esta verificada o publicada todavia; todo fullText no nulo declara pagina y origen", () => {
       expect(pvs.length).toBeGreaterThan(0);
       for (const pv of pvs) {
-        expect(pv.fullText, pv.id).toBeNull();
         expect(pv.verificationStatus, pv.id).toBe("pending");
         expect(pv.editorialStatus, pv.id).toBe("draft");
+        if (pv.fullText !== null) {
+          expect(pv.fullText.trim().length, pv.id).toBeGreaterThan(0);
+          expect(pv.sourceLocator, `${pv.id}: sourceLocator`).toMatch(/^p\. \d+(-\d+)?$/);
+          expect(["native_pdf", "ocr"], `${pv.id}: textOrigin`).toContain(pv.textOrigin);
+        } else {
+          expect(pv.textOrigin, `${pv.id}: textOrigin sin fullText`).toBeUndefined();
+        }
       }
+    });
+
+    it("todo fullText proviene de una fuente oficial en PDF", () => {
+      const official = new Set(
+        reg.sources.filter((s) => s.officiality === "official" && /\.pdf/i.test(s.url)).map((s) => s.id),
+      );
+      for (const pv of pvs) if (pv.fullText !== null) expect(official.has(pv.sourceId), pv.id).toBe(true);
     });
 
     it("todo evento es reported_vote, secondary_analysis u official_record y cita fuentes", () => {

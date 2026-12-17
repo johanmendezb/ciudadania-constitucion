@@ -21,6 +21,8 @@ export const ProvisionVersion = z.object({
   changesFromPrevious: z.string().optional(),
   sourceId: Id,
   sourceLocator: z.string().optional(),
+  /** Como se obtuvo fullText: capa de texto del PDF oficial o reconocimiento optico (OCR, pendiente de cotejo manual). */
+  textOrigin: z.enum(["native_pdf", "ocr"]).optional(),
   verificationStatus: z.enum(["verified", "pending", "discrepancy"]),
   editorialStatus: EditorialStatus,
 });

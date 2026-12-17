@@ -14,12 +14,13 @@
       "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
       "articleNumber": "30",
       "heading": "Piso de recursos de SENA e ICBF",
-      "fullText": null,
-      "plainSummary": "Fija un piso de recursos para SENA e ICBF. Es nuevo en el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
+      "fullText": "Artículo 30. A partir de la vigencia fiscal 2027, el Gobierno nacional garantizará que la suma de los recursos propios y del aporte Nación en el presupuesto de cada una de las siguientes entidades, el Servicio Nacional de Aprendizaje (SENA) y el Instituto Colombiano de Bienestar Familiar (ICBF), sea, como mínimo, igual a la suma de dichos recursos en las apropiaciones de la respectiva entidad para la vigencia fiscal 2026, ajustada anualmente con la variación anual del índice de precios al consumidor certificada por el DANE para la vigencia anterior más dos (2) puntos.",
+      "plainSummary": "Fija un piso de recursos para SENA e ICBF. Es nuevo en el texto aprobado en primer debate.",
       "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
       "verificationStatus": "pending",
       "editorialStatus": "draft",
-      "sourceLocator": "p. 34 (OCR)"
+      "sourceLocator": "p. 34",
+      "textOrigin": "ocr"
     },
     {
       "id": "pl-477-2026-aportes-piso-sena-icbf-seg",
@@ -27,11 +28,13 @@
       "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
       "articleNumber": "30",
       "heading": "Piso de recursos de SENA e ICBF",
-      "fullText": null,
-      "plainSummary": "Fija un piso de recursos para SENA e ICBF. Es nuevo en el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
+      "fullText": "Artículo 30. A partir de la vigencia fiscal 2027, el Gobierno nacional garantizará que la suma de los recursos propios y del aporte Nación en el presupuesto de cada una de las siguientes entidades, el Servicio Nacional de Aprendizaje (SENA) y el Instituto Colombiano de Bienestar Familiar (ICBF), sea, como mínimo, igual a la suma de dichos recursos en las apropiaciones de la respectiva entidad para la vigencia fiscal 2026, ajustada anualmente con la variación anual del índice de precios al consumidor certificada por el DANE para la vigencia anterior más dos (2) puntos.",
+      "plainSummary": "Fija un piso de recursos para SENA e ICBF. Es nuevo en el texto aprobado en primer debate.",
       "sourceId": "src-camara-ponencia-segundo-debate-pdf",
       "verificationStatus": "pending",
-      "editorialStatus": "draft"
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 61",
+      "textOrigin": "ocr"
     }
   ]
 }

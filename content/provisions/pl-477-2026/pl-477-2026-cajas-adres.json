@@ -14,11 +14,13 @@
       "legislativeVersionId": "pl-477-2026-radicado",
       "articleNumber": "22",
       "heading": "Destinación de aportes de cajas a salud (ADRES)",
-      "fullText": null,
-      "plainSummary": "El texto radicado planteaba destinar 1 punto de los 4 puntos de aportes de las cajas de compensación a salud, mediante ADRES, es decir el 25% de ese flujo de aporte. No era el texto de segundo debate. El número 22 solo identifica este artículo en el texto radicado: en la numeración de segundo debate el art. 22 es otro asunto, y el artículo 22 retirado por el Senado no debe vincularse a esta disposición. Texto oficial pendiente de transcribir.",
-      "sourceId": "src-anif-comparador",
+      "fullText": "Artículo 22. Destinación a salud de participación de cajas de compensación familiar. De los aportes de que tratan los numerales 1 de los artículos 11 y 12 de la Ley 21 de 1982, un (1) punto de los cuatro (4) puntos porcentuales financiará el aseguramiento obligatorio en salud a cargo de la Administradora de los Recursos del Sistema General de Seguridad Social en Salud -ADRES. Las Cajas de Compensación Familiar deberán girar los recursos de aseguramiento a la ADRES de acuerdo con la reglamentación que se expida para el efecto por parte del Gobierno nacional.\n\nParágrafo. La participación de las cajas de compensación familiar de que trata el artículo 217 de la Ley 100 de 1993 no comprenderá el porcentaje de financiamiento de aseguramiento obligatorio en salud.",
+      "plainSummary": "El texto radicado planteaba destinar 1 punto de los 4 puntos de aportes de las cajas de compensación a salud, mediante ADRES, es decir el 25% de ese flujo de aporte. No era el texto de segundo debate. El número 22 solo identifica este artículo en el texto radicado: en la numeración de segundo debate el art. 22 es otro asunto, y el artículo 22 retirado por el Senado no debe vincularse a esta disposición.",
+      "sourceId": "src-camara-radicado-pdf",
       "verificationStatus": "pending",
-      "editorialStatus": "draft"
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 231",
+      "textOrigin": "native_pdf"
     },
     {
       "id": "pl-477-2026-cajas-adres-pon",
@@ -26,13 +28,14 @@
       "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
       "articleNumber": "28",
       "heading": "Destinación de aportes de cajas a salud (ADRES)",
-      "fullText": null,
-      "plainSummary": "Reduce a 0,5 puntos la parte de los 4 puntos de aportes de las cajas de compensación que se destinaría a salud (ADRES). Texto oficial pendiente de transcribir.",
+      "fullText": "Artículo 28. Destinación a salud de participación de cajas de compensación familiar. De los aportes de que tratan los numerales 1 de los artículos 11 y 12 de la Ley 21 de 1982, cero coma cinco (0,5) puntos porcentuales de los cuatro (4) puntos porcentuales financiarán el aseguramiento obligatorio en salud a cargo de la Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES). Las Cajas de Compensación Familiar deberán girar los recursos de aseguramiento a la ADRES de acuerdo con la reglamentación que se expida para el efecto por parte del Gobierno nacional.\n\nParágrafo. La participación de las cajas de compensación familiar de que trata el artículo 217 de la Ley 100 de 1993 no comprenderá el porcentaje de financiamiento de aseguramiento obligatorio en salud.",
+      "plainSummary": "Reduce a 0,5 puntos la parte de los 4 puntos de aportes de las cajas de compensación que se destinaría a salud (ADRES).",
       "changesFromPrevious": "Según docs/03 y docs/05, la ponencia redujo la propuesta de 1 punto (art. 22 del radicado) a 0,5 puntos. En la ponencia de primer debate el artículo es el 28 (P1, p. 454, según research/2026-12-17-temas-faltantes.md); el 32 corresponde al texto aprobado en primer debate y a la ponencia de segundo debate.",
       "sourceId": "src-camara-ponencia-primer-debate-pdf",
       "verificationStatus": "pending",
       "editorialStatus": "draft",
-      "sourceLocator": "p. 454"
+      "sourceLocator": "p. 454",
+      "textOrigin": "native_pdf"
     },
     {
       "id": "pl-477-2026-cajas-adres-apr",
@@ -40,11 +43,13 @@
       "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
       "articleNumber": "32",
       "heading": "Destinación de aportes de cajas a salud (ADRES)",
-      "fullText": null,
-      "plainSummary": "Reduce a 0,5 puntos la parte de los 4 puntos de aportes de las cajas de compensación que se destinaría a salud (ADRES). Es el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
-      "sourceId": "src-anif-comparador",
+      "fullText": "Artículo 32. Destinación a salud de participación de cajas de compensación familiar. De los aportes de que tratan los numerales 1 de los artículos 11 y 12 de la Ley 21 de 1982, cero coma cinco (0,5) puntos porcentuales de los cuatro (4) puntos porcentuales financiarán el aseguramiento obligatorio en salud a cargo de la Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES). Las Cajas de Compensación Familiar deberán girar los recursos de aseguramiento a la ADRES de acuerdo con la reglamentación que se expida para el efecto por parte del Gobierno nacional.\n\nParágrafo. La participación de las cajas de compensación familiar de que trata el artículo 217 de la Ley 100 de 1993 no comprenderá el porcentaje de financiamiento de aseguramiento obligatorio en salud.",
+      "plainSummary": "Reduce a 0,5 puntos la parte de los 4 puntos de aportes de las cajas de compensación que se destinaría a salud (ADRES). Es el texto aprobado en primer debate.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
       "verificationStatus": "pending",
-      "editorialStatus": "draft"
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 35",
+      "textOrigin": "ocr"
     },
     {
       "id": "pl-477-2026-cajas-adres-seg",
@@ -52,11 +57,13 @@
       "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
       "articleNumber": "32",
       "heading": "Destinación de aportes de cajas a salud (ADRES)",
-      "fullText": null,
-      "plainSummary": "La ponencia mayoritaria de segundo debate conservaba este artículo, según el seguimiento comparativo de ANIF. El Senado lo eliminó y el medio punto también fue reportado como eliminado en Cámara, según reportes del 17 de diciembre de 2026 pendientes de validar contra actas. Texto oficial pendiente de transcribir.",
-      "sourceId": "src-anif-comparador",
+      "fullText": "Artículo 32. Destinación a salud de participación de cajas de compensación familiar. De los aportes de que tratan los numerales 1 de los artículos 11 y 12 de la Ley 21 de 1982, cero coma cinco (0,5) puntos porcentuales de los cuatro (4) puntos porcentuales financiarán el aseguramiento obligatorio en salud a cargo de la Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES). Las Cajas de Compensación Familiar deberán girar los recursos de aseguramiento a la ADRES de acuerdo con la reglamentación que se expida para el efecto por parte del Gobierno nacional.\n\nParágrafo. La participación de las cajas de compensación familiar de que trata el artículo 217 de la Ley 100 de 1993 no comprenderá el porcentaje de financiamiento de aseguramiento obligatorio en salud.",
+      "plainSummary": "La ponencia mayoritaria de segundo debate conservaba este artículo, según el seguimiento comparativo de ANIF. El Senado lo eliminó y el medio punto también fue reportado como eliminado en Cámara, según reportes del 17 de diciembre de 2026 pendientes de validar contra actas.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
       "verificationStatus": "pending",
-      "editorialStatus": "draft"
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 62-63",
+      "textOrigin": "ocr"
     }
   ]
 }
