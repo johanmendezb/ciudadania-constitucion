@@ -4,6 +4,7 @@ import { getTopics } from "@/content/topics";
 import { deriveProjectStatus } from "@/domain/status/derive";
 import { formatDate } from "@/lib/format";
 import { isPreview } from "@/lib/mode";
+import { lastReviewDate } from "@/lib/review";
 import { StatusBadge } from "@/ui/StatusBadge";
 
 const BUTTON = "inline-block rounded border-2 border-blue-900 bg-white px-4 py-2 font-medium text-blue-900 underline";
@@ -13,9 +14,15 @@ export default function HomePage() {
   const topics = getTopics();
   const anyInForce = reg.projects.some((p) => deriveProjectStatus(p.id, reg.events).inForce);
   const cutoff = reg.projects.map((p) => p.researchCutoff).sort().at(-1);
+  const lastReview = lastReviewDate(reg);
   return (
     <>
       <h1 className="text-2xl font-bold">Proyectos de ley</h1>
+      <p className="text-sm">
+        <Link className="text-blue-900 underline" href="/seguimiento/">
+          Seguimiento diario del trámite · última revisión: {lastReview ? formatDate(lastReview) : "sin registros aún"}
+        </Link>
+      </p>
       {reg.projects.length === 0 ? (
         <p>Aún no hay proyectos publicados con fuentes verificadas.</p>
       ) : (

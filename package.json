@@ -15,6 +15,7 @@
     "typecheck": "tsc --noEmit",
     "test": "CONTENT_MODE=preview vitest run",
     "test:e2e": "CONTENT_MODE=preview playwright test",
+    "test:e2e:prod": "E2E_MODE=prod playwright test",
     "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build"
   },
   "pnpm": {

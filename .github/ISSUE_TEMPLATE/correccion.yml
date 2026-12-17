@@ -1,0 +1,35 @@
+name: Corrección de contenido
+description: Reporte un error en una fecha, cifra, número de artículo, cita o explicación.
+title: "Corrección: "
+labels: ["correccion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este formulario es público. No incluya datos personales ni sensibles.
+  - type: input
+    id: pagina
+    attributes:
+      label: Página o URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: dice
+    attributes:
+      label: Qué dice hoy
+    validations:
+      required: true
+  - type: textarea
+    id: deberia
+    attributes:
+      label: Qué debería decir
+    validations:
+      required: true
+  - type: textarea
+    id: fuente
+    attributes:
+      label: Fuente que lo respalda
+      description: Enlace a la fuente primaria (Gaceta, acta, sitio oficial) o referencia precisa.
+    validations:
+      required: true

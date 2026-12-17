@@ -1,5 +1,7 @@
 # Ciudadanía y Constitución
 
+[![CI](https://github.com/johanmendezb/ciudadania-constitucion/actions/workflows/ci.yml/badge.svg)](https://github.com/johanmendezb/ciudadania-constitucion/actions/workflows/ci.yml)
+
 **Paquete inicial de producto, investigación y especificaciones para construir con Claude Code.**
 
 > Estado de investigación: corte de fuentes al **17 de diciembre de 2026**. El PL 477/2026 Cámara – 328/2026 Senado seguía en trámite de segundo debate al momento de esta fotografía. El proyecto **no debe publicarse como ley vigente** ni presentarse como texto definitivo.

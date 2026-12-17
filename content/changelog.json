@@ -3,6 +3,32 @@
     "id": "ejemplo-ficticio-cambio-1",
     "date": "2000-03-03",
     "summary": "[EJEMPLO FICTICIO] Rectificación de la fecha de un evento de demostración.",
-    "affectedIds": ["ejemplo-ficticio-ev-a-camara-original"]
+    "affectedIds": [
+      "ejemplo-ficticio-ev-a-camara-original"
+    ]
+  },
+  {
+    "id": "correccion-2026-12-17-fecha-votaciones-senado",
+    "date": "2026-12-17",
+    "summary": "Las votaciones del Senado ocurrieron en la noche del 16 de diciembre; los reportes de prensa son del 17. Antes se fechaban por la fecha del reporte.",
+    "affectedIds": [
+      "pl-477-2026-ev-senado-aprueba-bloque-33-articulos"
+    ]
+  },
+  {
+    "id": "correccion-2026-12-17-numeracion-art-22",
+    "date": "2026-12-17",
+    "summary": "Todo número de artículo lleva ahora su versión. El artículo 22 de la ponencia de segundo debate trata un asunto distinto del artículo 22 del texto radicado; no son la misma disposición.",
+    "affectedIds": [
+      "pl-477-2026-cajas-adres"
+    ]
+  },
+  {
+    "id": "correccion-2026-12-17-numeracion-cajas-adres",
+    "date": "2026-12-17",
+    "summary": "Numeración del artículo de cajas a ADRES: es el 28 en la ponencia de primer debate y el 32 en el texto aprobado en primer debate y en la ponencia de segundo debate.",
+    "affectedIds": [
+      "pl-477-2026-cajas-adres"
+    ]
   }
 ]

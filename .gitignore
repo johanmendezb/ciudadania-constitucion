@@ -10,5 +10,6 @@ test-results/
 *.tsbuildinfo
 .DS_Store
 out-e2e/
+out-e2e-prod/
 next-env.d.ts
 .claude/worktrees/

@@ -4,6 +4,7 @@ node_modules
 .next
 out
 out-e2e
+out-e2e-prod
 coverage
 playwright-report
 test-results

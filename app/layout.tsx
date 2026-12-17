@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { isPreview } from "@/lib/mode";
+import { PreviewBanner } from "@/ui/PreviewBanner";
 import { ProjectStatusBanner } from "@/ui/ProjectStatusBanner";
+import { SiteFooter } from "@/ui/SiteFooter";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "Ciudadanía y Constitución", template: "%s | Ciudadanía y Constitución" },
   description: "Información ciudadana sobre normas colombianas, con fuentes y estado de trámite.",
+  // En builds de revisión (preview) el sitio no debe indexarse.
+  ...(isPreview() ? { robots: { index: false, follow: false } } : {}),
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -19,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Saltar al contenido
         </a>
+        <PreviewBanner />
         <ProjectStatusBanner />
         <header className="border-b border-slate-300 px-4 py-3">
           <nav aria-label="Principal" className="mx-auto flex max-w-4xl gap-4">
@@ -30,14 +35,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </>
             ) : null}
             <Link className="underline" href="/fuentes-y-metodologia/">Fuentes y metodología</Link>
+            <Link className="underline" href="/seguimiento/">Seguimiento</Link>
           </nav>
         </header>
         <main id="contenido" className="mx-auto max-w-4xl space-y-6 px-4 py-6">
           {children}
         </main>
-        <footer className="mx-auto max-w-4xl border-t border-slate-300 px-4 py-4 text-sm text-slate-700">
-          <p>Etapa 2: fichas informativas en borrador, sin revisión jurídica. Información general, no asesoría jurídica.</p>
-        </footer>
+        <SiteFooter />
       </body>
     </html>
   );
