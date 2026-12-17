@@ -1,0 +1,142 @@
+[
+  {
+    "id": "pl-477-2026-ev-primer-debate-aprobado",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-04",
+    "corporation": "joint_committees",
+    "eventType": "approved",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-senado-pasa-a-plenarias-20261204",
+      "src-camara-ficha-pl477"
+    ],
+    "discrepancyNote": "Los documentos indican que el primer debate fue aprobado por las comisiones económicas conjuntas el 3 y el 4 de diciembre de 2026; el evento usa el 4 de diciembre (fecha de la noticia del Senado) porque el esquema admite una sola fecha. No se cuenta con acta ni votación nominal."
+  },
+  {
+    "id": "pl-477-2026-ev-sesiones-extraordinarias-convocadas",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-15",
+    "corporation": "both",
+    "eventType": "session_convened",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-camara-sesiones-extraordinarias-dic2026"
+    ],
+    "discrepancyNote": "Decreto 1948 de 15 de diciembre de 2026 según la página de la Cámara: convoca sesiones extraordinarias del 17 al 21 de diciembre. No se consultó el decreto mismo."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-niega-archivo",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "archive_ponencia_denied",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-senado-plenaria-niega-archivo-20261216"
+    ],
+    "discrepancyNote": "Según la noticia del Senado, la plenaria negó la ponencia de archivo y abrió la discusión de la ponencia mayoritaria. No se consultó el acta; no hay conteo de votos en los documentos."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-aprueba-art-7",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+    "provisionVersionId": "pl-477-2026-art-7-facultades-extraordinarias-seg",
+    "date": "2026-12-16",
+    "corporation": "chamber",
+    "eventType": "approved",
+    "voteYes": 105,
+    "voteNo": 52,
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "discrepancyNote": "Discrepancia de conteos entre fuentes: la ficha de estado (docs/03) registra que en la jornada del 16 de diciembre la Cámara aprobó 30 artículos según los reportes disponibles, mientras que el titular de Infobae del 17 de diciembre dice que la Cámara suma 18. Hay que conciliar con actas. Aprobación solo en Cámara: no hay evidencia consultada de aprobación equivalente en el Senado."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-aprueba-bloque-33-articulos",
+    "projectId": "pl-477-2026",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "approved",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "discrepancyNote": "Aprobación en bloque de 33 artículos sin proposiciones (docs/03); no consta cuáles. docs/03 fechaba estos eventos por la fecha del reporte (17-12); la votación fue la noche del 16-12 según La Silla Vacía e Infobae; eliminación a pupitrazo, sin registro nominal esperado."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-elimina-art-32",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-adres",
+    "provisionVersionId": "pl-477-2026-cajas-adres-seg",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "discrepancyNote": "docs/03 fechaba estos eventos por la fecha del reporte (17-12); la votación fue la noche del 16-12 según La Silla Vacía e Infobae; eliminación a pupitrazo, sin registro nominal esperado. El Senado retiró 13 disposiciones, entre ellas esta; numeración de la ponencia de segundo debate. Pendiente de validar contra el acta."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-elimina-art-37",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-art-37",
+    "provisionVersionId": "pl-477-2026-cajas-art-37-seg",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "discrepancyNote": "docs/03 fechaba estos eventos por la fecha del reporte (17-12); la votación fue la noche del 16-12 según La Silla Vacía e Infobae; eliminación a pupitrazo, sin registro nominal esperado. El Senado retiró 13 disposiciones, entre ellas esta; numeración de la ponencia de segundo debate. Pendiente de validar contra el acta."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-elimina-art-38",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-art-38",
+    "provisionVersionId": "pl-477-2026-cajas-art-38-seg",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "discrepancyNote": "docs/03 fechaba estos eventos por la fecha del reporte (17-12); la votación fue la noche del 16-12 según La Silla Vacía e Infobae; eliminación a pupitrazo, sin registro nominal esperado. El Senado retiró 13 disposiciones, entre ellas esta; numeración de la ponencia de segundo debate. Pendiente de validar contra el acta."
+  },
+  {
+    "id": "pl-477-2026-ev-senado-elimina-art-39",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-art-39",
+    "provisionVersionId": "pl-477-2026-cajas-art-39-seg",
+    "date": "2026-12-16",
+    "corporation": "senate",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-infobae-plenarias-20261217",
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "discrepancyNote": "docs/03 fechaba estos eventos por la fecha del reporte (17-12); la votación fue la noche del 16-12 según La Silla Vacía e Infobae; eliminación a pupitrazo, sin registro nominal esperado. El Senado retiró 13 disposiciones, entre ellas esta; numeración de la ponencia de segundo debate. Pendiente de validar contra el acta."
+  },
+  {
+    "id": "pl-477-2026-ev-camara-elimina-medio-punto-adres",
+    "projectId": "pl-477-2026",
+    "provisionId": "pl-477-2026-cajas-adres",
+    "provisionVersionId": "pl-477-2026-cajas-adres-seg",
+    "date": "2026-12-17",
+    "corporation": "chamber",
+    "eventType": "deleted_by_proposition",
+    "certainty": "reported_vote",
+    "sourceIds": [
+      "src-lasillavacia-plenarias-20261217"
+    ],
+    "discrepancyNote": "La Silla Vacía reporta que el medio punto de ADRES fue eliminado en la Cámara por 133-0 (y también cayó en el Senado); Infobae reporta cuatro artículos eliminados en Cámara (18, 19, 20 y 27). La fecha 2026-12-17 es la del seguimiento periodístico; la fecha exacta de la votación no consta en los documentos. No publicar un conteo de eliminaciones de Cámara sin conciliar actas y proposiciones votadas."
+  }
+]

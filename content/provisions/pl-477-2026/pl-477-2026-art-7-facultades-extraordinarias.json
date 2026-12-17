@@ -1,0 +1,24 @@
+{
+  "provision": {
+    "id": "pl-477-2026-art-7-facultades-extraordinarias",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "facultades-extraordinarias"
+    ],
+    "label": "Artículo 7: facultades extraordinarias al presidente"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-art-7-facultades-extraordinarias-seg",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "7",
+      "heading": "Facultades extraordinarias",
+      "fullText": null,
+      "plainSummary": "Propone facultades extraordinarias por hasta seis meses para reorganizar entidades de la administración nacional, incluyendo posibilidades de supresión, fusión, escisión, cambios de estructura o naturaleza y ajustes de funciones y plantas, con reglas y límites propios. El artículo no confiere poder irrestricto para desaparecer cualquier institución; el alcance depende de las entidades comprendidas, la precisión de las facultades, las exclusiones legales y constitucionales y el texto que finalmente aprueben ambas cámaras. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ficha-pl477",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

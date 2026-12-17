@@ -1,0 +1,49 @@
+{
+  "provision": {
+    "id": "pl-477-2026-cajas-art-39",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "cajas-de-compensacion",
+      "cuota-monetaria"
+    ],
+    "label": "Artículo 39: bloque de cuota monetaria y tope administrativo de cajas (arts. 37 a 39)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-cajas-art-39-pon",
+      "provisionId": "pl-477-2026-cajas-art-39",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "39",
+      "heading": "Cuota monetaria, tope administrativo y ajuste con otros gastos (bloque 37 a 39)",
+      "fullText": null,
+      "plainSummary": "Pertenece al bloque de los artículos 37 a 39 sobre cuota monetaria de las cajas: umbrales de subsidio monetario (límite individual de hasta 2 SMLMV, ingreso combinado del trabajador y cónyuge o compañero de máximo 3 SMLMV, al menos 96 horas de trabajo al mes), tope de 5% para determinados gastos administrativos y cobertura de faltantes con otros gastos de las cajas, con exclusión de FOVIS, FONIÑEZ y FOSFEC en el texto examinado. Los documentos de la investigación no asignan a cada número (37, 38 o 39) uno de esos temas. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-anif-comparador",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-cajas-art-39-apr",
+      "provisionId": "pl-477-2026-cajas-art-39",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "39",
+      "heading": "Cuota monetaria, tope administrativo y ajuste con otros gastos (bloque 37 a 39)",
+      "fullText": null,
+      "plainSummary": "Pertenece al bloque de los artículos 37 a 39 sobre cuota monetaria de las cajas: umbrales de subsidio monetario (límite individual de hasta 2 SMLMV, ingreso combinado del trabajador y cónyuge o compañero de máximo 3 SMLMV, al menos 96 horas de trabajo al mes), tope de 5% para determinados gastos administrativos y cobertura de faltantes con otros gastos de las cajas, con exclusión de FOVIS, FONIÑEZ y FOSFEC en el texto examinado. Los documentos de la investigación no asignan a cada número (37, 38 o 39) uno de esos temas. Es el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-anif-comparador",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-cajas-art-39-seg",
+      "provisionId": "pl-477-2026-cajas-art-39",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "39",
+      "heading": "Cuota monetaria, tope administrativo y ajuste con otros gastos (bloque 37 a 39)",
+      "fullText": null,
+      "plainSummary": "Pertenece al bloque de los artículos 37 a 39 sobre cuota monetaria de las cajas: umbrales de subsidio monetario (límite individual de hasta 2 SMLMV, ingreso combinado del trabajador y cónyuge o compañero de máximo 3 SMLMV, al menos 96 horas de trabajo al mes), tope de 5% para determinados gastos administrativos y cobertura de faltantes con otros gastos de las cajas, con exclusión de FOVIS, FONIÑEZ y FOSFEC en el texto examinado. Los documentos de la investigación no asignan a cada número (37, 38 o 39) uno de esos temas. La ponencia mayoritaria de segundo debate lo conservaba, según ANIF. El Senado lo eliminó según reportes del 17 de diciembre de 2026; su estado en Cámara no debe presumirse y debe verificarse en actas. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-anif-comparador",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

@@ -5,23 +5,68 @@ import type { RawContent } from "@/content/loader";
 describe("contenido real de content/", () => {
   const reg = loadAllContent();
 
+  const REAL = "pl-477-2026";
+  const example = (id: string) => id.startsWith("ejemplo-ficticio");
+
   it("carga y pasa validacion e integridad referencial", () => {
     expect(reg.projects.length).toBeGreaterThan(0);
     expect(reg.events.length).toBeGreaterThanOrEqual(5);
   });
 
-  it("todo el contenido de la Etapa 0 es ficticio", () => {
-    for (const p of reg.projects) expect(p.title).toMatch(/^\[EJEMPLO FICTICIO\]/);
-    for (const v of reg.versions) expect(v.certainty).toBe("illustrative_example");
-    for (const e of reg.events) expect(e.certainty).toBe("illustrative_example");
+  it("todo el contenido del ejemplo ficticio sigue marcado como ficticio", () => {
+    for (const p of reg.projects.filter((x) => example(x.id))) expect(p.title).toMatch(/^\[EJEMPLO FICTICIO\]/);
+    for (const v of reg.versions.filter((x) => example(x.projectId))) expect(v.certainty).toBe("illustrative_example");
+    for (const e of reg.events.filter((x) => example(x.projectId))) expect(e.certainty).toBe("illustrative_example");
     for (const c of reg.claims) expect(c.certainty).toBe("illustrative_example");
-    for (const s of reg.sources) expect(s.url).toContain("example.org");
+    for (const s of reg.sources.filter((x) => example(x.id))) expect(s.url).toContain("example.org");
+  });
+
+  describe("pl-477-2026 (Etapa 1)", () => {
+    const project = reg.projects.find((p) => p.id === REAL);
+    const versions = reg.versions.filter((v) => v.projectId === REAL);
+    const provisionIds = new Set(reg.provisions.filter((p) => p.projectId === REAL).map((p) => p.id));
+    const pvs = reg.provisionVersions.filter((pv) => provisionIds.has(pv.provisionId));
+    const events = reg.events.filter((e) => e.projectId === REAL);
+
+    it("carga proyecto, 25 fuentes, 5 versiones, disposiciones y eventos", () => {
+      expect(project?.editorialStatus).toBe("draft");
+      expect(reg.sources.filter((s) => s.id.startsWith("src-"))).toHaveLength(25);
+      expect(versions).toHaveLength(5);
+      expect(provisionIds.size).toBeGreaterThan(0);
+      expect(events.length).toBeGreaterThan(0);
+    });
+
+    it("ninguna ProvisionVersion tiene fullText ni esta verificada o publicada todavia", () => {
+      expect(pvs.length).toBeGreaterThan(0);
+      for (const pv of pvs) {
+        expect(pv.fullText, pv.id).toBeNull();
+        expect(pv.verificationStatus, pv.id).toBe("pending");
+        expect(pv.editorialStatus, pv.id).toBe("draft");
+      }
+    });
+
+    it("todo evento es reported_vote o secondary_analysis y cita fuentes", () => {
+      for (const e of events) {
+        expect(["reported_vote", "secondary_analysis"], e.id).toContain(e.certainty);
+        expect(e.sourceIds.length, e.id).toBeGreaterThan(0);
+      }
+    });
+
+    it("las fuentes de prensa y secundarias no se marcan como oficiales", () => {
+      const byId = new Map(reg.sources.map((s) => [s.id, s]));
+      expect(byId.get("src-infobae-plenarias-20261217")?.officiality).toBe("press");
+      expect(byId.get("src-lasillavacia-plenarias-20261217")?.officiality).toBe("press");
+      expect(byId.get("src-anif-comparador")?.officiality).toBe("secondary");
+      expect(byId.get("src-actualicese-ponencia-segundo-debate-20261215")?.officiality).toBe("secondary");
+    });
   });
 
   it("el filtro de produccion no expone contenido que no esta publicado", () => {
     const prod = filterForMode(reg, undefined);
     expect(prod.projects).toHaveLength(0);
     expect(prod.provisionVersions).toHaveLength(0);
+    expect(prod.events).toHaveLength(0);
+    expect(prod.versions).toHaveLength(0);
     expect(prod.claims).toHaveLength(0);
     expect(prod.sources).toHaveLength(0);
     expect(filterForMode(reg, "preview").projects).toHaveLength(reg.projects.length);

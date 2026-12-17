@@ -5,6 +5,8 @@ const pages = [
   { name: "inicio", path: "/", heading: "Proyectos de ley" },
   { name: "proyecto", path: "/proyectos/ejemplo-ficticio/", heading: /EJEMPLO FICTICIO/ },
   { name: "articulo", path: "/proyectos/ejemplo-ficticio/articulos/ejemplo-ficticio-disposicion-a/", heading: /Disposición A/ },
+  { name: "proyecto real (borrador)", path: "/proyectos/pl-477-2026/", heading: /Rescate Económico/ },
+  { name: "articulo 7 real (borrador)", path: "/proyectos/pl-477-2026/articulos/pl-477-2026-art-7-facultades-extraordinarias/", heading: /facultades extraordinarias/ },
   { name: "fuentes", path: "/fuentes-y-metodologia/", heading: "Fuentes y metodología" },
 ];
 

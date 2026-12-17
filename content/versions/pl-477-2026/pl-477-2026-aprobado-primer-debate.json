@@ -1,0 +1,12 @@
+{
+  "id": "pl-477-2026-aprobado-primer-debate",
+  "projectId": "pl-477-2026",
+  "name": "Texto aprobado en primer debate por comisiones económicas conjuntas (161 artículos)",
+  "stage": "first_debate_approved",
+  "corporation": "joint_committees",
+  "isMajority": true,
+  "documentSourceId": "src-camara-ficha-pl477",
+  "articleCount": 161,
+  "verifiedAt": "2026-12-17",
+  "certainty": "official_text"
+}

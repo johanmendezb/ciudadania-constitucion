@@ -1,0 +1,13 @@
+{
+  "id": "pl-477-2026-ponencia-segundo-debate",
+  "projectId": "pl-477-2026",
+  "name": "Ponencia mayoritaria de segundo debate (161 artículos): propuesta para las plenarias, no resultado de su votación",
+  "stage": "second_debate_ponencia",
+  "corporation": "both",
+  "isMajority": true,
+  "documentSourceId": "src-camara-ficha-pl477",
+  "publishedAt": "2026-12-14",
+  "articleCount": 161,
+  "verifiedAt": "2026-12-17",
+  "certainty": "official_text"
+}

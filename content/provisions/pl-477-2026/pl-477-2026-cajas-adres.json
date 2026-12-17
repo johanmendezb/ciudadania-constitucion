@@ -1,0 +1,61 @@
+{
+  "provision": {
+    "id": "pl-477-2026-cajas-adres",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "cajas-de-compensacion"
+    ],
+    "label": "Cajas de compensación: destinación de puntos de aportes a salud (ADRES)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-cajas-adres-rad",
+      "provisionId": "pl-477-2026-cajas-adres",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "22",
+      "heading": "Destinación de aportes de cajas a salud (ADRES)",
+      "fullText": null,
+      "plainSummary": "El texto radicado planteaba destinar 1 punto de los 4 puntos de aportes de las cajas de compensación a salud, mediante ADRES, es decir el 25% de ese flujo de aporte. No era el texto de segundo debate. El número 22 solo identifica este artículo en el texto radicado: en la numeración de segundo debate el art. 22 es otro asunto, y el artículo 22 retirado por el Senado no debe vincularse a esta disposición. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-anif-comparador",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-cajas-adres-pon",
+      "provisionId": "pl-477-2026-cajas-adres",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "32",
+      "heading": "Destinación de aportes de cajas a salud (ADRES)",
+      "fullText": null,
+      "plainSummary": "Reduce a 0,5 puntos la parte de los 4 puntos de aportes de las cajas de compensación que se destinaría a salud (ADRES). Texto oficial pendiente de transcribir.",
+      "changesFromPrevious": "Según docs/03 y docs/05, la ponencia redujo la propuesta de 1 punto (art. 22 del radicado) a 0,5 puntos (art. 32).",
+      "sourceId": "src-anif-comparador",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-cajas-adres-apr",
+      "provisionId": "pl-477-2026-cajas-adres",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "32",
+      "heading": "Destinación de aportes de cajas a salud (ADRES)",
+      "fullText": null,
+      "plainSummary": "Reduce a 0,5 puntos la parte de los 4 puntos de aportes de las cajas de compensación que se destinaría a salud (ADRES). Es el texto aprobado en primer debate. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-anif-comparador",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-cajas-adres-seg",
+      "provisionId": "pl-477-2026-cajas-adres",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "32",
+      "heading": "Destinación de aportes de cajas a salud (ADRES)",
+      "fullText": null,
+      "plainSummary": "La ponencia mayoritaria de segundo debate conservaba este artículo, según el seguimiento comparativo de ANIF. El Senado lo eliminó y el medio punto también fue reportado como eliminado en Cámara, según reportes del 17 de diciembre de 2026 pendientes de validar contra actas. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-anif-comparador",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}

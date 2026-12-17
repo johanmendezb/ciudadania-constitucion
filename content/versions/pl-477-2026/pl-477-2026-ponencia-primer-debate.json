@@ -1,0 +1,12 @@
+{
+  "id": "pl-477-2026-ponencia-primer-debate",
+  "projectId": "pl-477-2026",
+  "name": "Ponencia de coordinadores y ponentes para primer debate (152 artículos)",
+  "stage": "first_debate_ponencia",
+  "corporation": "joint_committees",
+  "isMajority": true,
+  "documentSourceId": "src-camara-ponencia-primer-debate-pdf",
+  "articleCount": 152,
+  "verifiedAt": "2026-12-17",
+  "certainty": "official_text"
+}

@@ -1,0 +1,25 @@
+{
+  "provision": {
+    "id": "pl-477-2026-alt-art-35-fovis-pae",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "cajas-de-compensacion",
+      "fovis-pae"
+    ],
+    "label": "Ponencia alternativa, artículo 35 propuesto: FOVIS y PAE"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-alt-art-35-fovis-pae-alt",
+      "provisionId": "pl-477-2026-alt-art-35-fovis-pae",
+      "legislativeVersionId": "pl-477-2026-ponencia-alternativa-vargas",
+      "articleNumber": "35",
+      "heading": "Traslado de recursos residuales de FOVIS al PAE",
+      "fullText": null,
+      "plainSummary": "Propuesta alternativa, no el texto mayoritario ni una decisión aprobada al corte: del porcentaje residual de los recursos adicionales de FOVIS que no se destina al mínimo de vivienda de interés social, el 15% se trasladaría a la Unidad Administrativa Especial de Alimentación Escolar para el PAE y el 85% seguiría siendo ejecutado por las cajas, manteniendo al menos 50% a vivienda. Texto oficial pendiente de transcribir.",
+      "sourceId": "src-camara-ponencia-alternativa-vargas-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    }
+  ]
+}
