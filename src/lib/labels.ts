@@ -3,6 +3,7 @@ import type { Certainty, Corporation, EventType, VersionStage } from "@/content/
 export const CERTAINTY_LABELS: Record<Certainty, string> = {
   official_text: "Texto oficial",
   official_vote: "Votación oficial",
+  official_record: "Hecho oficial (no es votación)",
   reported_vote: "Votación reportada por prensa, pendiente de acta",
   secondary_analysis: "Análisis de terceros",
   editorial_analysis: "Análisis editorial revisado",

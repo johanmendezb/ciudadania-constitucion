@@ -77,7 +77,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
             const superseded = events.some((o) => o.supersedesEventId === e.id);
             return (
               <li key={e.id} className="rounded border border-slate-300 p-2">
-                {formatDate(e.date)} · {CORPORATION_SHORT[e.corporation]} · {EVENT_TYPE_LABELS[e.eventType]}{" "}
+                {formatDate(e.date)}{e.endDate ? ` al ${formatDate(e.endDate)}` : ""} · {CORPORATION_SHORT[e.corporation]} · {EVENT_TYPE_LABELS[e.eventType]}{" "}
                 <CertaintyLabel certainty={e.certainty} />
                 {superseded ? <strong> (sustituido por una rectificación posterior)</strong> : null}
                 {e.discrepancyNote ? <span className="block">Nota: {e.discrepancyNote}</span> : null}

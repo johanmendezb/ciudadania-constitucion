@@ -118,3 +118,29 @@ describe("formatStatusLabel", () => {
     expect(label).not.toMatch(/Aprobado/);
   });
 });
+
+describe("official_record (D-024)", () => {
+  it("un hecho oficial que no es votacion no cuenta para la vigencia", () => {
+    const s = deriveProvisionStatus("a", [
+      ev({ id: "s1", provisionId: undefined, corporation: "na", eventType: "sanctioned", date: "2000-05-01", certainty: "official_record" }),
+      ev({ id: "p1", provisionId: undefined, corporation: "na", eventType: "published", date: "2000-05-02", certainty: "official_record" }),
+    ]);
+    expect(s.inForce).toBe(false);
+  });
+
+  it("sancion oficial con publicacion solo como official_record sigue sin ser vigente", () => {
+    const s = deriveProvisionStatus("a", [
+      ev({ id: "s1", provisionId: undefined, corporation: "na", eventType: "sanctioned", date: "2000-05-01", certainty: "official_text" }),
+      ev({ id: "p1", provisionId: undefined, corporation: "na", eventType: "published", date: "2000-05-02", certainty: "official_record" }),
+    ]);
+    expect(s.inForce).toBe(false);
+  });
+
+  it("un evento official_record aparece en el estado por camara con su etiqueta", () => {
+    const s = deriveProvisionStatus("a", [
+      ev({ id: "r1", corporation: "senate", eventType: "archive_ponencia_denied", date: "2000-06-01", certainty: "official_record" }),
+    ]);
+    expect(s.senate?.certainty).toBe("official_record");
+    expect(formatStatusLabel(s)).toContain("Hecho oficial (no es votación)");
+  });
+});

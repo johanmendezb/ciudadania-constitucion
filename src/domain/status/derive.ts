@@ -44,6 +44,7 @@ export type DerivedStatus = {
   history: Array<LegislativeEvent & { superseded: boolean }>;
 };
 
+// "official_record" (hecho oficial que no es votacion, p. ej. una noticia o un decreto) NO cuenta para la vigencia (D-024).
 const OFFICIAL: Certainty[] = ["official_text", "official_vote"];
 
 function sortChrono(events: LegislativeEvent[]): LegislativeEvent[] {

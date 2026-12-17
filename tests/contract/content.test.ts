@@ -45,11 +45,22 @@ describe("contenido real de content/", () => {
       }
     });
 
-    it("todo evento es reported_vote o secondary_analysis y cita fuentes", () => {
+    it("todo evento es reported_vote, secondary_analysis u official_record y cita fuentes", () => {
       for (const e of events) {
-        expect(["reported_vote", "secondary_analysis"], e.id).toContain(e.certainty);
+        expect(["reported_vote", "secondary_analysis", "official_record"], e.id).toContain(e.certainty);
         expect(e.sourceIds.length, e.id).toBeGreaterThan(0);
       }
+    });
+
+    it("D-024: primer debate con rango 3 a 4 dic., hechos oficiales no votados y Gaceta del radicado", () => {
+      const first = events.find((e) => e.id === "pl-477-2026-ev-primer-debate-aprobado");
+      expect(first?.date).toBe("2026-12-03");
+      expect(first?.endDate).toBe("2026-12-04");
+      for (const id of ["pl-477-2026-ev-sesiones-extraordinarias-convocadas", "pl-477-2026-ev-senado-niega-archivo"]) {
+        expect(events.find((e) => e.id === id)?.certainty, id).toBe("official_record");
+      }
+      expect(versions.find((v) => v.id === "pl-477-2026-radicado")?.gazetteRef).toBe("Gaceta 1717 de 2026");
+      for (const v of versions) expect(v.notes?.length, v.id).toBeGreaterThan(0);
     });
 
     it("las fuentes de prensa y secundarias no se marcan como oficiales", () => {

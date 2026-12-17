@@ -1,7 +1,100 @@
 [
   {
-    "id": "ejemplo-ficticio-termino",
-    "term": "[EJEMPLO FICTICIO] Término de demostración",
-    "definition": "Definición inventada solo para probar el esquema del glosario."
+    "id": "smlmv",
+    "term": "SMLMV",
+    "definition": "Unidad en la que las propuestas sobre cuota monetaria de las cajas expresan los topes de ingreso: hasta 2 SMLMV para el salario individual y hasta 3 SMLMV para el ingreso combinado del trabajador y su cónyuge o compañero. La sigla no se expande porque las fuentes del proyecto no lo hacen. El valor oficial de SMLMV a usar en cálculos está pendiente.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "adres",
+    "term": "ADRES",
+    "definition": "Destino al que el texto radicado proponía enviar 1 punto de los 4 puntos de aportes de las cajas (y la ponencia 0,5 puntos) para salud. Esa transferencia no es un descuento directo de nómina del trabajador: cambia la destinación del aporte parafiscal del empleador. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "fosfec",
+    "term": "FOSFEC",
+    "definition": "Fondo con objeto y reglas propios, distinto de FOVIS y FONIÑEZ. Los artículos 33 y 34 de la ponencia de segundo debate proponían usar recursos y excedentes de este fondo en relación con aseguramiento y pasivos de salud, lo que tiene un efecto distinto a transferir parte del aporte general de las cajas. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "fovis",
+    "term": "FOVIS",
+    "definition": "Fondo con objeto y reglas propios, distinto de FONIÑEZ y FOSFEC. Una ponencia alternativa de segundo debate propuso que, del porcentaje residual de los recursos adicionales de FOVIS que no se destina al mínimo de vivienda de interés social, el 15% pasara a la Unidad Administrativa Especial de Alimentación Escolar para el PAE. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "foninez",
+    "term": "FONIÑEZ",
+    "definition": "Fondo con objeto y reglas propios, distinto de FOVIS y FOSFEC. En el texto examinado, los faltantes de la cuota monetaria se cubrirían con otros gastos de las cajas, con exclusión de FOVIS, FONIÑEZ y FOSFEC. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "pae",
+    "term": "PAE",
+    "definition": "Programa para el que una ponencia alternativa de segundo debate propuso trasladar recursos a la Unidad Administrativa Especial de Alimentación Escolar (15% del porcentaje residual de los recursos adicionales de FOVIS). Era una propuesta alternativa, no una decisión aprobada. La sigla no se expande porque las fuentes del proyecto no lo hacen.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "ponencia",
+    "term": "Ponencia",
+    "definition": "Texto que presentan los ponentes para el debate. La ponencia de segundo debate es una propuesta para las plenarias, no el resultado de sus votaciones. Puede haber una ponencia mayoritaria y ponencias alternativas.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "plenaria",
+    "term": "Plenaria",
+    "definition": "Instancia de cada cámara (plenaria de la Cámara de Representantes y plenaria del Senado) donde se lleva el segundo debate de un proyecto. Cada plenaria vota por separado: lo aprobado en una cámara no es automáticamente parte de la ley final.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "conciliacion",
+    "term": "Conciliación",
+    "definition": "Las fuentes del proyecto no definen este término todavía. Se omite hasta contar con una fuente.",
+    "defined": false,
+    "sourceIds": []
+  },
+  {
+    "id": "sancion",
+    "term": "Sanción",
+    "definition": "Las fuentes del proyecto no definen este término todavía. Se omite hasta contar con una fuente.",
+    "defined": false,
+    "sourceIds": []
+  },
+  {
+    "id": "accion-publica-de-inconstitucionalidad",
+    "term": "Acción pública de inconstitucionalidad",
+    "definition": "Acción que reconoce la Constitución para que los ciudadanos pidan a la Corte Constitucional revisar normas dentro de su competencia. Se dirige contra normas demandables, no contra un simple proyecto en trámite, y exige un cargo constitucional claro, cierto, específico, pertinente y suficiente. No requiere acreditar un perjuicio personal.",
+    "defined": true,
+    "sourceIds": ["src-minjusticia-legalapp-accion-publica"]
+  },
+  {
+    "id": "tutela",
+    "term": "Tutela",
+    "definition": "Mecanismo para una situación concreta en la que una autoridad o un particular vulnera o amenaza un derecho fundamental. Exige describir quién, qué conducta, qué derecho, cuándo y por qué otros medios judiciales no son idóneos o eficaces, salvo el uso transitorio para evitar un perjuicio irremediable. No sirve para pedir en abstracto que se elimine una ley.",
+    "defined": true,
+    "sourceIds": []
+  },
+  {
+    "id": "decreto-ley",
+    "term": "Decreto-ley",
+    "definition": "Norma con fuerza de ley que expide el Presidente usando facultades extraordinarias concedidas por el Congreso. El Congreso puede modificar en todo tiempo los decretos-ley expedidos con esas facultades.",
+    "defined": true,
+    "sourceIds": ["src-funcionpublica-constitucion-art150"]
+  },
+  {
+    "id": "facultades-extraordinarias",
+    "term": "Facultades extraordinarias",
+    "definition": "Habilitación excepcional que el Congreso puede dar al Presidente, hasta por seis meses, para expedir normas con fuerza de ley. Deben ser precisas, solicitadas expresamente por el Gobierno y aprobadas por mayoría absoluta de los miembros de ambas cámaras. No se pueden usar para expedir códigos, leyes estatutarias u orgánicas, ni para crear impuestos.",
+    "defined": true,
+    "sourceIds": ["src-funcionpublica-constitucion-art150"]
   }
 ]

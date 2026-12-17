@@ -15,5 +15,9 @@ export const LegislativeVersion = z.object({
   contentHash: z.string().optional(),
   verifiedAt: IsoDate,
   certainty: Certainty,
+  /** Referencia de gaceta de publicacion, p. ej. "Gaceta 1717 de 2026". */
+  gazetteRef: z.string().optional(),
+  /** Salvedades sobre la fuente o el alcance de la verificacion. */
+  notes: z.string().optional(),
 });
 export type LegislativeVersion = z.infer<typeof LegislativeVersion>;

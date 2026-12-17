@@ -1,0 +1,89 @@
+{
+  "keyMessage": "No necesitas entutelar para ejercer tu derecho como ciudadano. La Constitución reconoce la acción pública de inconstitucionalidad para que los ciudadanos pidan a la Corte Constitucional revisar normas dentro de su competencia. Pero no todos los problemas jurídicos se resuelven con esa acción y no puede tratarse un proyecto en trámite como una ley vigente.",
+  "tree": [
+    {
+      "id": "a-propuesta-en-el-congreso",
+      "question": "A. ¿La preocupación es sobre una propuesta que todavía está en el Congreso?",
+      "answer": "Rutas de participación:",
+      "routes": [
+        "enviar observaciones a ponentes y comisiones;",
+        "participar en audiencias públicas o mecanismos abiertos;",
+        "contactar representantes y senadores;",
+        "presentar peticiones a autoridades;",
+        "aportar concepto técnico o ciudadano."
+      ],
+      "conditions": [],
+      "warning": "Esta plataforma no genera una acción pública abstracta contra un texto que aún no es norma promulgada."
+    },
+    {
+      "id": "b-norma-vigente",
+      "question": "B. ¿Ya existe una norma vigente que consideras contraria a la Constitución?",
+      "answer": "Podría estudiarse una acción pública de inconstitucionalidad ante la Corte Constitucional, siempre que:",
+      "routes": [],
+      "conditions": [
+        "el acto sea de aquellos sometidos a su competencia;",
+        "el demandante tenga la legitimación ciudadana exigida por la Constitución;",
+        "exista un cargo constitucional claro, cierto, específico, pertinente y suficiente;",
+        "la norma exacta y su publicación estén identificadas;",
+        "se revisen términos y caducidades para cargos por vicios de procedimiento, y la cosa juzgada o decisiones previas."
+      ],
+      "warning": "No hace falta acreditar un perjuicio personal ni tener un interés económico particular, pero sí cumplir los requisitos de la demanda."
+    },
+    {
+      "id": "c-derecho-fundamental-concreto",
+      "question": "C. ¿Una autoridad o un particular está vulnerando o amenazando un derecho fundamental en una situación concreta?",
+      "answer": "Podría estudiarse una tutela. Debe describirse quién, qué conducta, qué derecho, cuándo pasó, cuál es la urgencia y por qué otros medios judiciales no son idóneos o eficaces para el caso concreto, salvo el uso transitorio para evitar un perjuicio irremediable.",
+      "routes": [],
+      "conditions": [],
+      "warning": "La tutela no es el mecanismo para pedir abstractamente que la Corte elimine una ley del ordenamiento. No se debe prometer que una tutela procede por el solo desacuerdo con una reforma."
+    }
+  ],
+  "requiredElements": {
+    "intro": "Según el Decreto 2067 de 1991, art. 2, la demanda de acción pública exige:",
+    "items": [
+      "señalar las normas acusadas y transcribirlas o aportar copia de su publicación oficial;",
+      "identificar las normas constitucionales infringidas;",
+      "explicar las razones de la violación;",
+      "si se alegan vicios de procedimiento, explicar el trámite constitucional debido y cómo se quebrantó;",
+      "explicar por qué la Corte es competente."
+    ]
+  },
+  "argumentMinimums": [
+    { "name": "Claridad", "text": "argumento comprensible y con hilo conductor." },
+    { "name": "Certeza", "text": "se dirige contra el contenido real de la disposición, no contra una interpretación inventada." },
+    { "name": "Especificidad", "text": "explica el conflicto constitucional concreto." },
+    { "name": "Pertinencia", "text": "es argumento constitucional, no mera crítica política, económica o de conveniencia." },
+    { "name": "Suficiencia", "text": "aporta elementos que generan una duda mínima y permiten el análisis constitucional." }
+  ],
+  "channels": [
+    {
+      "title": "Sede Electrónica de la Corte Constitucional",
+      "url": "https://www.corteconstitucional.gov.co/sedeelectronica/",
+      "note": "Enlace señalado por la Ventanilla de la Rama Judicial para radicar una demanda de inconstitucionalidad."
+    },
+    {
+      "title": "Ventanilla de Servicios de la Rama Judicial: solicitudes en asuntos de constitucionalidad",
+      "url": "https://www.ramajudicial.gov.co/web/ventanilla/servicios/-/asset_publisher/kzguQDYxYEvs/content/id/175425568",
+      "note": "Explica el registro de demandas y presenta rutas de radicación."
+    },
+    {
+      "title": "Ministerio de Justicia, LegalApp: demanda de inconstitucionalidad",
+      "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-debo-hace-para-solicitar-la-inconstitucionalidad-de-una-norma.aspx",
+      "note": "Guía general sobre legitimación y requisitos."
+    }
+  ],
+  "channelNote": "La Ventanilla indica radicación digital mediante la sede electrónica; también describe presentación personal ante notaría, despacho judicial o Secretaría General de la Corte, con acreditación de ciudadanía. Los detalles de formulario, anexos y mecanismos de notificación deben verificarse en la página oficial el día que se presente el escrito.",
+  "mustNot": [
+    "representar al usuario;",
+    "firmar en su nombre;",
+    "certificar legitimación o procedencia;",
+    "radicar automáticamente;",
+    "garantizar admisión o sentencia favorable;",
+    "ocultar la necesidad de revisión profesional en un caso complejo."
+  ],
+  "sourceIds": [
+    "src-cc-sede-electronica",
+    "src-ramajudicial-ventanilla-constitucionalidad",
+    "src-minjusticia-legalapp-accion-publica"
+  ]
+}

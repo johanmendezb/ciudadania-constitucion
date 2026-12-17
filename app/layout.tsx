@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { isPreview } from "@/lib/mode";
 import { ProjectStatusBanner } from "@/ui/ProjectStatusBanner";
 import "./globals.css";
 
@@ -22,6 +23,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="border-b border-slate-300 px-4 py-3">
           <nav aria-label="Principal" className="mx-auto flex max-w-4xl gap-4">
             <Link className="font-semibold underline" href="/">Inicio</Link>
+            {isPreview() ? (
+              <>
+                <Link className="underline" href="/rutas-ciudadanas/">Rutas ciudadanas</Link>
+                <Link className="underline" href="/glosario/">Glosario</Link>
+              </>
+            ) : null}
             <Link className="underline" href="/fuentes-y-metodologia/">Fuentes y metodología</Link>
           </nav>
         </header>
@@ -29,7 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {children}
         </main>
         <footer className="mx-auto max-w-4xl border-t border-slate-300 px-4 py-4 text-sm text-slate-700">
-          <p>Etapa 0: andamiaje técnico. No contiene contenido jurídico real.</p>
+          <p>Etapa 2: fichas informativas en borrador, sin revisión jurídica. Información general, no asesoría jurídica.</p>
         </footer>
       </body>
     </html>

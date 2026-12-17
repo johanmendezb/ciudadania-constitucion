@@ -4,6 +4,7 @@ export const Corporation = z.enum(["chamber", "senate", "joint_committees", "bot
 export const Certainty = z.enum([
   "official_text",
   "official_vote",
+  "official_record",
   "reported_vote",
   "secondary_analysis",
   "editorial_analysis",

@@ -7,3 +7,5 @@ export * from "./event";
 export * from "./claim";
 export * from "./glossary";
 export * from "./changelog";
+export * from "./topic";
+export * from "./legal-paths";

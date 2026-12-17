@@ -8,5 +8,7 @@
   "documentSourceId": "src-camara-ficha-pl477",
   "articleCount": 106,
   "verifiedAt": "2026-12-17",
-  "certainty": "official_text"
+  "certainty": "official_text",
+  "gazetteRef": "Gaceta 1717 de 2026",
+  "notes": "Fuente: ficha oficial de la Cámara, sin PDF propio registrado. No lleva fecha de publicación registrada (solo se sabe la Gaceta). Se marca official_text porque el documento fuente es de la Cámara, pero su contenido aún no se transcribió ni se comparó. El conteo de 106 artículos viene de ANIF (fuente secundaria)."
 }

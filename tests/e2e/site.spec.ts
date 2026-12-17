@@ -8,6 +8,10 @@ const pages = [
   { name: "proyecto real (borrador)", path: "/proyectos/pl-477-2026/", heading: /Rescate Económico/ },
   { name: "articulo 7 real (borrador)", path: "/proyectos/pl-477-2026/articulos/pl-477-2026-art-7-facultades-extraordinarias/", heading: /facultades extraordinarias/ },
   { name: "fuentes", path: "/fuentes-y-metodologia/", heading: "Fuentes y metodología" },
+  { name: "tema articulo 7", path: "/temas/articulo-7-facultades-extraordinarias/", heading: /Artículo 7/ },
+  { name: "tema cajas", path: "/temas/cajas-de-compensacion/", heading: /Cajas de compensación/ },
+  { name: "rutas ciudadanas", path: "/rutas-ciudadanas/", heading: "Rutas ciudadanas" },
+  { name: "glosario", path: "/glosario/", heading: "Glosario" },
 ];
 
 for (const p of pages) {

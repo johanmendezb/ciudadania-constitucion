@@ -58,3 +58,7 @@ Pruebas: contrato (el contenido real carga, ninguna versión de disposición tie
 - Conciliar el conteo de la Cámara (30 frente a 18; 133-0 frente a 18, 19, 20 y 27).
 - Verificar la URL de la fuente 12 y las demás antes de publicar.
 - Registrar en `docs/11` la decisión sobre `documentSourceId` apuntando a la ficha cuando no hay PDF propio (propuesta, no registrada aquí por la restricción de no editar `docs/01..16`).
+
+## Actualización posterior (D-024, ver `docs/21-stage-2-status.md`)
+
+Las salvedades de fuente de los puntos 2 y 3 de "Ambigüedades" (y las de la Gaceta 1717 del radicado, la fecha de la ponencia de segundo debate y la corporación de la ponencia alternativa) ya viven en el campo `notes` de cada versión legislativa; la Gaceta está en `gazetteRef`. El primer debate pasó a cubrir 3 a 4 de diciembre (`date` y `endDate`), y los eventos de convocatoria y de negación del archivo son `official_record`.

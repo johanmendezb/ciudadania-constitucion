@@ -2,7 +2,7 @@
   {
     "id": "pl-477-2026-ev-primer-debate-aprobado",
     "projectId": "pl-477-2026",
-    "date": "2026-12-04",
+    "date": "2026-12-03",
     "corporation": "joint_committees",
     "eventType": "approved",
     "certainty": "reported_vote",
@@ -10,7 +10,8 @@
       "src-senado-pasa-a-plenarias-20261204",
       "src-camara-ficha-pl477"
     ],
-    "discrepancyNote": "Los documentos indican que el primer debate fue aprobado por las comisiones económicas conjuntas el 3 y el 4 de diciembre de 2026; el evento usa el 4 de diciembre (fecha de la noticia del Senado) porque el esquema admite una sola fecha. No se cuenta con acta ni votación nominal."
+    "discrepancyNote": "Los documentos indican que el primer debate fue aprobado por las comisiones económicas conjuntas el 3 y el 4 de diciembre de 2026; el evento cubre ese rango (date y endDate). La noticia del Senado es del 4 de diciembre. No se cuenta con acta ni votación nominal.",
+    "endDate": "2026-12-04"
   },
   {
     "id": "pl-477-2026-ev-sesiones-extraordinarias-convocadas",
@@ -18,7 +19,7 @@
     "date": "2026-12-15",
     "corporation": "both",
     "eventType": "session_convened",
-    "certainty": "reported_vote",
+    "certainty": "official_record",
     "sourceIds": [
       "src-camara-sesiones-extraordinarias-dic2026"
     ],
@@ -30,7 +31,7 @@
     "date": "2026-12-16",
     "corporation": "senate",
     "eventType": "archive_ponencia_denied",
-    "certainty": "reported_vote",
+    "certainty": "official_record",
     "sourceIds": [
       "src-senado-plenaria-niega-archivo-20261216"
     ],
