@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-dian-facultades-art-147",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "dian-poderes"
+    ],
+    "label": "Facultades extraordinarias para modificar la carrera administrativa de la DIAN (segundo artículo de facultades, distinto del 7)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-dian-facultades-art-147-rad",
+      "provisionId": "pl-477-2026-dian-facultades-art-147",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "96",
+      "heading": "Facultades extraordinarias para la DIAN",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 325"
+    },
+    {
+      "id": "pl-477-2026-dian-facultades-art-147-pon",
+      "provisionId": "pl-477-2026-dian-facultades-art-147",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "139",
+      "heading": "Facultades extraordinarias para la DIAN",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 566"
+    },
+    {
+      "id": "pl-477-2026-dian-facultades-art-147-apr",
+      "provisionId": "pl-477-2026-dian-facultades-art-147",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "147",
+      "heading": "Facultades extraordinarias para la DIAN",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 140"
+    },
+    {
+      "id": "pl-477-2026-dian-facultades-art-147-seg",
+      "provisionId": "pl-477-2026-dian-facultades-art-147",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "147",
+      "heading": "Facultades extraordinarias para la DIAN",
+      "fullText": null,
+      "plainSummary": "Propone facultades extraordinarias por seis meses desde la promulgación para modificar el Sistema Específico de Carrera Administrativa de los empleados públicos de la DIAN y la regulación de su talento humano (Decreto Ley 927 de 2023). Informe a las Comisiones Terceras un año después de vencidas. Cita de la ponencia de segundo debate (p. 182, OCR): \"por el término de seis (6) meses contados a partir de la promulgación de la presente ley\". El texto del radicado es igual según la investigación. No es el artículo 7.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 182"
+    }
+  ]
+}

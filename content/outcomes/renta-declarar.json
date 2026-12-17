@@ -1,0 +1,95 @@
+{
+ "ruleId": "renta-declarar",
+ "slots": {
+  "ingresosBrutos": "uvt",
+  "patrimonio": "uvt",
+  "hoyTopeIngresos": "uvt",
+  "propTopeIngresos": "uvt",
+  "topeRenta": "uvt",
+  "topePatrimonio": "uvt",
+  "rentaLiquida": "uvt",
+  "hoyIngresosOk": "ok",
+  "hoyPatrimonioOk": "ok",
+  "noIva": "yesno",
+  "propIngresosOk": "ok",
+  "propRentaOk": "ok",
+  "propPatrimonioOk": "ok"
+ },
+ "calculation": [
+  "Hoy (ET art. 592 num. 1): ingresos brutos {ingresosBrutos} frente al tope de {hoyTopeIngresos}: {hoyIngresosOk}. Patrimonio {patrimonio} frente a {topePatrimonio}: {hoyPatrimonioOk}. No responsable de IVA: {noIva}.",
+  "Propuesta: ingresos brutos {ingresosBrutos} frente a {propTopeIngresos}: {propIngresosOk}. Renta líquida gravable {rentaLiquida} frente a {topeRenta}: {propRentaOk}. Patrimonio {patrimonio} frente a {topePatrimonio}: {propPatrimonioOk}.",
+  "Solo dejas de declarar si cumples todos los límites y no eres responsable de IVA."
+ ],
+ "entries": [
+  {
+   "outcomeCode": "no_obligado_hoy_no_obligado_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Según este numeral, no tendrías que declarar renta hoy y tampoco con la propuesta.",
+   "summary": "No cambia: no declararías ni hoy ni con la propuesta.",
+   "today": "Hoy: ingresos brutos de {ingresosBrutos}, por debajo de {hoyTopeIngresos}, y patrimonio de {patrimonio}, que no pasa de {topePatrimonio}.",
+   "proposal": "Propuesta: ingresos por debajo de {propTopeIngresos}, renta líquida gravable de {rentaLiquida} (hasta {topeRenta}) y patrimonio hasta {topePatrimonio}. Los cumples.",
+   "difference": "No cambia la obligación de declarar."
+  },
+  {
+   "outcomeCode": "no_obligado_hoy_posible_obligado_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Hoy no tendrías que declarar según este numeral, pero con la propuesta podrías quedar obligado a declarar.",
+   "summary": "Hoy no declararías; con la propuesta podrías tener que declarar.",
+   "today": "Hoy: ingresos brutos de {ingresosBrutos}, por debajo de {hoyTopeIngresos}; patrimonio de {patrimonio}.",
+   "proposal": "Propuesta: no cumples al menos uno de los tres límites (ingresos por debajo de {propTopeIngresos}, renta líquida gravable hasta {topeRenta}, patrimonio hasta {topePatrimonio}).",
+   "difference": "Pasarías de no declarar a posible obligación de declarar."
+  },
+  {
+   "outcomeCode": "posible_obligado_hoy_posible_obligado_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Según este numeral, hoy no estás en la salida para no declarar y con la propuesta tampoco. Puede haber otras salidas que no calculamos.",
+   "summary": "No cambia: ni hoy ni con la propuesta cumples este numeral.",
+   "today": "Hoy: no cumples todos los límites de no declarar (tope de ingresos {hoyTopeIngresos}, patrimonio hasta {topePatrimonio}, no ser responsable de IVA).",
+   "proposal": "Propuesta: tampoco los cumples (ingresos por debajo de {propTopeIngresos}, renta líquida hasta {topeRenta}).",
+   "difference": "No cambia."
+  },
+  {
+   "outcomeCode": "posible_obligado_hoy_no_obligado_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Hoy no cumples la salida para no declarar, pero con la propuesta sí podrías no tener que declarar.",
+   "summary": "Hoy podrías tener que declarar; con la propuesta no.",
+   "today": "Hoy: no cumples todos los límites de no declarar.",
+   "proposal": "Propuesta: cumples los tres límites de ingresos, renta líquida gravable y patrimonio.",
+   "difference": "Pasarías de posible obligación a no declarar."
+  },
+  {
+   "outcomeCode": "falta_renta_liquida_hoy_no_obligado",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Hoy no tendrías que declarar según este numeral. Para comparar con la propuesta falta tu renta líquida gravable, porque la propuesta la usa como límite. No la estimamos a partir de tus ingresos.",
+   "summary": "Falta la renta líquida gravable para comparar con la propuesta.",
+   "today": "Hoy: ingresos brutos de {ingresosBrutos}, por debajo de {hoyTopeIngresos}; patrimonio de {patrimonio}.",
+   "calculation": [
+    "Hoy: ingresos brutos {ingresosBrutos} frente a {hoyTopeIngresos}: {hoyIngresosOk}. Patrimonio {patrimonio} frente a {topePatrimonio}: {hoyPatrimonioOk}. No responsable de IVA: {noIva}.",
+    "Propuesta: no se calcula, falta la renta líquida gravable."
+   ]
+  },
+  {
+   "outcomeCode": "falta_renta_liquida_hoy_posible_obligado",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Hoy podrías tener que declarar según este numeral. Para comparar con la propuesta falta tu renta líquida gravable. No la estimamos a partir de tus ingresos.",
+   "summary": "Falta la renta líquida gravable para comparar con la propuesta.",
+   "today": "Hoy: no cumples todos los límites de no declarar.",
+   "calculation": [
+    "Hoy: ingresos brutos {ingresosBrutos} frente a {hoyTopeIngresos}: {hoyIngresosOk}. Patrimonio {patrimonio} frente a {topePatrimonio}: {hoyPatrimonioOk}. No responsable de IVA: {noIva}.",
+    "Propuesta: no se calcula, falta la renta líquida gravable."
+   ]
+  }
+ ]
+}

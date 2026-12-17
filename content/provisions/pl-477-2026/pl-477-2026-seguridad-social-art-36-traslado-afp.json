@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-seguridad-social-art-36-traslado-afp",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "seguridad-social-salud-pensiones-cesante"
+    ],
+    "label": "Traslado entre AFP y Fondo de Ahorro del Pilar Contributivo"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-seguridad-social-art-36-traslado-afp-rad",
+      "provisionId": "pl-477-2026-seguridad-social-art-36-traslado-afp",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "26",
+      "heading": "Recursos del traslado entre AFP y FAPC",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 233"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-36-traslado-afp-pon",
+      "provisionId": "pl-477-2026-seguridad-social-art-36-traslado-afp",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "32",
+      "heading": "Recursos del traslado entre AFP y FAPC",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 455"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-36-traslado-afp-apr",
+      "provisionId": "pl-477-2026-seguridad-social-art-36-traslado-afp",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "36",
+      "heading": "Recursos del traslado entre AFP y FAPC",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 36"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-36-traslado-afp-seg",
+      "provisionId": "pl-477-2026-seguridad-social-art-36-traslado-afp",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "36",
+      "heading": "Recursos del traslado entre AFP y FAPC",
+      "fullText": null,
+      "plainSummary": "Los recursos de quienes usaron el traslado del art. 76 de la Ley 2381 de 2024 siguen en las AFP hasta que se consolide la pensión; luego pasan al Fondo de Ahorro del Pilar Contributivo (FAPC), que transfiere a Colpensiones \"los recursos necesarios para financiar las mesadas\" con el límite de lo recibido más sus rendimientos (p. 64, OCR). No toca el monto de la pensión según la lectura hecha.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 64"
+    }
+  ]
+}

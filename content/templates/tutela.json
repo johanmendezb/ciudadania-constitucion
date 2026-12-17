@@ -1,0 +1,312 @@
+{
+  "id": "tutela",
+  "docType": "tutela",
+  "title": "Borrador de acción de tutela",
+  "summary": "Solo para una situación concreta y actual en la que una autoridad o un particular amenaza o vulnera un derecho fundamental. Primero se responden preguntas que verifican si la tutela podría ser la vía; si no, se explica por qué y se ofrecen otras rutas.",
+  "version": "1.0.0",
+  "editorialStatus": "legal_review",
+  "gate": "tutela",
+  "legalBasis": [
+    {
+      "label": "Constitución Política, art. 86: acción de tutela para la protección inmediata de derechos fundamentales.",
+      "sourceId": "src-secretariasenado-constitucion-1991"
+    },
+    {
+      "label": "Decreto 2591 de 1991, art. 1 (objeto), art. 6 (causales de improcedencia, incluidos los actos de carácter general, impersonal y abstracto), art. 8 (mecanismo transitorio), art. 10 (legitimación), art. 13 (contra quién se dirige), art. 14 (contenido de la solicitud) y art. 37 (competencia y juramento).",
+      "sourceId": "src-secretariasenado-decreto-2591-1991"
+    }
+  ],
+  "sourceIds": [
+    "src-secretariasenado-constitucion-1991",
+    "src-secretariasenado-decreto-2591-1991"
+  ],
+  "sourceRequirements": [
+    "Aporta las pruebas que ya tengas (documentos, mensajes, respuestas de la entidad). La plataforma no las recibe ni las guarda.",
+    "Verifica ante el despacho judicial o la oficina de reparto cómo y dónde se presenta; la plataforma no presenta nada por ti.",
+    "Considera consultar un consultorio jurídico o a un abogado antes de presentarla."
+  ],
+  "notices": [
+    "La tutela no sirve para pedir en abstracto que se anule o se cambie una ley. Si lo que quieres es cuestionar una ley, la vía es otra (acción pública, cuando la norma esté vigente).",
+    "El borrador no promete ningún resultado: decidir si la tutela procede le corresponde a un juez.",
+    "Escribe solo los datos necesarios. No incluyas datos de salud, ideología ni información de tu familia si no son indispensables para explicar el caso."
+  ],
+  "fields": [
+    {
+      "id": "alcance",
+      "label": "¿Qué quieres cuestionar?",
+      "help": "La tutela solo protege derechos fundamentales en una situación concreta. Si lo que quieres es cuestionar una ley o un proyecto en general, la tutela no es la vía.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Alcance",
+      "options": [
+        {
+          "value": "situacion-concreta",
+          "label": "Una situación concreta que me pasó a mí (o a alguien a quien represento)"
+        },
+        {
+          "value": "ley-en-general",
+          "label": "Una ley o un proyecto de ley en general"
+        }
+      ]
+    },
+    {
+      "id": "hechos",
+      "label": "Hechos: qué pasó, cuándo y quién",
+      "help": "Cuenta los hechos en orden cronológico, con fechas. Solo hechos, sin opiniones. Mínimo unas dos o tres frases.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": true,
+      "group": "Hechos"
+    },
+    {
+      "id": "derecho",
+      "label": "Derecho fundamental que consideras afectado",
+      "help": "Escribe cuál derecho (por ejemplo: salud, trabajo, petición, debido proceso, mínimo vital) y por qué crees que se afecta. No hace falta citar el artículo.",
+      "kind": "text",
+      "required": true,
+      "userWords": true,
+      "group": "Hechos"
+    },
+    {
+      "id": "responsable",
+      "label": "Autoridad o particular responsable",
+      "help": "Escribe quién hizo o dejó de hacer algo. Si no sabes el nombre exacto de la entidad, di el cargo o la dependencia.",
+      "kind": "text",
+      "required": true,
+      "userWords": true,
+      "group": "Hechos"
+    },
+    {
+      "id": "actualidad",
+      "label": "¿La afectación existe todavía?",
+      "help": "La tutela busca proteger de inmediato; si el daño ya terminó y no continúa, normalmente no sirve.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Requisitos",
+      "options": [
+        {
+          "value": "actual",
+          "label": "Sí, la afectación está ocurriendo ahora"
+        },
+        {
+          "value": "amenaza-inminente",
+          "label": "Todavía no ocurre, pero hay una amenaza cercana"
+        },
+        {
+          "value": "continua",
+          "label": "Ocurrió antes y se sigue repitiendo o sigue produciendo efectos"
+        },
+        {
+          "value": "ya-termino",
+          "label": "Ya terminó y no continúa"
+        }
+      ]
+    },
+    {
+      "id": "otros_medios",
+      "label": "¿Hay otro medio judicial o administrativo para tu caso?",
+      "help": "La tutela es subsidiaria: normalmente se usa cuando no hay otro medio o cuando el otro no es idóneo o eficaz para tu caso. Piensa en recursos, quejas, demandas ante otra jurisdicción.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Requisitos",
+      "options": [
+        {
+          "value": "no-hay",
+          "label": "No hay otro medio"
+        },
+        {
+          "value": "hay-no-idoneos",
+          "label": "Hay otro medio, pero no es idóneo o eficaz en mi caso"
+        },
+        {
+          "value": "hay-sin-usar",
+          "label": "Hay otro medio y todavía no lo he usado"
+        }
+      ]
+    },
+    {
+      "id": "otros_medios_porque",
+      "label": "Si hay otro medio, ¿por qué no es idóneo o eficaz en tu caso?",
+      "help": "Explica en concreto por qué no sirve para tu situación (tiempo, gravedad, barreras reales).",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true,
+      "group": "Requisitos"
+    },
+    {
+      "id": "perjuicio",
+      "label": "¿Hay un perjuicio grave e inminente que no puede repararse después?",
+      "help": "Solo si lo hay se puede pedir como mecanismo transitorio mientras se decide el otro medio. Responde con honestidad: un juez lo evaluará.",
+      "kind": "select",
+      "required": false,
+      "userWords": false,
+      "group": "Requisitos",
+      "options": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "si",
+          "label": "Sí"
+        }
+      ]
+    },
+    {
+      "id": "perjuicio_detalle",
+      "label": "Si respondiste que sí, descríbelo",
+      "help": "Qué sería irreparable y por qué es urgente.",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true,
+      "group": "Requisitos"
+    },
+    {
+      "id": "inmediatez",
+      "label": "¿Cuándo ocurrieron los hechos frente a hoy?",
+      "help": "La tutela debe presentarse en un tiempo razonable desde los hechos.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Requisitos",
+      "options": [
+        {
+          "value": "reciente",
+          "label": "Recientemente"
+        },
+        {
+          "value": "antigua-con-razon",
+          "label": "Hace tiempo, y tengo una razón para no haber actuado antes"
+        },
+        {
+          "value": "antigua-sin-razon",
+          "label": "Hace tiempo y no hay una razón especial"
+        }
+      ]
+    },
+    {
+      "id": "inmediatez_porque",
+      "label": "Si fue hace tiempo, ¿por qué actúas ahora?",
+      "help": "Explica la razón (por ejemplo, el hecho sigue ocurriendo o tuviste una barrera real).",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true,
+      "group": "Requisitos"
+    },
+    {
+      "id": "pruebas",
+      "label": "Pruebas que tienes (opcional)",
+      "help": "Lista los documentos o pruebas que ya tienes (sin adjuntarlos aquí). Por ejemplo: carta de respuesta, fotos, correos.",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true,
+      "group": "Pruebas"
+    },
+    {
+      "id": "pretension",
+      "label": "¿Qué le pides al juez?",
+      "help": "Una orden concreta y proporcionada: que la autoridad haga o deje de hacer algo.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": true,
+      "group": "Pretensión"
+    }
+  ],
+  "sections": [
+    {
+      "id": "juez",
+      "title": "Juez competente",
+      "body": "Señor Juez (reparto)\n\nAsunto: acción de tutela. Verifica ante el despacho judicial u oficina de reparto cuál juez es competente según el lugar donde ocurrió la violación o amenaza (Decreto 2591 de 1991, art. 37) {{cite:src-secretariasenado-decreto-2591-1991}}.",
+      "reviewNote": "Que la regla de competencia (art. 37 y normas de reparto vigentes) esté bien descrita y no esté desactualizada.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "hechos",
+      "title": "Hechos",
+      "body": "{{hechos}}",
+      "reviewNote": "Que la sección distinga claramente los hechos de la persona de cualquier análisis.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "derecho",
+      "title": "Derecho fundamental que se considera afectado",
+      "body": "{{derecho}}",
+      "reviewNote": "Que no se afirme la vulneración como hecho cierto: la persona la considera afectada o amenazada.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "responsable",
+      "title": "Autoridad o particular contra quien se dirige",
+      "body": "{{responsable}}\n\nDe acuerdo con el Decreto 2591 de 1991, art. 13 {{cite:src-secretariasenado-decreto-2591-1991}}, la acción se dirige contra la autoridad pública o el particular que presuntamente violó o amenazó el derecho.",
+      "reviewNote": "Que el art. 13 del Decreto 2591 describa correctamente a quién se dirige la acción, incluidos los particulares (arts. 42 y siguientes).",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "actualidad",
+      "title": "Actualidad de la afectación",
+      "body": "Frente a la afectación, la persona informa: {{actualidad}}.",
+      "reviewNote": "Que la frase no prejuzgue el daño consumado ni la actualidad.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "subsidiariedad",
+      "title": "Otros medios de defensa",
+      "body": "Sobre otros medios judiciales o administrativos, la persona informa: {{otros_medios}}.\n\n{{otros_medios_porque}}\n\nSe recuerda que la tutela no procede cuando existen otros medios de defensa, salvo que se use como mecanismo transitorio para evitar un perjuicio irremediable (Decreto 2591 de 1991, arts. 6 y 8) {{cite:src-secretariasenado-decreto-2591-1991}}. La existencia de esos medios se aprecia en concreto, según su eficacia en el caso.",
+      "reviewNote": "Que la descripción de la subsidiariedad y del mecanismo transitorio sea fiel al art. 6 num. 1 y al art. 8 del Decreto 2591.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "perjuicio",
+      "title": "Perjuicio irremediable",
+      "body": "{{perjuicio_detalle}}",
+      "reviewNote": "Que la sección solo aparezca cuando la persona lo describe y que no se afirme como cierto.",
+      "userFacts": true,
+      "omitIfEmpty": [
+        "perjuicio_detalle"
+      ]
+    },
+    {
+      "id": "inmediatez",
+      "title": "Oportunidad de la solicitud",
+      "body": "Respecto del tiempo transcurrido, la persona informa: {{inmediatez}}.\n\n{{inmediatez_porque}}",
+      "reviewNote": "Que la inmediatez se presente como criterio de oportunidad y no como un plazo de caducidad (el art. 11 del Decreto 2591 fue declarado inexequible).",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "pruebas",
+      "title": "Pruebas",
+      "body": "{{pruebas}}",
+      "reviewNote": "Que la lista de pruebas sea libre y que la plataforma no las reciba.",
+      "userFacts": true,
+      "omitIfEmpty": [
+        "pruebas"
+      ]
+    },
+    {
+      "id": "pretension",
+      "title": "Pretensiones",
+      "body": "{{pretension}}",
+      "reviewNote": "Que la sección no ofrezca pretensiones prefabricadas ni promesas.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "juramento",
+      "title": "Manifestación bajo juramento",
+      "body": "Manifiesto, bajo la gravedad del juramento, que no he presentado otra acción de tutela respecto de los mismos hechos y derechos (Decreto 2591 de 1991, art. 37) {{cite:src-secretariasenado-decreto-2591-1991}}. [Confirma que esto es cierto antes de firmar.]",
+      "reviewNote": "Que el texto del juramento corresponda al art. 37 del Decreto 2591 y que sea claro que lo firma la persona.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    }
+  ]
+}

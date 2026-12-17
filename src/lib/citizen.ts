@@ -11,7 +11,8 @@ export type Citizen = {
   structured: true;
   question: string;
   summary: string;
-  profiles: ProfileId[];
+  /** Incluye "ciudadano" (D-034) aunque src/lib/profiles.ts aún no lo liste como tarjeta. */
+  profiles: Topic["profiles"];
   whoIsAffected: string[];
   whoIsNot: string[];
   examples: CitizenExample[];

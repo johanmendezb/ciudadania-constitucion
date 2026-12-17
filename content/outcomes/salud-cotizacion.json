@@ -1,0 +1,76 @@
+{
+ "ruleId": "salud-cotizacion",
+ "slots": {
+  "vinculacion": "text",
+  "ibc": "smlmv",
+  "tarifaHoy": "pct",
+  "tarifaProp": "pct",
+  "aporteHoy": "smlmv",
+  "aporteProp": "smlmv",
+  "diferencia": "smlmv",
+  "tramoProp": "text"
+ },
+ "calculation": [
+  "1) Ingreso base de cotización: {ibc}, {vinculacion}.",
+  "2) Hoy: {ibc} x {tarifaHoy} = {aporteHoy} al mes.",
+  "3) Propuesta: tramo {tramoProp}, {tarifaProp}: {ibc} x {tarifaProp} = {aporteProp} al mes.",
+  "4) Diferencia: {diferencia} al mes."
+ ],
+ "entries": [
+  {
+   "outcomeCode": "aporte_igual",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Tu cotización a salud no cambiaría: {tarifaHoy} hoy y {tarifaProp} con la propuesta.",
+   "summary": "Tu cotización a salud no cambia.",
+   "today": "Hoy aportas {tarifaHoy} de tu ingreso base: {aporteHoy} al mes.",
+   "proposal": "Con la propuesta aportarías {tarifaProp} (tramo {tramoProp}): {aporteProp} al mes.",
+   "difference": "Sin diferencia."
+  },
+  {
+   "outcomeCode": "aporte_sube",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Tu cotización a salud subiría {diferencia} al mes: pasaría de {tarifaHoy} a {tarifaProp}.",
+   "summary": "Tu cotización a salud sube.",
+   "today": "Hoy aportas {tarifaHoy} de tu ingreso base: {aporteHoy} al mes.",
+   "proposal": "Con la propuesta aportarías {tarifaProp} (tramo {tramoProp}): {aporteProp} al mes.",
+   "difference": "{diferencia} más al mes."
+  },
+  {
+   "outcomeCode": "aporte_baja",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Tu cotización a salud bajaría {diferencia} al mes: pasaría de {tarifaHoy} a {tarifaProp}.",
+   "summary": "Tu cotización a salud baja.",
+   "today": "Hoy aportas {tarifaHoy} de tu ingreso base: {aporteHoy} al mes.",
+   "proposal": "Con la propuesta aportarías {tarifaProp} (tramo {tramoProp}): {aporteProp} al mes.",
+   "difference": "{diferencia} menos al mes."
+  },
+  {
+   "outcomeCode": "ibc_bajo_minimo",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "El ingreso base de cotización no puede ser inferior a un salario mínimo, así que no calculamos con {ibc}.",
+   "summary": "El ingreso base es menor que un salario mínimo: no se calcula.",
+   "calculation": [
+    "La ley dice que el ingreso base de cotización no puede ser inferior al salario mínimo; {ibc} es menos de 1 SMLMV."
+   ]
+  },
+  {
+   "outcomeCode": "ibc_sobre_tabla",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Tu ingreso base de {ibc} pasa de 25 SMLMV, y la tabla de la propuesta solo llega hasta 25. No tenemos fuente para decir qué porcentaje se aplicaría.",
+   "summary": "La tabla no cubre ingresos tan altos: no se calcula.",
+   "calculation": [
+    "La tabla propuesta llega hasta 25 SMLMV y tu ingreso base es {ibc}."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-derechos-art-28-arancel-habeas-data",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "arancel-judicial-habeas-data"
+    ],
+    "label": "Arancel judicial, exclusiones y reporte de deudores a centrales de riesgo"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-derechos-art-28-arancel-habeas-data-pon",
+      "provisionId": "pl-477-2026-derechos-art-28-arancel-habeas-data",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "Título sobre el arancel judicial (sin un número único de artículo)",
+      "heading": "Arancel judicial y reporte de deudores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 444-450"
+    },
+    {
+      "id": "pl-477-2026-derechos-art-28-arancel-habeas-data-apr",
+      "provisionId": "pl-477-2026-derechos-art-28-arancel-habeas-data",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "28",
+      "heading": "Arancel judicial y reporte de deudores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 29-32"
+    },
+    {
+      "id": "pl-477-2026-derechos-art-28-arancel-habeas-data-seg",
+      "provisionId": "pl-477-2026-derechos-art-28-arancel-habeas-data",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "28",
+      "heading": "Arancel judicial y reporte de deudores",
+      "fullText": null,
+      "plainSummary": "Reemplaza el capítulo VIII de la Ley 1743 de 2014: el arancel judicial se causa en procesos ejecutivos por sumas de dinero a favor de entidades financieras, cooperativas con crédito, operadores de libranza y personas con actividad de crédito o cobranza. Quedan excluidos, entre otros, procesos penales, laborales, de familia, de seguridad social, tutelas y demás acciones constitucionales (p. 55, OCR). Sobre datos (p. 59, OCR): \"El reporte deberá hacerse con plena observancia de las disposiciones legales sobre habeas data.\" No se halló este contenido en el radicado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 52-59"
+    }
+  ]
+}

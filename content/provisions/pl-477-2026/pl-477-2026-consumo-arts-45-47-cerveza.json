@@ -1,0 +1,65 @@
+{
+  "provision": {
+    "id": "pl-477-2026-consumo-arts-45-47-cerveza",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "impuestos-cigarrillos-cerveza-bebidas-vehiculos"
+    ],
+    "label": "Impuesto al consumo de cerveza, sifones y refajos"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-consumo-arts-45-47-cerveza-rad",
+      "provisionId": "pl-477-2026-consumo-arts-45-47-cerveza",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "34 a 36",
+      "heading": "Impuesto al consumo de cerveza, sifones y refajos",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 238-240"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-45-47-cerveza-pon",
+      "provisionId": "pl-477-2026-consumo-arts-45-47-cerveza",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "42 y 43",
+      "heading": "Impuesto al consumo de cerveza, sifones y refajos",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 454-456"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-45-47-cerveza-apr",
+      "provisionId": "pl-477-2026-consumo-arts-45-47-cerveza",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "45 y 46",
+      "heading": "Impuesto al consumo de cerveza, sifones y refajos",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 42-43"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-45-47-cerveza-seg",
+      "provisionId": "pl-477-2026-consumo-arts-45-47-cerveza",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "45 a 47",
+      "heading": "Impuesto al consumo de cerveza, sifones y refajos",
+      "fullText": null,
+      "plainSummary": "Cita (p. 71, OCR): \"Cervezas y sifones: 48%. Mezclas y refajos: 20%\" como componente ad valorem, más un componente específico por grado alcoholimétrico en unidad de 330 centímetros cúbicos, \"A partir del 1 de mayo de 2027\". Las tarifas ad valorem coinciden con las de la ley vigente; lo nuevo es el componente específico. Desde 2028 se ajusta por IPC. Los recursos adicionales van al aseguramiento en salud.",
+      "changesFromPrevious": "La ponencia de primer debate traía un texto con palabras y cifra que no coincidían en el componente específico; la ponencia de segundo debate lo corrige.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 70-73"
+    }
+  ]
+}

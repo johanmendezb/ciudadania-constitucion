@@ -9,9 +9,15 @@ export const TOPIC_PROFILES = [
   "servidor-publico",
   "hogar",
   "pensionado",
+  "ciudadano",
 ] as const;
 export const TopicProfile = z.enum(TOPIC_PROFILES);
 export type TopicProfile = z.infer<typeof TopicProfile>;
+
+/** Eje del sitio (D-034): "Tu bolsillo" o "El Estado y tus derechos". */
+export const TOPIC_AXES = ["bolsillo", "estado"] as const;
+export const TopicAxis = z.enum(TOPIC_AXES);
+export type TopicAxis = z.infer<typeof TopicAxis>;
 
 export const ExampleBasis = z.enum(["texto-oficial", "texto-ocr", "prensa"]);
 export type ExampleBasis = z.infer<typeof ExampleBasis>;
@@ -55,6 +61,10 @@ export const TopicFrontmatter = z.object({
   editorialStatus: EditorialStatus,
   lastVerifiedAt: IsoDate,
   sourceIds: z.array(Id).min(1),
+  /** Eje al que pertenece la ficha (D-034). */
+  axis: TopicAxis,
+  /** Orden dentro del eje: 1 = primero. */
+  priority: z.number().int().positive(),
   question: z.string().min(1),
   summary: z
     .string()

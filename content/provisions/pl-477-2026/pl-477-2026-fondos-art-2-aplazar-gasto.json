@@ -1,0 +1,65 @@
+{
+  "provision": {
+    "id": "pl-477-2026-fondos-art-2-aplazar-gasto",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "fondos-publicos-regiones"
+    ],
+    "label": "Aplazar o reducir en 2027 asignaciones de gasto sin concepto favorable del CONFIS"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-fondos-art-2-aplazar-gasto-rad",
+      "provisionId": "pl-477-2026-fondos-art-2-aplazar-gasto",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "2",
+      "heading": "Reducción de gasto ineficiente",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 214-215"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-2-aplazar-gasto-pon",
+      "provisionId": "pl-477-2026-fondos-art-2-aplazar-gasto",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "2",
+      "heading": "Reducción de gasto ineficiente",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 419"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-2-aplazar-gasto-apr",
+      "provisionId": "pl-477-2026-fondos-art-2-aplazar-gasto",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "2",
+      "heading": "Reducción de gasto ineficiente",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 1"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-2-aplazar-gasto-seg",
+      "provisionId": "pl-477-2026-fondos-art-2-aplazar-gasto",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "2",
+      "heading": "Reducción de gasto ineficiente",
+      "fullText": null,
+      "plainSummary": "Cita (p. 25, OCR): \"se faculta al Gobierno nacional, por conducto del Ministerio de Hacienda y Crédito Público, para aplazar o reducir total o parcialmente en el Presupuesto General de la Nación (PGN) de la vigencia fiscal 2027 las asignaciones de gasto que deriven de mandatos legales, que no cuenten con concepto favorable [...] del Consejo Superior de Política Fiscal (CONFIS)\". No podrá desconocer el gasto público de rango constitucional.",
+      "changesFromPrevious": "El radicado traía además un numeral que permitía no programar esas transferencias de 2028 a 2030; la ponencia de segundo debate solo trae 2027.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 25"
+    }
+  ]
+}

@@ -45,5 +45,35 @@
       "pl-477-2026-cajas-art-38",
       "pl-477-2026-cajas-art-39"
     ]
+  },
+  {
+    "id": "correccion-2026-12-17-art-7-versiones-y-primer-debate",
+    "date": "2026-12-17",
+    "summary": "Corrección sobre el artículo 7. El sitio decía \"sin registro del primer debate en comisiones\" porque solo tenía transcrita la versión de la ponencia de segundo debate. El artículo 7 sí existe en las cuatro versiones: texto radicado (p. 219-221), ponencia de primer debate (p. 424-425), texto aprobado en primer debate (p. 5-7) y ponencia de segundo debate (p. 30-32), con la misma numeración. Se registran las cuatro versiones (solo la de segundo debate está transcrita) y el estado derivado ahora muestra la aprobación en comisiones. Único cambio sustantivo entre versiones: el parágrafo 9 (ahorro mínimo del 2% del PIB a 2030) se añadió en el texto aprobado en primer debate. También se añadieron las versiones del texto radicado, de la ponencia de primer debate y del texto aprobado a los artículos 33 y 34 de FOSFEC.",
+    "affectedIds": [
+      "pl-477-2026-art-7-facultades-extraordinarias",
+      "pl-477-2026-fosfec-art-33",
+      "pl-477-2026-fosfec-art-34",
+      "articulo-7-facultades-extraordinarias"
+    ]
+  },
+  {
+    "id": "nuevas-fichas-2026-12-17-ejes-estado-y-bolsillo",
+    "date": "2026-12-17",
+    "summary": "Se añaden 11 fichas y dos ejes (D-034). Eje El Estado y tus derechos: DIAN, austeridad y empleo público, venta de activos, fondos públicos y regiones, seguridad social y arancel judicial con habeas data. Eje Tu bolsillo: IVA, impuestos al consumo, plataformas y compras en el exterior, combustibles y energía, tenderos y pequeños negocios. La ficha del artículo 7 se reescribe como primera del eje Estado, con la pregunta \"¿Qué poderes le daría al Presidente?\" y el perfil ciudadano. Los ejemplos de Héctor (prepensionado) y Andrés (Fuerza Pública) salen de la ficha del artículo 7; sus protecciones siguen descritas en la ficha. Cada ficha sigue en borrador y pendiente de revisión profesional.",
+    "affectedIds": [
+      "articulo-7-facultades-extraordinarias",
+      "dian-nuevos-poderes",
+      "austeridad-empleo-contratos-estado",
+      "venta-activos-estado",
+      "fondos-publicos-regiones",
+      "seguridad-social-salud-pensiones-cesante",
+      "arancel-judicial-habeas-data",
+      "iva-lo-que-compro",
+      "impuestos-cigarrillos-cerveza-bebidas-vehiculos",
+      "plataformas-compras-exterior",
+      "combustibles-energia",
+      "tenderos-pequenos-negocios"
+    ]
   }
 ]

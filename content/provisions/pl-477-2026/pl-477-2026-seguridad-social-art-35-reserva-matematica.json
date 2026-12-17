@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-seguridad-social-art-35-reserva-matematica",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "seguridad-social-salud-pensiones-cesante"
+    ],
+    "label": "Reserva matemática: bonos de valor constante para la renta vitalicia (art. 14 de la Ley 100)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-seguridad-social-art-35-reserva-matematica-rad",
+      "provisionId": "pl-477-2026-seguridad-social-art-35-reserva-matematica",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "25",
+      "heading": "Reserva matemática",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 232"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-35-reserva-matematica-pon",
+      "provisionId": "pl-477-2026-seguridad-social-art-35-reserva-matematica",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "31",
+      "heading": "Reserva matemática",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 455"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-35-reserva-matematica-apr",
+      "provisionId": "pl-477-2026-seguridad-social-art-35-reserva-matematica",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "35",
+      "heading": "Reserva matemática",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 36"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-35-reserva-matematica-seg",
+      "provisionId": "pl-477-2026-seguridad-social-art-35-reserva-matematica",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "35",
+      "heading": "Reserva matemática",
+      "fullText": null,
+      "plainSummary": "Bonos de valor constante emitidos por la Nación a favor de aseguradoras para el mecanismo de cobertura del art. 14 de la Ley 100 (rentas vitalicias y salario mínimo). La investigación no encontró dato de votación.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 63-64"
+    }
+  ]
+}

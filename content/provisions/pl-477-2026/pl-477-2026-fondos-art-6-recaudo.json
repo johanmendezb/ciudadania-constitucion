@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-fondos-art-6-recaudo",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "fondos-publicos-regiones"
+    ],
+    "label": "Rentas de destinación específica ajustadas al recaudo efectivo"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-fondos-art-6-recaudo-rad",
+      "provisionId": "pl-477-2026-fondos-art-6-recaudo",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "6",
+      "heading": "Liquidación según recaudo efectivo",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 218"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-6-recaudo-pon",
+      "provisionId": "pl-477-2026-fondos-art-6-recaudo",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "6",
+      "heading": "Liquidación según recaudo efectivo",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 423"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-6-recaudo-apr",
+      "provisionId": "pl-477-2026-fondos-art-6-recaudo",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "6",
+      "heading": "Liquidación según recaudo efectivo",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 5"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-6-recaudo-seg",
+      "provisionId": "pl-477-2026-fondos-art-6-recaudo",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "6",
+      "heading": "Liquidación según recaudo efectivo",
+      "fullText": null,
+      "plainSummary": "Si el recaudo es menor, el ajuste a la baja \"no constituirá desatención ni incumplimiento de las obligaciones de la Nación, ni dará lugar al reconocimiento de pasivos exigibles ni de intereses de mora\" (p. 29-30, OCR). Se exceptúa el Sistema General de Participaciones y se deben respetar las destinaciones protegidas por la Constitución.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 29-30"
+    }
+  ]
+}

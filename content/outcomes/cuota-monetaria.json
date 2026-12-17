@@ -1,0 +1,72 @@
+{
+ "ruleId": "cuota-monetaria",
+ "slots": {
+  "indiv": "smlmv",
+  "pareja": "smlmv",
+  "conjunto": "smlmv",
+  "horas": "num",
+  "topeIndHoy": "smlmv",
+  "topeConjHoy": "smlmv",
+  "topeIndProp": "smlmv",
+  "topeConjProp": "smlmv",
+  "horasMin": "num",
+  "okIndHoy": "ok",
+  "okConjHoy": "ok",
+  "okHorasHoy": "ok",
+  "okIndProp": "ok",
+  "okConjProp": "ok",
+  "okHorasProp": "ok"
+ },
+ "calculation": [
+  "1) Tu ingreso: {indiv}; el de tu pareja: {pareja}; suma: {conjunto}; horas al mes: {horas}.",
+  "2) Hoy (Ley 789 de 2002, art. 3): individual hasta {topeIndHoy}: {okIndHoy}; conjunto hasta {topeConjHoy}: {okConjHoy}; al menos {horasMin} horas: {okHorasHoy}.",
+  "3) Propuesta (art. 37): individual hasta {topeIndProp}: {okIndProp}; conjunto hasta {topeConjProp}: {okConjProp}; al menos {horasMin} horas: {okHorasProp}.",
+  "Igual al tope todavía cumple (el texto dice que no se sobrepase)."
+ ],
+ "entries": [
+  {
+   "outcomeCode": "cumple_hoy_cumple_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Cumples los límites de ingreso y horas hoy y los cumplirías con la propuesta. Ese artículo (arts. 37 a 39) fue eliminado en ambas cámaras, según la prensa (reportado, sin acta oficial).",
+   "summary": "Cumples los límites hoy y con la propuesta.",
+   "today": "Hoy cumples los límites del subsidio.",
+   "proposal": "Con el texto propuesto también los cumplirías. Eliminado en ambas cámaras (reportado).",
+   "difference": "No cambia."
+  },
+  {
+   "outcomeCode": "cumple_hoy_no_cumple_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Hoy cumples los límites del subsidio, pero con el texto propuesto dejarías de cumplir al menos uno. Ese artículo (arts. 37 a 39) fue eliminado en ambas cámaras, según la prensa (reportado, sin acta oficial).",
+   "summary": "Cumples hoy; con el texto propuesto dejarías de cumplir un límite.",
+   "today": "Hoy cumples los límites del subsidio.",
+   "proposal": "Con el texto propuesto no cumplirías al menos uno de los límites. Eliminado en ambas cámaras (reportado).",
+   "difference": "Pasarías de cumplir a no cumplir."
+  },
+  {
+   "outcomeCode": "no_cumple_hoy_no_cumple_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "No cumples los límites del subsidio ni hoy ni con el texto propuesto. Ese artículo (arts. 37 a 39) fue eliminado en ambas cámaras, según la prensa (reportado, sin acta oficial).",
+   "summary": "No cumples los límites hoy ni con la propuesta.",
+   "today": "Hoy no cumples al menos uno de los límites.",
+   "proposal": "Con el texto propuesto tampoco. Eliminado en ambas cámaras (reportado).",
+   "difference": "No cambia."
+  },
+  {
+   "outcomeCode": "no_cumple_hoy_cumple_propuesta",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Según los números, no cumplirías hoy pero sí con el texto propuesto. Revisa los datos: la propuesta baja los topes, así que no es lo esperable. Ese artículo (arts. 37 a 39) fue eliminado en ambas cámaras, según la prensa (reportado, sin acta oficial).",
+   "summary": "Resultado inesperado: revisa los datos.",
+   "today": "Hoy no cumples al menos uno de los límites.",
+   "proposal": "Con el texto propuesto los cumplirías. Eliminado en ambas cámaras (reportado).",
+   "difference": "Cambia a cumplir."
+  }
+ ]
+}

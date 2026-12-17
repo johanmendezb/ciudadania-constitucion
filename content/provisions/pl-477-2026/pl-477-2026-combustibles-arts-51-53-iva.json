@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-combustibles-arts-51-53-iva",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "combustibles-energia"
+    ],
+    "label": "IVA sobre gasolina y ACPM"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-combustibles-arts-51-53-iva-rad",
+      "provisionId": "pl-477-2026-combustibles-arts-51-53-iva",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "43 y 44",
+      "heading": "IVA sobre gasolina y ACPM",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 251-252"
+    },
+    {
+      "id": "pl-477-2026-combustibles-arts-51-53-iva-pon",
+      "provisionId": "pl-477-2026-combustibles-arts-51-53-iva",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "48 a 50",
+      "heading": "IVA sobre gasolina y ACPM",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 461-463"
+    },
+    {
+      "id": "pl-477-2026-combustibles-arts-51-53-iva-apr",
+      "provisionId": "pl-477-2026-combustibles-arts-51-53-iva",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "51 a 53",
+      "heading": "IVA sobre gasolina y ACPM",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 49"
+    },
+    {
+      "id": "pl-477-2026-combustibles-arts-51-53-iva-seg",
+      "provisionId": "pl-477-2026-combustibles-arts-51-53-iva",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "51 a 53",
+      "heading": "IVA sobre gasolina y ACPM",
+      "fullText": null,
+      "plainSummary": "Cambia la base del IVA del ingreso al productor de gasolina y ACPM, y deroga el art. 465 que los excluía. La investigación no pudo determinar el efecto en el precio en bomba con este texto. El radicado (desde 2028) hacía al minorista responsable; las versiones posteriores lo quitan. El art. 51 protege las zonas de frontera.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 77-79"
+    }
+  ]
+}

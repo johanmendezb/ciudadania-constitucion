@@ -1,0 +1,38 @@
+{
+  "provision": {
+    "id": "pl-477-2026-plataformas-arts-130-132-envios",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "plataformas-compras-exterior"
+    ],
+    "label": "Plataformas extranjeras en envíos de bajo valor y arancel para envíos hasta USD 200"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-plataformas-arts-130-132-envios-apr",
+      "provisionId": "pl-477-2026-plataformas-arts-130-132-envios",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "130 y 132",
+      "heading": "Retención en tráfico postal y envíos urgentes, y arancel",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 123-124"
+    },
+    {
+      "id": "pl-477-2026-plataformas-arts-130-132-envios-seg",
+      "provisionId": "pl-477-2026-plataformas-arts-130-132-envios",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "130 y 132",
+      "heading": "Retención en tráfico postal y envíos urgentes, y arancel",
+      "fullText": null,
+      "plainSummary": "Cita (art. 130, p. 163-164, OCR): \"La retención será del cien por ciento (100%) del valor del impuesto y se practicará al momento del pago por parte del consumidor.\" Si la plataforma no se inscribe, el IVA se cobra en la importación (par. 4). El art. 132 solo faculta al Gobierno para, en tres meses, establecer tratamientos arancelarios que eliminen el arancel de cero por ciento a envíos hasta USD 200 de países sin TLC: es una facultad, no una tarifa. No se localizaron en la ponencia de primer debate ni en el radicado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 163-164"
+    }
+  ]
+}

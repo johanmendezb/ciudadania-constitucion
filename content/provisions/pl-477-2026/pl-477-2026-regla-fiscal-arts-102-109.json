@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-regla-fiscal-arts-102-109",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "fondos-publicos-regiones"
+    ],
+    "label": "Regla fiscal: ancla de deuda, mecanismo de corrección automática y Comité Autónomo"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-regla-fiscal-arts-102-109-rad",
+      "provisionId": "pl-477-2026-regla-fiscal-arts-102-109",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "72 a 79",
+      "heading": "Regla fiscal",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 292-301"
+    },
+    {
+      "id": "pl-477-2026-regla-fiscal-arts-102-109-pon",
+      "provisionId": "pl-477-2026-regla-fiscal-arts-102-109",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "97 a 104",
+      "heading": "Regla fiscal",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 522-531"
+    },
+    {
+      "id": "pl-477-2026-regla-fiscal-arts-102-109-apr",
+      "provisionId": "pl-477-2026-regla-fiscal-arts-102-109",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "101 a 108",
+      "heading": "Regla fiscal",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 99-106"
+    },
+    {
+      "id": "pl-477-2026-regla-fiscal-arts-102-109-seg",
+      "provisionId": "pl-477-2026-regla-fiscal-arts-102-109",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "102 a 109",
+      "heading": "Regla fiscal",
+      "fullText": null,
+      "plainSummary": "Cita (p. 136, OCR): \"El límite de deuda es 71% del PIB y el ancla de deuda es 55% del PIB.\" El mecanismo de corrección automática se activa si el saldo es \"inferior o igual a menos cero punto cinco por ciento (-0,5%)\" del PIB. Las transferencias de seguridad social y las de orden constitucional quedan fuera del recorte automático. El Comité Autónomo de la Regla Fiscal emite conceptos \"no vinculantes\" y está adscrito a Hacienda.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 136-145"
+    }
+  ]
+}

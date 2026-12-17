@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-gmf-arts-143-145",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "iva-lo-que-compro"
+    ],
+    "label": "GMF: agentes de retención y exenciones entre cuentas (la tarifa no cambia)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-gmf-arts-143-145-pon",
+      "provisionId": "pl-477-2026-gmf-arts-143-145",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "134 a 136",
+      "heading": "Gravamen a los movimientos financieros",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 551-552"
+    },
+    {
+      "id": "pl-477-2026-gmf-arts-143-145-apr",
+      "provisionId": "pl-477-2026-gmf-arts-143-145",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "143 a 145",
+      "heading": "Gravamen a los movimientos financieros",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 135-136"
+    },
+    {
+      "id": "pl-477-2026-gmf-arts-143-145-seg",
+      "provisionId": "pl-477-2026-gmf-arts-143-145",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "143 a 145",
+      "heading": "Gravamen a los movimientos financieros",
+      "fullText": null,
+      "plainSummary": "No toca la tarifa del cuatro por mil. El Banco de la República deja de ser agente de retención de las cuentas de depósito (art. 143) y se amplía a cuentas de depósitos electrónicos la exención de traslados entre cuentas del mismo titular (art. 145). Se conserva la exención de pensionados de hasta 41 UVT.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 176-177"
+    }
+  ]
+}

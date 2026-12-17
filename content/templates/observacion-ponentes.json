@@ -1,0 +1,135 @@
+{
+  "id": "observacion-ponentes",
+  "docType": "observacion-ponentes",
+  "title": "Observaciones ciudadanas sobre artículos del proyecto de ley",
+  "summary": "Escrito dirigido a los ponentes o a las comisiones para que tengan en cuenta tu observación sobre artículos concretos mientras el proyecto está en trámite.",
+  "version": "1.0.0",
+  "editorialStatus": "legal_review",
+  "gate": "none",
+  "legalBasis": [
+    {
+      "label": "Constitución Política, art. 40: derecho de todo ciudadano a participar en el ejercicio y control del poder político.",
+      "sourceId": "src-secretariasenado-constitucion-1991"
+    },
+    {
+      "label": "Constitución Política, art. 23: derecho a presentar peticiones respetuosas a las autoridades.",
+      "sourceId": "src-secretariasenado-constitucion-1991"
+    }
+  ],
+  "sourceIds": [
+    "src-secretariasenado-constitucion-1991"
+  ],
+  "sourceRequirements": [
+    "Cada artículo se cita con la versión del texto y su fuente oficial; verifica en esa fuente que el artículo y su numeración corresponden a la versión que se está votando.",
+    "Las transcripciones marcadas como OCR están pendientes de cotejo manual con el documento oficial."
+  ],
+  "notices": [
+    "Este escrito no es una demanda ni una tutela: solo pide que el Congreso tenga en cuenta tu observación.",
+    "No escribas aquí tu nombre, cédula ni dirección: se piden como espacios en blanco en el archivo que descargas, para que los completes tú."
+  ],
+  "fields": [
+    {
+      "id": "destinatario",
+      "label": "¿A quién va dirigido?",
+      "help": "Elige a quién quieres escribir. Si dudas, empieza por los ponentes del proyecto; consulta en la página oficial del Congreso quiénes son y a qué correo reciben escritos.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "options": [
+        {
+          "value": "ponentes",
+          "label": "Honorables congresistas ponentes del proyecto"
+        },
+        {
+          "value": "comisiones",
+          "label": "Honorables congresistas de las comisiones que estudian el proyecto"
+        },
+        {
+          "value": "plenaria-camara",
+          "label": "Honorables representantes de la plenaria de la Cámara"
+        },
+        {
+          "value": "plenaria-senado",
+          "label": "Honorables senadores de la plenaria del Senado"
+        }
+      ]
+    },
+    {
+      "id": "articulos",
+      "label": "Artículos del proyecto",
+      "help": "Elige los artículos sobre los que quieres escribir. Cada uno se cita con la versión del texto que elijas y con su fuente oficial. La numeración puede cambiar entre versiones.",
+      "kind": "articles",
+      "required": true,
+      "userWords": false
+    },
+    {
+      "id": "preocupacion",
+      "label": "Tu preocupación o pregunta, en tus palabras",
+      "help": "Cuenta qué te preocupa o qué no entiendes de estos artículos y cómo te afectaría. Escribe lo que sabes y lo que supones por separado. No incluyas datos de salud, ideología ni información de tu familia.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": true,
+      "placeholder": "Por ejemplo: no entiendo qué entidades quedarían cubiertas y cómo me afectaría."
+    },
+    {
+      "id": "propuesta",
+      "label": "Propuesta (opcional)",
+      "help": "Si tienes una propuesta concreta de cambio, escríbela aquí. Si no, déjalo vacío: no es obligatoria.",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "destinatario",
+      "title": "Destinatario",
+      "body": "{{destinatario}}\n\nAsunto: observaciones ciudadanas sobre el {{proyecto}}.",
+      "reviewNote": "Que el destinatario corresponda al órgano que tiene el proyecto en esa etapa y que el asunto no sugiera una petición distinta.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "articulos",
+      "title": "Artículos a los que se refiere",
+      "body": "Estas observaciones se refieren a los siguientes artículos, según la versión del texto indicada. La numeración puede cambiar entre versiones; verifica que corresponda a la que se esté estudiando.\n\n{{articulos}}",
+      "reviewNote": "Que la forma de citar el artículo por versión sea la correcta y que la advertencia sobre la numeración sea suficiente.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "observacion",
+      "title": "Mi observación",
+      "body": "{{preocupacion}}",
+      "reviewNote": "Que el rótulo de hechos aportados por la persona deje claro que la plataforma no verifica su relato.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "propuesta",
+      "title": "Propuesta",
+      "body": "{{propuesta}}",
+      "reviewNote": "Que una propuesta ciudadana libre no se presente como análisis jurídico de la plataforma.",
+      "userFacts": true,
+      "omitIfEmpty": [
+        "propuesta"
+      ]
+    },
+    {
+      "id": "peticion",
+      "title": "Lo que solicito",
+      "body": "Solicito respetuosamente que se tengan en cuenta estas observaciones durante el estudio del proyecto. Esta comunicación no pretende ser una demanda ni una acción judicial.",
+      "reviewNote": "Que la solicitud sea adecuada para un escrito de participación y no se confunda con una petición con plazo de respuesta.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "fundamento",
+      "title": "Fundamento de la participación",
+      "body": "Presento este escrito como ciudadano o ciudadana, en ejercicio del derecho a participar en el ejercicio y el control del poder político (Constitución Política, art. 40) {{cite:src-secretariasenado-constitucion-1991}} y del derecho a presentar peticiones respetuosas a las autoridades (art. 23) {{cite:src-secretariasenado-constitucion-1991}}.",
+      "reviewNote": "Que los artículos constitucionales citados sean los adecuados y que no falte la norma que regula la participación ante el Congreso (no se cargó ninguna fuente oficial de la Ley 5 de 1992).",
+      "userFacts": false,
+      "omitIfEmpty": []
+    }
+  ]
+}

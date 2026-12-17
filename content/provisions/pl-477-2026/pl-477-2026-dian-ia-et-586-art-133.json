@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-dian-ia-et-586-art-133",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "dian-poderes"
+    ],
+    "label": "Contratación de terceros, reserva de información y modelos de lenguaje en la fiscalización (ET 586)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-dian-ia-et-586-art-133-pon",
+      "provisionId": "pl-477-2026-dian-ia-et-586-art-133",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "123",
+      "heading": "Terceros, reserva de información e inteligencia artificial en la DIAN",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 548"
+    },
+    {
+      "id": "pl-477-2026-dian-ia-et-586-art-133-apr",
+      "provisionId": "pl-477-2026-dian-ia-et-586-art-133",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "133",
+      "heading": "Terceros, reserva de información e inteligencia artificial en la DIAN",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 125"
+    },
+    {
+      "id": "pl-477-2026-dian-ia-et-586-art-133-seg",
+      "provisionId": "pl-477-2026-dian-ia-et-586-art-133",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "133",
+      "heading": "Terceros, reserva de información e inteligencia artificial en la DIAN",
+      "fullText": null,
+      "plainSummary": "Propone que la DIAN pueda contratar con terceros procesamiento de datos y apoyo en fiscalización, y que puedan usarse modelos de lenguaje grande (LLM) o herramientas de inteligencia artificial, con \"revisión y decisión de un servidor público competente\" (p. 165, OCR). Los contratistas podrían acceder a información reservada estrictamente necesaria; se mantiene la reserva y se exige garantía. No estaba en el radicado según la investigación.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 164-165"
+    }
+  ]
+}

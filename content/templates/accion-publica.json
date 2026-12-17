@@ -1,0 +1,457 @@
+{
+  "id": "accion-publica",
+  "docType": "accion-publica",
+  "title": "Borrador de demanda de acción pública de inconstitucionalidad",
+  "summary": "Constructor del cargo y de la demanda, con revisión guiada de los cinco requisitos. Solo se habilita cuando existe una norma vigente (sancionada y publicada oficialmente) con texto oficial verificado.",
+  "version": "1.0.0",
+  "editorialStatus": "legal_review",
+  "gate": "accion-publica",
+  "legalBasis": [
+    {
+      "label": "Constitución Política, art. 40 num. 6: todo ciudadano puede interponer acciones públicas en defensa de la Constitución y de la ley.",
+      "sourceId": "src-secretariasenado-constitucion-1991"
+    },
+    {
+      "label": "Constitución Política, art. 241 num. 4: la Corte Constitucional decide las demandas de los ciudadanos contra las leyes, por su contenido material o por vicios de procedimiento en su formación; art. 242 num. 3: las acciones por vicios de forma caducan en un año desde la publicación.",
+      "sourceId": "src-secretariasenado-constitucion-1991"
+    },
+    {
+      "label": "Decreto 2067 de 1991, art. 2: contenido de la demanda (norma acusada y su transcripción o publicación oficial, normas constitucionales infringidas, razones de la violación, trámite quebrantado si es el caso y razón de la competencia).",
+      "sourceId": "src-secretariasenado-decreto-2067-1991"
+    },
+    {
+      "label": "Sentencia C-1052 de 2001 y sentencias C-173 de 2017 y C-056 de 2021: requisitos de claridad, certeza, especificidad, pertinencia y suficiencia de los cargos.",
+      "sourceId": "src-cc-c-1052-2001"
+    }
+  ],
+  "sourceIds": [
+    "src-secretariasenado-constitucion-1991",
+    "src-secretariasenado-decreto-2067-1991",
+    "src-cc-c-1052-2001",
+    "src-cc-c-173-2017",
+    "src-cc-c-056-2021",
+    "src-cc-sede-electronica",
+    "src-ramajudicial-ventanilla-constitucionalidad",
+    "src-minjusticia-legalapp-accion-publica"
+  ],
+  "sourceRequirements": [
+    "Texto exacto de la norma acusada, transcrito literalmente o copia de su publicación oficial (Diario Oficial).",
+    "Fecha de publicación oficial de la norma, para revisar si hay vicios de forma y su caducidad de un año.",
+    "Revisión de sentencias previas de la Corte sobre la misma norma (cosa juzgada) y de la unidad normativa.",
+    "Verificar el día de presentación el procedimiento y los anexos en el canal oficial; no se codifican plazos ni formularios porque pueden cambiar."
+  ],
+  "notices": [
+    "Esta demanda solo puede prepararse contra una norma vigente. No es posible contra un proyecto de ley en trámite.",
+    "El desacuerdo político, la inconveniencia o el costo de una norma no son un cargo de inconstitucionalidad: se necesita explicar cómo el texto contradice una regla constitucional concreta.",
+    "Los puntos de partida de cargo son líneas de investigación, no conclusiones: no afirman que ningún artículo sea inconstitucional.",
+    "No hace falta acreditar un perjuicio personal para esta acción, pero sí cumplir los requisitos de la demanda y tener la ciudadanía que exige la Constitución."
+  ],
+  "fields": [
+    {
+      "id": "norma_identificacion",
+      "label": "Norma acusada: identificación",
+      "help": "Tipo, número y año de la norma, y artículo, inciso o expresión que acusas. Ejemplo de formato: Ley XX de AAAA, artículo N, inciso M.",
+      "kind": "text",
+      "required": true,
+      "userWords": false,
+      "group": "Norma acusada"
+    },
+    {
+      "id": "norma_texto",
+      "label": "Norma acusada: transcripción literal",
+      "help": "Copia exactamente el texto oficial de la parte acusada, sin resumir ni parafrasear. Si no tienes el texto exacto, no sigas: aporta una copia de la publicación oficial.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": false,
+      "group": "Norma acusada"
+    },
+    {
+      "id": "norma_publicacion",
+      "label": "Publicación oficial de la norma",
+      "help": "Número y fecha del Diario Oficial donde se publicó, o el enlace oficial.",
+      "kind": "text",
+      "required": true,
+      "userWords": false,
+      "group": "Norma acusada"
+    },
+    {
+      "id": "fecha_publicacion_norma",
+      "label": "Fecha de publicación (AAAA-MM-DD)",
+      "help": "Necesaria si alegas vicios de procedimiento: las acciones por vicios de forma caducan en un año desde la publicación (Constitución, art. 242 num. 3).",
+      "kind": "date",
+      "required": false,
+      "userWords": false,
+      "group": "Norma acusada"
+    },
+    {
+      "id": "competencia",
+      "label": "Por qué la Corte es competente",
+      "help": "La Corte decide las demandas ciudadanas contra las leyes (art. 241 num. 4). Elige el tipo de acto y revisa que corresponda a la competencia de la Corte.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Competencia",
+      "options": [
+        {
+          "value": "ley",
+          "label": "Es una ley (contenido material o vicios de procedimiento): Constitución, art. 241 num. 4"
+        },
+        {
+          "value": "decreto-ley",
+          "label": "Es un decreto con fuerza de ley dictado con facultades del art. 150 num. 10: Constitución, art. 241 num. 5"
+        }
+      ]
+    },
+    {
+      "id": "norma_constitucional",
+      "label": "Normas constitucionales que consideras infringidas",
+      "help": "Cita el artículo y el numeral o inciso de la Constitución, uno por línea.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": false,
+      "group": "Cargo"
+    },
+    {
+      "id": "regla_contraste",
+      "label": "Regla de contraste: qué exige esa norma constitucional",
+      "help": "Explica qué dice o exige la regla constitucional que citas. No basta con nombrar el artículo.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": true,
+      "group": "Cargo"
+    },
+    {
+      "id": "conflicto",
+      "label": "Conflicto: cómo el texto contradice esa regla",
+      "help": "Muestra, con el texto exacto, en qué punto contradice la regla constitucional. Evita decir que es injusta o inconveniente: tiene que ser un argumento constitucional.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": true,
+      "group": "Cargo"
+    },
+    {
+      "id": "evidencia",
+      "label": "Evidencia que apoya el argumento",
+      "help": "Texto normativo, antecedentes legislativos, datos o jurisprudencia que sustenten tu argumento, con su fuente.",
+      "kind": "textarea",
+      "required": true,
+      "userWords": true,
+      "group": "Cargo"
+    },
+    {
+      "id": "vicio_procedimiento",
+      "label": "Vicio de procedimiento (opcional)",
+      "help": "Solo si alegas que se violó el trámite: explica cuál era el trámite que exige la Constitución y cómo se quebrantó (Decreto 2067, art. 2 num. 4).",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true,
+      "group": "Cargo"
+    },
+    {
+      "id": "cosa_juzgada",
+      "label": "Decisiones previas de la Corte (cosa juzgada)",
+      "help": "Antes de demandar, busca si la Corte ya decidió sobre esta norma. Una demanda sobre una norma amparada por cosa juzgada se rechaza (Decreto 2067, art. 6).",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Cargo",
+      "options": [
+        {
+          "value": "revisado",
+          "label": "Revisé si existen sentencias previas sobre esta norma"
+        },
+        {
+          "value": "no-revisado",
+          "label": "Todavía no lo he revisado"
+        }
+      ]
+    },
+    {
+      "id": "peticion",
+      "label": "Qué pides a la Corte",
+      "help": "Elige el alcance de lo que pides; la Corte decide si procede.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Petición",
+      "options": [
+        {
+          "value": "total",
+          "label": "Que se declare la inexequibilidad de la norma acusada"
+        },
+        {
+          "value": "parcial",
+          "label": "Que se declare la inexequibilidad de la expresión o parte señalada"
+        },
+        {
+          "value": "condicionada",
+          "label": "Que se declare la exequibilidad condicionada a una interpretación que indiques"
+        }
+      ]
+    },
+    {
+      "id": "peticion_detalle",
+      "label": "Detalle de la petición (opcional)",
+      "help": "Indica la expresión o la interpretación si pediste algo parcial o condicionado.",
+      "kind": "text",
+      "required": false,
+      "userWords": true,
+      "group": "Petición"
+    },
+    {
+      "id": "chk_claridad",
+      "label": "Claridad: ¿tu argumento se entiende y tiene hilo conductor?",
+      "help": "Léelo en voz alta o pídele a otra persona que lo lea: debe seguirse sin saltos.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Revisión de los cinco requisitos",
+      "options": [
+        {
+          "value": "si",
+          "label": "Sí"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "id": "chk_certeza",
+      "label": "Certeza: ¿tu argumento se dirige contra lo que dice el texto, no contra una interpretación inventada?",
+      "help": "Compara con la transcripción literal.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Revisión de los cinco requisitos",
+      "options": [
+        {
+          "value": "si",
+          "label": "Sí"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "id": "chk_especificidad",
+      "label": "Especificidad: ¿explicas el conflicto concreto con una regla constitucional?",
+      "help": "Un solo argumento concreto es mejor que una lista de quejas.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Revisión de los cinco requisitos",
+      "options": [
+        {
+          "value": "si",
+          "label": "Sí"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "id": "chk_pertinencia",
+      "label": "Pertinencia: ¿es un argumento constitucional y no solo crítica política, económica o de conveniencia?",
+      "help": "Si tu razón principal es que la norma es injusta, costosa o inconveniente, aún no es un cargo.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Revisión de los cinco requisitos",
+      "options": [
+        {
+          "value": "si",
+          "label": "Sí"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "id": "chk_suficiencia",
+      "label": "Suficiencia: ¿aportas elementos que generan una duda mínima sobre la constitucionalidad?",
+      "help": "Incluye los datos y fuentes que permitan a la Corte empezar a estudiar el cargo.",
+      "kind": "select",
+      "required": true,
+      "userWords": false,
+      "group": "Revisión de los cinco requisitos",
+      "options": [
+        {
+          "value": "si",
+          "label": "Sí"
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "destinatario",
+      "title": "Destinatario",
+      "body": "Honorables Magistrados de la Corte Constitucional\n\nAsunto: demanda de inconstitucionalidad (acción pública) contra {{norma_identificacion}}.",
+      "reviewNote": "Que el destinatario y el asunto correspondan a una demanda ordinaria de acción pública presentada por un ciudadano.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "norma-acusada",
+      "title": "1. Normas acusadas",
+      "body": "Norma acusada: {{norma_identificacion}}.\n\nTranscripción literal:\n\n{{norma_texto}}\n\nPublicación oficial: {{norma_publicacion}}.\n\n(Decreto 2067 de 1991, art. 2 num. 1) {{cite:src-secretariasenado-decreto-2067-1991}}",
+      "reviewNote": "Que la transcripción y la publicación oficial se comparen contra el Diario Oficial antes de presentar; que el art. 2 num. 1 se cite bien.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "normas-constitucionales",
+      "title": "2. Normas constitucionales infringidas",
+      "body": "{{norma_constitucional}}\n\n(Decreto 2067 de 1991, art. 2 num. 2) {{cite:src-secretariasenado-decreto-2067-1991}}",
+      "reviewNote": "Que las normas constitucionales sean las que corresponden al cargo y su cita sea exacta.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "razones",
+      "title": "3. Razones de la violación (concepto de la violación)",
+      "body": "**Regla de contraste.** {{regla_contraste}}\n\n**Conflicto.** {{conflicto}}\n\n**Evidencia.** {{evidencia}}\n\n(Decreto 2067 de 1991, art. 2 num. 3). Los cargos deben ser claros, ciertos, específicos, pertinentes y suficientes {{cite:src-cc-c-1052-2001}}.",
+      "reviewNote": "Que el cargo cumpla los cinco requisitos según la jurisprudencia vigente; la plataforma solo aplica reglas de apoyo y no sustituye este examen.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "tramite",
+      "title": "4. Trámite constitucional quebrantado",
+      "body": "{{vicio_procedimiento}}\n\nFecha de publicación de la norma: {{fecha_publicacion_norma}}. Las acciones por vicios de forma caducan en un año desde la publicación (Constitución, art. 242 num. 3) {{cite:src-secretariasenado-constitucion-1991}}.",
+      "reviewNote": "Que la caducidad de un año por vicios de forma se aplique correctamente y que solo se incluya esta sección cuando se alega un vicio.",
+      "userFacts": true,
+      "omitIfEmpty": [
+        "vicio_procedimiento"
+      ]
+    },
+    {
+      "id": "competencia",
+      "title": "5. Competencia de la Corte",
+      "body": "La Corte Constitucional es competente: {{competencia}} {{cite:src-secretariasenado-constitucion-1991}}. (Decreto 2067 de 1991, art. 2 num. 5).",
+      "reviewNote": "Que la competencia (art. 241) esté bien descrita para el tipo de acto demandado.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "decisiones-previas",
+      "title": "Decisiones previas",
+      "body": "{{cosa_juzgada}}.",
+      "reviewNote": "Que se verifique la cosa juzgada y la unidad normativa (Decreto 2067, art. 6) antes de presentar.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "peticion",
+      "title": "6. Petición",
+      "body": "{{peticion}}. {{peticion_detalle}}",
+      "reviewNote": "Que la petición sea congruente con el cargo y con la competencia.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "anexos",
+      "title": "7. Anexos",
+      "body": "[Anexa la copia de la publicación oficial de la norma acusada, si no transcribiste todo el texto, y los documentos que cites como evidencia.]",
+      "reviewNote": "Que la lista de anexos sea la exigida; verificar en el canal oficial el día de presentar.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "canales",
+      "title": "Dónde presentar y qué verificar",
+      "body": "La demanda se presenta por los canales oficiales de la Corte Constitucional. Canal digital: sede electrónica {{cite:src-cc-sede-electronica}}. Información sobre el registro y la presentación: Ventanilla de Servicios de la Rama Judicial {{cite:src-ramajudicial-ventanilla-constitucionalidad}}. Guía general: Ministerio de Justicia, LegalApp {{cite:src-minjusticia-legalapp-accion-publica}}. Verifica en esas páginas el procedimiento, los formularios y los anexos el día en que presentes; no se copian aquí porque pueden cambiar.",
+      "reviewNote": "Que los canales oficiales estén vigentes y descritos sin prometer un procedimiento fijo.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    }
+  ],
+  "starters": [
+    {
+      "id": "art7-precision",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "label": "Precisión de las facultades",
+      "question": "¿El objeto, las entidades cubiertas, las funciones modificables y la finalidad están delimitados de manera suficiente? ¿O el texto entrega una facultad excesivamente abierta para reestructurar otras entidades sin un perímetro claro?",
+      "constitutionalNorms": "Constitución, art. 150 num. 10 (facultades precisas).",
+      "sourceIds": [
+        "src-funcionpublica-constitucion-art150",
+        "src-cc-c-161-2024"
+      ]
+    },
+    {
+      "id": "art7-temporalidad",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "label": "Temporalidad",
+      "question": "¿El plazo se cuenta desde la vigencia de la ley y queda inequívocamente limitado a seis meses?",
+      "constitutionalNorms": "Constitución, art. 150 num. 10 (máximo seis meses).",
+      "sourceIds": [
+        "src-funcionpublica-constitucion-art150"
+      ]
+    },
+    {
+      "id": "art7-mayoria",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "label": "Mayoría",
+      "question": "¿Cada cámara aprobó la autorización con mayoría absoluta de sus integrantes? La aprobación por una sola cámara no completa el requisito.",
+      "constitutionalNorms": "Constitución, art. 150 num. 10 (mayoría absoluta de los miembros de cada cámara).",
+      "sourceIds": [
+        "src-funcionpublica-constitucion-art150"
+      ]
+    },
+    {
+      "id": "art7-objeto-material",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "label": "Objeto material",
+      "question": "¿Los decretos futuros se limitan a organización administrativa o afectan materias sometidas a reserva estatutaria, orgánica o a prohibición de codificación?",
+      "constitutionalNorms": "Constitución, art. 150 num. 10 (materias que no pueden delegarse).",
+      "sourceIds": [
+        "src-funcionpublica-constitucion-art150",
+        "src-cc-c-072-2025"
+      ]
+    },
+    {
+      "id": "art7-autonomia",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "label": "Autonomía institucional",
+      "question": "¿Una entidad específica posee autonomía constitucional o independencia que impide subordinarla al Ejecutivo?",
+      "constitutionalNorms": "Por identificar según la entidad concreta (por ejemplo, para la JEP: Acto Legislativo 01 de 2017).",
+      "sourceIds": [
+        "src-cc-c-674-2017",
+        "src-jep-actos-legislativos"
+      ]
+    },
+    {
+      "id": "art7-laboral",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "label": "Derechos laborales",
+      "question": "¿Hay estudios técnicos reales, protección de carrera administrativa, debido proceso y garantías de estabilidad reforzada cuando correspondan?",
+      "constitutionalNorms": "Por identificar según el decreto y la situación concreta.",
+      "sourceIds": [
+        "src-funcionpublica-constitucion-art150"
+      ]
+    },
+    {
+      "id": "art7-proporcionalidad",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "label": "Proporcionalidad y motivación",
+      "question": "¿Cada reestructuración tiene justificación técnica verificable y no se usa para interferir con independencia institucional?",
+      "constitutionalNorms": "Por identificar según el decreto y la situación concreta.",
+      "sourceIds": [
+        "src-funcionpublica-constitucion-art150",
+        "src-cc-c-161-2024"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-consumo-arts-71-74-vehiculos",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "impuestos-cigarrillos-cerveza-bebidas-vehiculos"
+    ],
+    "label": "Impuesto nacional al consumo: vehículos, embarcaciones y cannabis"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-consumo-arts-71-74-vehiculos-pon",
+      "provisionId": "pl-477-2026-consumo-arts-71-74-vehiculos",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "68 a 71",
+      "heading": "Impuesto nacional al consumo de vehículos y cannabis",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 475"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-71-74-vehiculos-apr",
+      "provisionId": "pl-477-2026-consumo-arts-71-74-vehiculos",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "72 a 75",
+      "heading": "Impuesto nacional al consumo de vehículos y cannabis",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 63"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-71-74-vehiculos-seg",
+      "provisionId": "pl-477-2026-consumo-arts-71-74-vehiculos",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "71 a 74",
+      "heading": "Impuesto nacional al consumo de vehículos y cannabis",
+      "fullText": null,
+      "plainSummary": "Cita (p. 92-93, OCR): bienes gravados a la tarifa del diez por ciento (10%): automóviles y camperos con valor FOB menor de USD 30.000, pick-up, motos de más de 200 c.c. y embarcaciones; dieciocho por ciento (18%) desde USD 30.000 FOB y aeronaves privadas y para el cannabis. Desde el 1 de enero de 2027. No estaba en el radicado. Los arts. 72 y 74 figuran como aprobados en el Senado según prensa.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 92-93"
+    }
+  ]
+}

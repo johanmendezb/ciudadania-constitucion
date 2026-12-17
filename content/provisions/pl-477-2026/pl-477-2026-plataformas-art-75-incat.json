@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-plataformas-art-75-incat",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "plataformas-compras-exterior"
+    ],
+    "label": "Impuesto nacional al consumo en alojamiento turístico por plataformas (INCAT)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-plataformas-art-75-incat-pon",
+      "provisionId": "pl-477-2026-plataformas-art-75-incat",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "72",
+      "heading": "INCAT",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 475-476"
+    },
+    {
+      "id": "pl-477-2026-plataformas-art-75-incat-apr",
+      "provisionId": "pl-477-2026-plataformas-art-75-incat",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "76",
+      "heading": "INCAT",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 63"
+    },
+    {
+      "id": "pl-477-2026-plataformas-art-75-incat-seg",
+      "provisionId": "pl-477-2026-plataformas-art-75-incat",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "75",
+      "heading": "INCAT",
+      "fullText": null,
+      "plainSummary": "Cita (p. 93-94, OCR): \"La tarifa del INCAT será del dieciséis por ciento (16%) sobre el precio total del alojamiento, incluidos los cobros obligatorios asociados al servicio, como los de limpieza\", cuando el prestador es persona natural no responsable de IVA con ingresos de actividades gravadas menores de 3.500 UVT. Estaría a cargo del consumidor final y la plataforma lo cobra y declara. Excluye los arrendamientos de vivienda.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 93-94"
+    }
+  ]
+}

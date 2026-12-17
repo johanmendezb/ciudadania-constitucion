@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import { getLegalPaths } from "@/content/topics";
+import { getRegistry } from "@/content/loader";
 import { getSourcesByIds } from "@/content/queries";
+import { demandableProvisionVersions } from "@/domain/legal-paths/gates";
+import { loadOrientador } from "@/domain/legal-paths/content";
+import { deriveProjectStatus } from "@/domain/status/derive";
+import { Orientador } from "@/ui/legal/Orientador";
 import { isPreview } from "@/lib/mode";
 import { EmptyContent } from "@/ui/EmptyContent";
 import { SourceList } from "@/ui/SourceList";
@@ -11,17 +16,30 @@ export default function LegalPathsPage() {
   // Educacion general (no hechos del proyecto), pero se mantiene tras la misma puerta de vista previa por ahora.
   if (!isPreview()) return <EmptyContent />;
   const paths = getLegalPaths();
+  const reg = getRegistry();
+  const orientador = loadOrientador();
+  const project = reg.projects[0];
+  const inForce = project ? deriveProjectStatus(project.id, reg.events).inForce : false;
+  const demandableCount = project
+    ? demandableProvisionVersions(reg.versions.filter((v) => v.projectId === project.id), reg.provisionVersions).length
+    : 0;
+  const leafSources = [...new Set(Object.values(orientador.leaves).flatMap((l) => l.sourceIds))];
+  const srcMap = Object.fromEntries(
+    getSourcesByIds(leafSources).map((x) => [x.id, { id: x.id, title: x.title, url: x.url }]),
+  );
   return (
     <>
       <h1 className="text-3xl font-semibold md:text-4xl">Rutas ciudadanas</h1>
       <p>
-        Educación jurídica general, solo lectura: no es asesoría jurídica ni contiene hechos del proyecto. Esta página no
-        genera ni radica documentos.
+        Orientación jurídica general: no es asesoría jurídica. Esta página no radica nada por ti. Lo que respondes no sale
+        de tu navegador ni se guarda.
       </p>
       <p>{paths.keyMessage}</p>
 
+      <Orientador content={orientador} inForce={inForce} demandableCount={demandableCount} sources={srcMap} />
+
       <section aria-labelledby="arbol" className="space-y-4">
-        <h2 id="arbol" className="text-2xl font-semibold">¿Qué intentas resolver?</h2>
+        <h2 id="arbol" className="text-2xl font-semibold">Las tres vías, en resumen</h2>
         {paths.tree.map((n) => (
           <div key={n.id} className="space-y-2 rounded-xl border border-line p-4">
             <h3 className="font-semibold">{n.question}</h3>

@@ -1,0 +1,138 @@
+---
+id: iva-lo-que-compro
+slug: iva-lo-que-compro
+title: "IVA: qué cambiaría en lo que compras (licores, computadores, juegos en línea)"
+projectId: pl-477-2026
+provisionIds:
+  - pl-477-2026-iva-licores-art-40
+  - pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4
+  - pl-477-2026-iva-juegos-art-49
+  - pl-477-2026-iva-cero-art-48
+  - pl-477-2026-iva-intereses-financiacion-art-131
+  - pl-477-2026-gmf-arts-143-145
+certainty: editorial_analysis
+editorialStatus: draft
+lastVerifiedAt: "2026-12-17"
+sourceIds:
+  - src-camara-ficha-pl477
+  - src-camara-ponencia-segundo-debate-pdf
+  - src-dian-normograma-estatuto-tributario-vigente
+  - src-senado-recta-final-bloque-33-20261217
+  - src-infobae-plenarias-20261217
+  - src-funcionpublica-estatuto-tributario
+  - src-dian-resolucion-238-2025-uvt-2026
+  - src-camara-ponencia-primer-debate-pdf
+  - src-camara-texto-aprobado-primer-debate-pdf
+  - src-camara-radicado-pdf
+axis: bolsillo
+priority: 5
+question: "¿Pagaré más IVA en lo que compro?"
+summary: "Es una propuesta que no cambia la tarifa general del 19% ni grava la canasta familiar. Sí subiría el IVA de los licores del 5% al 19% y derogaría exclusiones de computadores, celulares y envíos de bajo valor. No cambia el cuatro por mil."
+profiles:
+  - hogar
+  - ciudadano
+whoIsAffected:
+  - "Quien compra licores, vinos o aperitivos: el IVA pasaría de la tarifa del 5% a la general del 19%, con licores artesanales al 5%."
+  - "Quien compra computadores, celulares, tabletas, software o servicios en la nube, si la derogatoria de las exclusiones los lleva a la tarifa general (lectura pendiente de revisión tributaria)."
+  - "Apostadores en línea y operadores de juegos de suerte y azar por internet."
+  - "Hogares en pobreza o vulnerabilidad de los municipios del piloto \"IVA Cero\", y los vendedores que decidan participar."
+whoIsNot:
+  - "La canasta familiar: arroz, pan, arepa, carne, huevos y papa siguen sin cambios, porque el texto de segundo debate no toca esos numerales (la ausencia en lo leído no prueba ausencia en el pliego de plenaria)."
+  - "Quien no compre los bienes y servicios cuyo tratamiento cambia."
+  - "El cuatro por mil (GMF): la tarifa no cambia; solo se tocan agentes de retención y exenciones entre cuentas."
+examples:
+  - persona: "Familia que compra una botella de licor para una celebración"
+    situation: "La familia compra un licor sujeto al impuesto al consumo."
+    today: "Hoy los bienes sujetos al impuesto al consumo de licores, vinos y aperitivos están gravados con IVA del 5% (Estatuto Tributario, artículo 468-1, numeral 2). La tarifa general es del 19% (artículo 468)."
+    proposal: "El texto de segundo debate dice que esos bienes quedarían gravados a la tarifa general. Los licores artesanales o tradicionales de trapiches paneleros quedarían al 5%. El impuesto al consumo de licores sigue aparte. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "El IVA pasaría de 5 a 19 por cada 100 de precio sin IVA. Que el precio final suba en esa proporción no es automático: depende de cómo el vendedor traslade el impuesto."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
+    provisionVersionId: pl-477-2026-iva-licores-art-40-seg
+    calculation: "Por cada 100 de precio sin IVA: hoy el IVA es 5 y con la propuesta sería 19. Si el vendedor trasladara todo el cambio, el precio con IVA subiría cerca de 13,3% (1,19 dividido 1,05, menos 1). Es aritmética de las dos tarifas, no una predicción."
+  - persona: "Daniela, que compra un computador portátil y un celular"
+    situation: "Daniela compra un computador de valor menor al tope de exclusión y un celular, y quiere saber si su IVA cambiaría."
+    today: "Hoy el Estatuto Tributario excluye de IVA los computadores personales cuyo valor no exceda de 50 UVT y los celulares y tabletas cuyo valor no exceda de 22 UVT (artículo 424, numerales 5 y 6). También excluye licencias de software de contenidos digitales y servicios de nube (artículo 476, numerales 20 y 21)."
+    proposal: "El texto deroga esos numerales a partir del 1 de enero de 2027. Ningún artículo del proyecto dice expresamente que pasen a la tarifa general del 19%: es una lectura posible, pendiente de revisión tributaria. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Si no hubiera otra norma, esos bienes pasarían de excluidos a gravados con la tarifa general. Si el precio sube o no depende además de cada vendedor."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
+    provisionVersionId: pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4-seg
+    calculation: "Valores de referencia de los topes: 50 UVT para el computador y 22 UVT para el celular."
+    amounts:
+      - label: "Tope de exclusión del computador personal"
+        value: 50
+        unit: UVT
+      - label: "Tope de exclusión del celular o tableta"
+        value: 22
+        unit: UVT
+  - persona: "Mateo, que apuesta en una plataforma de juegos en línea"
+    situation: "Mateo juega en una plataforma de apuestas por internet."
+    today: "Hoy el Estatuto Tributario grava la circulación, venta u operación de juegos de suerte y azar con excepción de las loterías y de los juegos operados exclusivamente por internet (artículo 420, literal e)."
+    proposal: "El texto dice que los juegos operados exclusivamente por internet quedarían gravados, con base en los ingresos brutos del juego (GGR) y con el operador responsable aunque opere desde el exterior. El impuesto no formaría parte del valor de la apuesta. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "El cambio recae en el operador. Qué le significa a Mateo lo que paga por jugar no es automático."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    todaySourceId: src-dian-normograma-estatuto-tributario-vigente
+    provisionVersionId: pl-477-2026-iva-juegos-art-49-seg
+    calculation: "Base gravable = GGR dividido 1,19; IVA generado = GGR menos (GGR dividido 1,19). La tarifa general es del 19%."
+  - persona: "Doña Rosa, madre de un hogar en pobreza en un municipio del piloto"
+    situation: "Doña Rosa compra alimentos y artículos en una tienda inscrita en el piloto."
+    today: "Si hoy existe un mecanismo de devolución o no cobro del IVA para hogares focalizados: pendiente de verificar, no se leyó. El radicado proponía EfectIVA, que ya no existe en las versiones posteriores."
+    proposal: "El texto autoriza un plan piloto de no cobro del IVA, hasta un límite acumulado mensual de 3 UVT por persona, para personas en pobreza extrema, pobreza o vulnerabilidad. Debe iniciar dentro de los 18 meses siguientes a la vigencia y dura 12 meses. Los vendedores participan de forma voluntaria. (cifra leída por OCR, pendiente de revisión manual)"
+    takeaway: "Si el IVA que le correspondería suma 2 UVT en el mes, no se le cobra; si suma 4 UVT, no se le cobran 3 UVT y paga 1 UVT. Solo en municipios del piloto y por 12 meses."
+    basis: texto-ocr
+    sourceId: src-camara-ponencia-segundo-debate-pdf
+    provisionVersionId: pl-477-2026-iva-cero-art-48-seg
+    calculation: "Hasta 3 UVT por persona al mes: con 2 UVT de IVA, 0 a pagar; con 4 UVT de IVA, 4 menos 3 igual a 1 UVT a pagar."
+    amounts:
+      - label: "Límite mensual de no cobro por persona"
+        value: 3
+        unit: UVT
+      - label: "IVA mensual de ejemplo (caso 1)"
+        value: 2
+        unit: UVT
+      - label: "IVA mensual de ejemplo (caso 2)"
+        value: 4
+        unit: UVT
+notMeaning:
+  - "No dice que suba la tarifa general del IVA (19%) ni que se grave la canasta familiar: el radicado proponía ampliar la base desde 2028, pero ese texto ya no está en la ponencia de segundo debate."
+  - "La traslación al precio final no es automática: depende de márgenes, competencia y del régimen de cada vendedor."
+  - "La derogatoria de exclusiones no dice expresamente que esos bienes pasen al 19%: es una lectura pendiente de revisión tributaria."
+  - "El GMF no cambia de tarifa: el cuatro por mil sigue (Estatuto Tributario, artículo 872)."
+  - "Los intereses de financiación que cobra el vendedor quedarían fuera de la base del IVA hasta 50 UVT de beneficio por persona al año: reduce la base, no la aumenta."
+  - "Un proyecto no es norma vigente."
+pending:
+  - "Votación: el artículo 131 (intereses de financiación) y los artículos 143 a 145 (GMF) figuran en el bloque de 33 artículos aprobado por el Senado (noticia oficial, sin acta). El resto: sin voto reportado."
+  - "Cotejo visual del texto de los artículos 40, 48, 49, 131, 143 a 145 y 161; el artículo 40 del texto aprobado en primer debate no mostró el párrafo del 5% para licores artesanales."
+  - "Texto vigente no leído: Ley 788 de 2002 artículo 50 (licores), ET artículo 447 y los textos que establecen el IVA de los intereses."
+  - "La fecha de entrada en vigor de la derogatoria cambia entre versiones (entrada en vigor o 1 de enero de 2027). Los valores de la UVT de 2027: sin fuente."
+  - "Revisión tributaria profesional de todas las lecturas marcadas como interpretación: pendiente."
+---
+
+## En pocas palabras
+
+La ponencia de segundo debate no sube la tarifa general del IVA (19%) ni grava la canasta, aunque el radicado sí proponía ampliar la base. Propone cobrar IVA del 19% a los licores (hoy 5%), derogar exclusiones de computadores, celulares, software y nube, y de envíos de bajo valor, gravar los juegos de azar por internet y probar un piloto "IVA Cero" para hogares focalizados. El cuatro por mil no cambia de tarifa.
+
+## Ejemplos
+
+Los ejemplos usan las tarifas y los topes del texto. Muestran el impuesto, no el precio final. Las cantidades están en UVT; el sitio las convierte con la UVT de 2026.
+
+## Cómo va en el Congreso
+
+Estos artículos estaban en el texto aprobado en primer debate. Los artículos 131 y 143 a 145 figuran como aprobados en el Senado en un bloque de 33 (noticia oficial, sin acta). El resto no tiene voto reportado. Falta el Senado y la Cámara, la conciliación, la sanción y la publicación.
+
+## Lo que no significa
+
+Un cambio en el impuesto no es un cambio automático en el precio. Y nada de esto es ley todavía.
+
+## Para profundizar
+
+- [IVA a licores (artículo 40)](/proyectos/pl-477-2026/articulos/pl-477-2026-iva-licores-art-40/)
+- [Derogatoria de exclusiones de IVA (artículo 161, numeral 4)](/proyectos/pl-477-2026/articulos/pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4/)
+- [IVA a juegos por internet (artículo 49)](/proyectos/pl-477-2026/articulos/pl-477-2026-iva-juegos-art-49/)
+- [Piloto IVA Cero (artículo 48)](/proyectos/pl-477-2026/articulos/pl-477-2026-iva-cero-art-48/)
+- [Intereses de financiación (artículo 131)](/proyectos/pl-477-2026/articulos/pl-477-2026-iva-intereses-financiacion-art-131/)
+- [GMF (artículos 143 a 145)](/proyectos/pl-477-2026/articulos/pl-477-2026-gmf-arts-143-145/)

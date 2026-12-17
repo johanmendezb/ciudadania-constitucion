@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-activos-arts-12-15-enajenacion",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "venta-activos-estado"
+    ],
+    "label": "Enajenación de la participación estatal (Ley 226 de 1995, arts. 12 a 15)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-activos-arts-12-15-enajenacion-rad",
+      "provisionId": "pl-477-2026-activos-arts-12-15-enajenacion",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "12 a 15",
+      "heading": "Programa de enajenación de participación estatal",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 226-227"
+    },
+    {
+      "id": "pl-477-2026-activos-arts-12-15-enajenacion-pon",
+      "provisionId": "pl-477-2026-activos-arts-12-15-enajenacion",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "12 a 15",
+      "heading": "Programa de enajenación de participación estatal",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 432-433"
+    },
+    {
+      "id": "pl-477-2026-activos-arts-12-15-enajenacion-apr",
+      "provisionId": "pl-477-2026-activos-arts-12-15-enajenacion",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "12 a 15",
+      "heading": "Programa de enajenación de participación estatal",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 12"
+    },
+    {
+      "id": "pl-477-2026-activos-arts-12-15-enajenacion-seg",
+      "provisionId": "pl-477-2026-activos-arts-12-15-enajenacion",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "12 a 15",
+      "heading": "Programa de enajenación de participación estatal",
+      "fullText": null,
+      "plainSummary": "Propone un programa de enajenación con estudios técnicos y valoración, procedimiento abreviado y contratación de estudios por derecho privado. Cita (p. 39, OCR): \"Del diseño del programa de enajenación se enviará copia a la Defensoría del Pueblo\". No ordena vender una empresa determinada. La página de AP1 sale de una lectura OCR y puede estar desfasada una página respecto del art. 11.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 39-40"
+    }
+  ]
+}

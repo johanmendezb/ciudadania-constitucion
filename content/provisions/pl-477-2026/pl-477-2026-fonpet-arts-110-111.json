@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-fonpet-arts-110-111",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "fondos-publicos-regiones"
+    ],
+    "label": "FONPET: pagos de la Nación en cuotas y aportes de los departamentos"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-fonpet-arts-110-111-rad",
+      "provisionId": "pl-477-2026-fonpet-arts-110-111",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "80 y 81",
+      "heading": "Obligaciones de la Nación y aportes al FONPET",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 305-306"
+    },
+    {
+      "id": "pl-477-2026-fonpet-arts-110-111-pon",
+      "provisionId": "pl-477-2026-fonpet-arts-110-111",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "105 y 106",
+      "heading": "Obligaciones de la Nación y aportes al FONPET",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 535"
+    },
+    {
+      "id": "pl-477-2026-fonpet-arts-110-111-apr",
+      "provisionId": "pl-477-2026-fonpet-arts-110-111",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "110",
+      "heading": "Obligaciones de la Nación y aportes al FONPET",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 110"
+    },
+    {
+      "id": "pl-477-2026-fonpet-arts-110-111-seg",
+      "provisionId": "pl-477-2026-fonpet-arts-110-111",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "110 y 111",
+      "heading": "Obligaciones de la Nación y aportes al FONPET",
+      "fullText": null,
+      "plainSummary": "Cita (p. 149, OCR): la Nación pagará sus obligaciones con el FONPET \"en diez (10) cuotas anuales iguales a partir del año 2027\" y otras \"en nueve (9) cuotas anuales iguales a partir de la vigencia fiscal 2028\". Los departamentos aportan 10% de ingresos corrientes de libre destinación. El efecto sobre los pensionados no se evaluó.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 149"
+    }
+  ]
+}

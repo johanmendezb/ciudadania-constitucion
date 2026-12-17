@@ -1,0 +1,65 @@
+{
+  "provision": {
+    "id": "pl-477-2026-consumo-art-70-bebidas-azucaradas",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "impuestos-cigarrillos-cerveza-bebidas-vehiculos"
+    ],
+    "label": "Impuesto a bebidas ultraprocesadas azucaradas"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-consumo-art-70-bebidas-azucaradas-rad",
+      "provisionId": "pl-477-2026-consumo-art-70-bebidas-azucaradas",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "56",
+      "heading": "Impuesto a bebidas azucaradas",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 262-266"
+    },
+    {
+      "id": "pl-477-2026-consumo-art-70-bebidas-azucaradas-pon",
+      "provisionId": "pl-477-2026-consumo-art-70-bebidas-azucaradas",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "67",
+      "heading": "Impuesto a bebidas azucaradas",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 471-475"
+    },
+    {
+      "id": "pl-477-2026-consumo-art-70-bebidas-azucaradas-apr",
+      "provisionId": "pl-477-2026-consumo-art-70-bebidas-azucaradas",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "71",
+      "heading": "Impuesto a bebidas azucaradas",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 59-63"
+    },
+    {
+      "id": "pl-477-2026-consumo-art-70-bebidas-azucaradas-seg",
+      "provisionId": "pl-477-2026-consumo-art-70-bebidas-azucaradas",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "70",
+      "heading": "Impuesto a bebidas azucaradas",
+      "fullText": null,
+      "plainSummary": "Propone tarifas por cada 100 ml según los gramos de azúcares añadidos: sin impuesto con menos de 4,5 g desde 2028 (menos de 5 g en el parágrafo transitorio de 2027), y dos tramos superiores. La fórmula del texto es impuesto igual a volumen dividido en 100 por la tarifa. Exentos: fórmulas infantiles, medicamentos y soluciones de rehidratación oral dentro de rangos OMS, entre otros. Los valores se confirmaron además en imagen de la página.",
+      "changesFromPrevious": "Es la versión más reciente: tarifas de 2027 en parágrafo transitorio y de 2028 en adelante, con ajuste por UVT desde 2029. El texto aprobado en primer debate y la ponencia de primer debate traían una sola tabla desde 2027; el radicado la proponía desde 2028.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 87-92"
+    }
+  ]
+}

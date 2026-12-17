@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-plataformas-art-129-retencion-servicios-digitales",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "plataformas-compras-exterior"
+    ],
+    "label": "Retención de IVA en pagos a prestadores digitales del exterior"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-plataformas-art-129-retencion-servicios-digitales-pon",
+      "provisionId": "pl-477-2026-plataformas-art-129-retencion-servicios-digitales",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "121",
+      "heading": "Retención de IVA a prestadores digitales",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 538"
+    },
+    {
+      "id": "pl-477-2026-plataformas-art-129-retencion-servicios-digitales-apr",
+      "provisionId": "pl-477-2026-plataformas-art-129-retencion-servicios-digitales",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "129",
+      "heading": "Retención de IVA a prestadores digitales",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 122"
+    },
+    {
+      "id": "pl-477-2026-plataformas-art-129-retencion-servicios-digitales-seg",
+      "provisionId": "pl-477-2026-plataformas-art-129-retencion-servicios-digitales",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "129",
+      "heading": "Retención de IVA a prestadores digitales",
+      "fullText": null,
+      "plainSummary": "Obliga a retener el 100% del IVA en los pagos hacia prestadores de servicios digitales del exterior incluidos por la DIAN en un listado (los que no se inscribieron, no declararon o no pagaron). Cambia el recaudo; el servicio ya estaba gravado. El art. 129 figura como aprobado en el bloque de 33 artículos del Senado (noticia oficial, sin acta).",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 162-163"
+    }
+  ]
+}

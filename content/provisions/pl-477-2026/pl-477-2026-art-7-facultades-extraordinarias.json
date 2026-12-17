@@ -9,6 +9,47 @@
   },
   "versions": [
     {
+      "id": "pl-477-2026-art-7-facultades-extraordinarias-rad",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "7",
+      "heading": "Facultades extraordinarias para la reorganización y eficiencia del Estado",
+      "fullText": null,
+      "plainSummary": "Mismo encabezado y literales a) a i) que la ponencia de segundo debate. Plazo, cita: \"por el término de seis (6) meses contados a partir de la vigencia de la presente ley\" (p. 219-221). Fundamento: \"De conformidad con lo establecido en el numeral 10 del artículo 150 de la Constitución Política, revístese al Presidente de la República de precisas facultades extraordinarias\". Exclusión, cita del parágrafo 3: \"no comprenden la expedición de códigos, leyes estatutarias u orgánicas, ni la creación de impuestos\". No tiene el parágrafo 9 (ahorro mínimo del 2% del PIB a 2030). El informe al Congreso va en el parágrafo 8.",
+      "sourceId": "src-camara-radicado-pdf",
+      "sourceLocator": "p. 219-221 (folios 219-220)",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-art-7-facultades-extraordinarias-pon",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "7",
+      "heading": "Facultades extraordinarias para la reorganización y eficiencia del Estado",
+      "fullText": null,
+      "plainSummary": "Mismo encabezado y literales a) a i) que la ponencia de segundo debate. Plazo, cita: \"por el término de seis (6) meses contados a partir de la vigencia de la presente ley\" (p. 424-425). Fundamento: \"De conformidad con lo establecido en el numeral 10 del artículo 150 de la Constitución Política, revístese al Presidente de la República de precisas facultades extraordinarias\". Exclusión, cita del parágrafo 3: \"no comprenden la expedición de códigos, leyes estatutarias u orgánicas, ni la creación de impuestos\". No tiene el parágrafo 9. El informe al Congreso va en el parágrafo 8.",
+      "changesFromPrevious": "Sin cambios sustantivos frente al radicado; solo diferencias de paginación.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "sourceLocator": "p. 424-425",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-art-7-facultades-extraordinarias-apr",
+      "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "7",
+      "heading": "Facultades extraordinarias para la reorganización y eficiencia del Estado",
+      "fullText": null,
+      "plainSummary": "Mismo encabezado y literales a) a i) que la ponencia de segundo debate. Plazo, cita: \"por el término de seis (6) meses contados a partir de la vigencia de la presente ley\" (p. 5-7). Fundamento: \"De conformidad con lo establecido en el numeral 10 del artículo 150 de la Constitución Política, revístese al Presidente de la República de precisas facultades extraordinarias\". Exclusión, cita del parágrafo 3: \"no comprenden la expedición de códigos, leyes estatutarias u orgánicas, ni la creación de impuestos\". Se añade el parágrafo 9: \"deberá generar un ahorro mínimo acumulado equivalente al dos por ciento (2%) del Producto Interno Bruto (PIB) a 2030\", medido como reducción estructural del gasto de funcionamiento frente a la línea base certificada por el Ministerio de Hacienda. El informe al Congreso queda como último párrafo.",
+      "changesFromPrevious": "Único cambio sustantivo encontrado: se añade el parágrafo 9 (ahorro mínimo del 2% del PIB a 2030), que no estaba en el radicado ni en la ponencia de primer debate. El informe al Congreso pasa a ser el último párrafo; su contenido es igual.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "sourceLocator": "p. 5-7",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
       "id": "pl-477-2026-art-7-facultades-extraordinarias-seg",
       "provisionId": "pl-477-2026-art-7-facultades-extraordinarias",
       "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
@@ -20,7 +61,8 @@
       "verificationStatus": "pending",
       "editorialStatus": "draft",
       "sourceLocator": "p. 30-32",
-      "textOrigin": "ocr"
+      "textOrigin": "ocr",
+      "changesFromPrevious": "Mantiene el parágrafo 9 del texto aprobado en primer debate. Sin otros cambios sustantivos frente al texto aprobado; solo diferencias de lectura (OCR) y paginación."
     }
   ]
 }

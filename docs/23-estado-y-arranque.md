@@ -37,14 +37,13 @@ Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `d
 
 ## 4. Qué sigue, en orden de prioridad
 
-1. **Revisión de abogado** con el paquete de `docs/26`: las 6 fichas, D-023 (supuestos del estado derivado), la página de rutas ciudadanas y la política de privacidad. Sin revisor humano nada pasa a `published`.
-2. **Cotejo manual** de las cifras de OCR (`docs/22`) y de las 33 transcripciones por OCR (`docs/25`) contra los PDF. Bloquea publicar.
-3. **Actas oficiales** de las plenarias del 16 y 17 de diciembre: convertir eventos `reported_vote` en `official_vote`, resolver el conteo de eliminaciones de la Cámara y la diferencia 38 frente a 32 votos en contra en el Senado.
-4. **Certeza de las 12 aprobaciones de primer debate** (D-026): hoy `official_record`, deberían ser `official_vote` cuando se tenga el acta.
-5. **Seguimiento legislativo** hasta el 21-12 (conciliación, sanción, publicación): lo hace la rutina diaria; revisar y fusionar sus pull requests.
-6. **Completar `fullText` y versiones faltantes:** derogatorias (ET 243, 336, 254-1), alternativa del art. 35 FOVIS/PAE, y `ProvisionVersion` del art. 7 y de FOSFEC en radicado, primera ponencia y texto aprobado (`docs/25`).
-7. **Wizard** (regla de cuota monetaria, D-020): bloqueado hasta tener la regla vigente del subsidio monetario y el SMLMV oficial a usar.
-8. Inventario de los 161 artículos (bloqueante de `docs/15`) y temas sin ficha: IVA y consumo, fondos públicos, venta de activos, endeudamiento territorial, DIAN.
+1. **Revisión de abogado** con el paquete de `docs/26` (versión 2, 17-12-2026): primero el artículo 7 y el art. 147 de la DIAN, las 4 plantillas de documentos y sus puertas (51 preguntas, ordenadas por prioridad en su sección 0); después simulador, las otras 16 fichas, D-023 y privacidad. Sin revisor humano nada pasa a `published`.
+2. **Cotejo manual contra los PDF** (`docs/26` sección 5): 34 cifras, 33 textos transcritos por OCR y 37 disposiciones de los temas nuevos (artículo y página por versión). Bloquea publicar.
+3. **Actas oficiales** de las plenarias del 16 y 17 de diciembre (`reported_vote` a `official_vote`) y certeza de las 12 aprobaciones de primer debate (D-026).
+4. **Seguimiento legislativo** hasta el 21-12 (conciliación, sanción, publicación): rutina diaria; revisar y fusionar sus pull requests. Si hay sanción y publicación, la puerta de la acción pública se evalúa con texto oficial verificado.
+5. **Lado "hoy" pendiente** de las fichas nuevas: leer Decreto Ley 927 de 2023, ET 586, Ley 226 de 1995, Ley 358 de 1997, Ley 1743 de 2014, UPC y reglamento del FOSFEC (`docs/27`).
+6. **Completar `fullText`** de las 37 disposiciones nuevas y las versiones faltantes del art. 7 y FOSFEC (`docs/25`).
+7. Inventario de los 161 artículos (bloqueante de `docs/15`).
 
 ## 5. Roadmap y backlog con forma ya decidida
 
@@ -71,3 +70,11 @@ Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `d
 - El estado de cada tema se calcula sobre su disposición principal. Vacío abierto: el artículo 7 no está ubicado en el texto aprobado en primer debate (D-033).
 - La vista previa de https://revision-juridica-production.up.railway.app quedó desplegada con el commit `0ec2d74`.
 - Pendiente: fichas de IVA y consumo (el perfil "hogar" no tiene temas), y la regla vigente de la Fuerza Pública y de la base de cotización de independientes.
+
+## Actualización 17-12-2026 (noche): integración de los dos ejes, simulador y documentos
+
+- **Inicio según D-034:** perfil "Ciudadano o ciudadana" primero (8 perfiles); dos secciones iguales, "El Estado y tus derechos" (art. 7 destacado con "¿Qué poderes le daría al Presidente?") y "Tu bolsillo", con 4 temas cada una y "Ver los N temas"; botones "Simula tu caso" y "Haz algo con esto"; "Cómo usar esta página" en 4 pasos. `/temas/` agrupa por eje; `/como-me-afecta/ciudadano/` empieza por el eje del Estado (`src/lib/axes.ts`).
+- **Simulador a documentos:** `src/drafts/summary.ts` importa `SimulatorSummary` de `src/domain/impacts`. El paso 5 enlaza a `/rutas-ciudadanas/`, `/documentos/observacion-ponentes/` y `/documentos/derecho-peticion/` con `temas` y `pv`, sin montos. e2e: camino del trabajador a la observación, con el artículo de salud preseleccionado.
+- **e2e corregidos:** H1 y estado del art. 7; 8 perfiles; la tarjeta de cajas se verifica en `/temas/` (ya no está entre los 4 de la portada). Las 17 fichas cumplen primer ejemplo antes de 1.700 px y altura menor de 9.000 px (sin relajar).
+- **Paquete jurídico** (`docs/26`) reescrito: 17 URLs de fichas, simulador, orientador, 4 plantillas con puerta y secciones, 51 preguntas, 104 filas de cotejo.
+- **Verificación:** `pnpm check` exit 0 (154 pruebas Vitest); `pnpm test:e2e` exit 0 (100); `pnpm test:e2e:prod` exit 0 (5). Capturas en `/tmp/claude-501/screens/final-*.png`.

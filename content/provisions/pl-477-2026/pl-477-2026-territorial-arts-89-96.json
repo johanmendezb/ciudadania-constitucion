@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-territorial-arts-89-96",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "fondos-publicos-regiones"
+    ],
+    "label": "Endeudamiento territorial, vigencias futuras y excedentes del FONPET (arts. 89 a 96)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-territorial-arts-89-96-rad",
+      "provisionId": "pl-477-2026-territorial-arts-89-96",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "58 a 65",
+      "heading": "Endeudamiento territorial",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 270-272"
+    },
+    {
+      "id": "pl-477-2026-territorial-arts-89-96-pon",
+      "provisionId": "pl-477-2026-territorial-arts-89-96",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "85 a 92",
+      "heading": "Endeudamiento territorial",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 499-501"
+    },
+    {
+      "id": "pl-477-2026-territorial-arts-89-96-apr",
+      "provisionId": "pl-477-2026-territorial-arts-89-96",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "88 a 95",
+      "heading": "Endeudamiento territorial",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 76-79"
+    },
+    {
+      "id": "pl-477-2026-territorial-arts-89-96-seg",
+      "provisionId": "pl-477-2026-territorial-arts-89-96",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "89 a 96",
+      "heading": "Endeudamiento territorial",
+      "fullText": null,
+      "plainSummary": "Cita (p. 112-113, OCR): ninguna entidad territorial podrá contratar nuevo crédito si \"su relación intereses/ahorro operacional supere el 60% o su relación saldo de la deuda/ingresos corrientes supere el 140%\". Los recursos de crédito se destinan a inversión, salvo excepciones. Regula vigencias futuras (autorización de transición limitada al 20% del presupuesto), titularización de rentas con tope del 10% de los flujos y uso de excedentes del FONPET si el pasivo pensional está cubierto o \"adecuadamente financiado\". Los arts. 91 a 95 figuran como normas orgánicas en el art. 160.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 112-115"
+    }
+  ]
+}

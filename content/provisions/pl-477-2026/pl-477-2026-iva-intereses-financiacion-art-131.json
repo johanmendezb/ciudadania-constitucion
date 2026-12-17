@@ -1,0 +1,38 @@
+{
+  "provision": {
+    "id": "pl-477-2026-iva-intereses-financiacion-art-131",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "iva-lo-que-compro"
+    ],
+    "label": "Intereses de financiación del vendedor fuera de la base del IVA"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-iva-intereses-financiacion-art-131-apr",
+      "provisionId": "pl-477-2026-iva-intereses-financiacion-art-131",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "131",
+      "heading": "Intereses de financiación y base del IVA",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 124"
+    },
+    {
+      "id": "pl-477-2026-iva-intereses-financiacion-art-131-seg",
+      "provisionId": "pl-477-2026-iva-intereses-financiacion-art-131",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "131",
+      "heading": "Intereses de financiación y base del IVA",
+      "fullText": null,
+      "plainSummary": "Cita (p. 164, OCR): \"Tampoco formarán parte de la base gravable del impuesto sobre las ventas IVA, los intereses derivados de la financiación otorgada directamente por el vendedor ... no podrá superar cincuenta (50) unidades de valor tributario (UVT) de beneficio por persona al año.\" No se localizó en la ponencia de primer debate ni en el radicado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 164"
+    }
+  ]
+}

@@ -12,14 +12,25 @@ const SOURCE_BASIS_OCR = new Set(["src-camara-texto-aprobado-primer-debate-pdf",
 describe("content/topics (fichas ciudadanas)", () => {
   const topics = loadAllTopics();
 
-  it("hay seis fichas, validadas por Zod, en borrador y verificadas el 17-12-2026", () => {
+  it("hay 17 fichas (8 del eje Estado y 9 del eje Bolsillo), validadas por Zod, en borrador y verificadas el 17-12-2026", () => {
     expect(topics.map((t) => t.slug).sort()).toEqual([
+      "arancel-judicial-habeas-data",
       "articulo-7-facultades-extraordinarias",
+      "austeridad-empleo-contratos-estado",
       "cajas-de-compensacion",
+      "combustibles-energia",
       "cotizacion-salud-por-tramos",
+      "dian-nuevos-poderes",
       "exoneracion-aportes-3-smlmv",
+      "fondos-publicos-regiones",
+      "impuestos-cigarrillos-cerveza-bebidas-vehiculos",
+      "iva-lo-que-compro",
+      "plataformas-compras-exterior",
       "renta-personas-naturales",
+      "seguridad-social-salud-pensiones-cesante",
       "sobretasa-de-renta",
+      "tenderos-pequenos-negocios",
+      "venta-activos-estado",
     ]);
     for (const t of topics) {
       expect(t.editorialStatus, t.id).toBe("draft");
@@ -85,6 +96,84 @@ describe("content/topics (fichas ciudadanas)", () => {
     void body;
     expect(TopicFrontmatter.safeParse(fm).success).toBe(true);
     expect(TopicFrontmatter.safeParse({ ...fm, claimIds: ["c1"] }).success).toBe(true);
+  });
+});
+
+describe("ejes del sitio (D-034)", () => {
+  const topics = loadAllTopics();
+  const byAxis = (axis: string) => topics.filter((t) => t.axis === axis).sort((a, b) => a.priority - b.priority);
+
+  it("cada eje tiene prioridades 1..n sin repetir ni saltos", () => {
+    for (const axis of ["estado", "bolsillo"]) {
+      const list = byAxis(axis);
+      expect(list.map((t) => t.priority), axis).toEqual(list.map((_, i) => i + 1));
+    }
+    expect(byAxis("estado")).toHaveLength(8);
+    expect(byAxis("bolsillo")).toHaveLength(9);
+  });
+
+  it("el articulo 7 es la primera ficha del eje Estado, con su pregunta, sus perfiles y sus cuatro versiones", () => {
+    const a7 = byAxis("estado")[0]!;
+    expect(a7.slug).toBe("articulo-7-facultades-extraordinarias");
+    expect(a7.question).toBe("¿Qué poderes le daría al Presidente?");
+    expect(a7.profiles).toEqual(expect.arrayContaining(["ciudadano", "servidor-publico", "trabajador"]));
+    const versions = reg.provisionVersions.filter((v) => v.provisionId === "pl-477-2026-art-7-facultades-extraordinarias");
+    expect(versions.map((v) => v.legislativeVersionId).sort()).toEqual([
+      "pl-477-2026-aprobado-primer-debate",
+      "pl-477-2026-ponencia-primer-debate",
+      "pl-477-2026-ponencia-segundo-debate",
+      "pl-477-2026-radicado",
+    ]);
+    const loc = Object.fromEntries(versions.map((v) => [v.legislativeVersionId.replace("pl-477-2026-", ""), v.sourceLocator]));
+    expect(loc).toEqual({ radicado: "p. 219-221 (folios 219-220)", "ponencia-primer-debate": "p. 424-425", "aprobado-primer-debate": "p. 5-7", "ponencia-segundo-debate": "p. 30-32" });
+    // sin inventar texto: solo la version de segundo debate esta transcrita
+    expect(versions.filter((v) => v.fullText !== null).map((v) => v.legislativeVersionId)).toEqual(["pl-477-2026-ponencia-segundo-debate"]);
+    const apr = versions.find((v) => v.legislativeVersionId === "pl-477-2026-aprobado-primer-debate")!;
+    expect(apr.changesFromPrevious ?? "").toMatch(/parágrafo 9/);
+  });
+
+  it("el articulo 7 tiene un ejemplo de ciudadano y uno sobre lo que NO permite respecto de la JEP", () => {
+    const a7 = topics.find((t) => t.slug === "articulo-7-facultades-extraordinarias")!;
+    expect(a7.examples.some((e) => /ciudadan/i.test(e.persona))).toBe(true);
+    expect(a7.examples.some((e) => /JEP/.test(e.persona) && /NO permite/.test(e.takeaway))).toBe(true);
+    expect(a7.pending.filter((p) => p.startsWith("Pregunta abierta")).length).toBeGreaterThanOrEqual(5);
+  });
+
+  it("todo tema del eje Estado o Bolsillo tiene su disposicion principal en el texto aprobado en primer debate (estado derivado)", () => {
+    const aprobado = new Set(reg.provisionVersions.filter((v) => v.legislativeVersionId === "pl-477-2026-aprobado-primer-debate").map((v) => v.provisionId));
+    const sinPrimerDebate = topics.filter((t) => !t.provisionIds.some((id) => aprobado.has(id))).map((t) => t.slug);
+    // combustibles incluye la contribucion a la energia, nueva en segundo debate, pero tiene IVA y carbono en primer debate
+    expect(sinPrimerDebate).toEqual([]);
+    expect(aprobado.has(topics.find((t) => t.slug === "articulo-7-facultades-extraordinarias")!.provisionIds[0]!)).toBe(true);
+  });
+
+  it("las fichas de impuestos de consumo aclaran que el traslado al precio no es automatico", () => {
+    for (const slug of ["iva-lo-que-compro", "impuestos-cigarrillos-cerveza-bebidas-vehiculos", "plataformas-compras-exterior", "combustibles-energia"]) {
+      const t = topics.find((x) => x.slug === slug)!;
+      expect(t.axis, slug).toBe("bolsillo");
+      expect(t.profiles, slug).toContain("hogar");
+      expect(t.notMeaning.join(" "), slug).toMatch(/no es(?:tá)? autom|no es una alza autom|automátic/i);
+    }
+  });
+
+  it("la ficha de IVA aclara que el GMF no cambia de tarifa y que el IVA general no sube", () => {
+    const t = topics.find((x) => x.slug === "iva-lo-que-compro")!;
+    expect((t.notMeaning.join(" ") + t.summary).toLowerCase()).toMatch(/cuatro por mil/);
+    expect(t.notMeaning.join(" ")).toMatch(/19%/);
+  });
+
+  it("las fichas de Estado explican que las facultades son potestativas o que las metas no ordenan despidos", () => {
+    const dian = topics.find((x) => x.slug === "dian-nuevos-poderes")!;
+    expect(dian.notMeaning.join(" ")).toMatch(/potestativa/);
+    const aus = topics.find((x) => x.slug === "austeridad-empleo-contratos-estado")!;
+    expect(aus.notMeaning.join(" ")).toMatch(/no ordenan despedir/);
+  });
+
+  it("las fichas no presentan hipotesis como hechos: toda ficha con lectura de interpretacion la etiqueta en pendientes o notMeaning", () => {
+    for (const t of topics) {
+      const all = (t.notMeaning.join(" ") + " " + t.pending.join(" ") + " " + t.body).toLowerCase();
+      expect(all, t.id).toMatch(/no es ley|no es norma vigente|no es una|nada de esto es ley|no es lo mismo/);
+    }
   });
 });
 

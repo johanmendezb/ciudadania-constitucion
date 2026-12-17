@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-combustibles-arts-66-68-carbono",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "combustibles-energia"
+    ],
+    "label": "Impuesto al carbono para gasolina y ACPM"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-combustibles-arts-66-68-carbono-rad",
+      "provisionId": "pl-477-2026-combustibles-arts-66-68-carbono",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "53 a 55",
+      "heading": "Impuesto al carbono",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 260-261"
+    },
+    {
+      "id": "pl-477-2026-combustibles-arts-66-68-carbono-pon",
+      "provisionId": "pl-477-2026-combustibles-arts-66-68-carbono",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "63 a 65",
+      "heading": "Impuesto al carbono",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 469-470"
+    },
+    {
+      "id": "pl-477-2026-combustibles-arts-66-68-carbono-apr",
+      "provisionId": "pl-477-2026-combustibles-arts-66-68-carbono",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "67 a 69",
+      "heading": "Impuesto al carbono",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 57-58"
+    },
+    {
+      "id": "pl-477-2026-combustibles-arts-66-68-carbono-seg",
+      "provisionId": "pl-477-2026-combustibles-arts-66-68-carbono",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "66 a 68",
+      "heading": "Impuesto al carbono",
+      "fullText": null,
+      "plainSummary": "Cita (p. 85-88, OCR, tarifas confirmadas en imagen): \"0,97 UVT por tonelada de carbono equivalente para el año 2027, 1,27 UVT para 2028 y 1,57 UVT para 2029 y 1,87 UVT para 2030 en adelante\". Define tarifas por galón de gasolina y ACPM en fracciones de UVT que crecen cada año hasta 2030.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 85-88"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "ruleId": "*",
+ "slots": {
+  "campos": "text",
+  "version": "text"
+ },
+ "calculation": [],
+ "entries": [
+  {
+   "outcomeCode": "datos_faltantes",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Faltan datos para calcular: {campos}. No inventamos un resultado con datos incompletos.",
+   "summary": "Faltan datos para calcular; no se inventa un resultado.",
+   "calculation": [
+    "No se calculó nada: faltan datos."
+   ]
+  },
+  {
+   "outcomeCode": "datos_invalidos",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Revisa estos datos: {campos}. Escribe números válidos, sin signos negativos.",
+   "summary": "Algún dato no es válido.",
+   "calculation": [
+    "No se calculó nada: hay datos no válidos."
+   ]
+  },
+  {
+   "outcomeCode": "version_no_cargada",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Todavía no tenemos esta regla cargada para {version}, así que no la calculamos.",
+   "summary": "La regla no está cargada para esta versión.",
+   "calculation": [
+    "No se calculó nada: falta la fuente de esta versión."
+   ]
+  }
+ ]
+}

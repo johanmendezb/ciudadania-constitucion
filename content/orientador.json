@@ -1,0 +1,288 @@
+{
+  "heading": "¿Qué intentas resolver?",
+  "intro": "Responde unas pocas preguntas. El resultado es una orientación general: no es asesoría jurídica y no dice que una vía procede. Nada de lo que respondes sale de tu navegador ni se guarda.",
+  "goals": [
+    {
+      "id": "entender",
+      "label": "Quiero entender una propuesta que todavía se discute",
+      "hint": "Un proyecto de ley que sigue en el Congreso."
+    },
+    {
+      "id": "peticion",
+      "label": "Quiero pedirle una explicación o una actuación a una entidad",
+      "hint": "Información, copias o una respuesta de una autoridad."
+    },
+    {
+      "id": "tutela",
+      "label": "Me están afectando un derecho fundamental en un caso concreto",
+      "hint": "Algo que te pasó a ti y que está ocurriendo o es inminente."
+    },
+    {
+      "id": "norma",
+      "label": "Quiero cuestionar una norma frente a la Constitución",
+      "hint": "Una ley o un artículo que consideras contrario a la Constitución."
+    },
+    {
+      "id": "no-se",
+      "label": "No sé qué necesito",
+      "hint": "Te damos una explicación neutral y te sugerimos revisar con una persona."
+    }
+  ],
+  "questions": {
+    "concrete": {
+      "legend": "¿Lo que quieres cuestionar es una situación que te pasó a ti o una ley en general?",
+      "options": [
+        {
+          "id": "concreta",
+          "label": "Una situación concreta que me pasó a mí (o a alguien a quien represento)"
+        },
+        {
+          "id": "general",
+          "label": "Una ley o un proyecto de ley en general"
+        },
+        {
+          "id": "no-se",
+          "label": "No estoy seguro o segura"
+        }
+      ]
+    },
+    "motive": {
+      "legend": "¿Qué te preocupa de la norma?",
+      "options": [
+        {
+          "id": "desacuerdo",
+          "label": "No me gusta la reforma o me parece injusta, costosa o inconveniente"
+        },
+        {
+          "id": "contradiccion",
+          "label": "Creo que un texto concreto contradice un artículo concreto de la Constitución"
+        },
+        {
+          "id": "jep",
+          "label": "Me dijeron que el artículo 7 puede acabar con la JEP o con otra entidad autónoma"
+        },
+        {
+          "id": "no-se",
+          "label": "No estoy seguro o segura"
+        }
+      ]
+    },
+    "exact": {
+      "legend": "¿Tienes el texto exacto de la norma y la publicación oficial donde aparece?",
+      "options": [
+        {
+          "id": "si",
+          "label": "Sí, tengo el texto exacto y su publicación oficial"
+        },
+        {
+          "id": "no",
+          "label": "No, solo sé más o menos qué dice"
+        }
+      ]
+    }
+  },
+  "routes": {
+    "observacion-ponentes": {
+      "label": "Observaciones a ponentes",
+      "description": "Escribe a los ponentes o a las comisiones sobre artículos concretos, mientras el proyecto está en trámite."
+    },
+    "derecho-peticion": {
+      "label": "Derecho de petición",
+      "description": "Pide información o una respuesta a una autoridad, con base en el art. 23 de la Constitución."
+    },
+    "tutela": {
+      "label": "Borrador de tutela",
+      "description": "Solo para una situación concreta; primero se revisan unas preguntas."
+    },
+    "accion-publica": {
+      "label": "Demanda de acción pública",
+      "description": "Solo contra una norma vigente con texto oficial publicado."
+    }
+  },
+  "leaves": {
+    "sin-respuesta": {
+      "title": "Elige qué intentas resolver",
+      "explanation": [
+        "Cuando elijas una opción verás una orientación y, si aplica, los borradores que puedes preparar."
+      ],
+      "sourceIds": []
+    },
+    "entender-en-tramite": {
+      "title": "Posible ruta: participar mientras el proyecto está en el Congreso",
+      "explanation": [
+        "Un proyecto en trámite todavía no es norma. Mientras se discute puedes informarte, escribir a los ponentes o a las comisiones sobre artículos concretos, contactar a representantes y senadores, y pedir información a las autoridades.",
+        "La plataforma puede preparar un borrador de observaciones o de derecho de petición. Tú lo revisas, lo firmas y lo envías: la plataforma no presenta nada por ti."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-constitucion-1991"
+      ]
+    },
+    "entender-vigente": {
+      "title": "Posible ruta: pedir información",
+      "explanation": [
+        "Según el estado registrado en esta plataforma, la ley ya fue sancionada y publicada oficialmente. Las observaciones a ponentes ya no aplican porque el trámite terminó.",
+        "Puedes seguir informándote en las fuentes oficiales y pedir información a una autoridad con un derecho de petición. Verifica siempre la vigencia en la fuente oficial."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-ley-1755-2015"
+      ]
+    },
+    "peticion-posible": {
+      "title": "Posible ruta: derecho de petición",
+      "explanation": [
+        "Toda persona puede presentar peticiones respetuosas a las autoridades y obtener una respuesta (Constitución, art. 23). La Ley 1755 de 2015 regula su contenido y sus términos.",
+        "Sirve para pedir información, copias de documentos o una actuación concreta. No obliga a la autoridad a responder lo que tú quieres, sino a responder de fondo y a tiempo."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-constitucion-1991",
+        "src-secretariasenado-ley-1755-2015"
+      ]
+    },
+    "tutela-faltan-datos": {
+      "title": "Información insuficiente para orientarte sobre la tutela",
+      "explanation": [
+        "La tutela protege derechos fundamentales en una situación concreta, actual y de una persona determinada. No sirve para cuestionar una ley en abstracto.",
+        "Antes de seguir, piensa si lo que quieres cuestionar es algo que te pasó a ti o una ley en general. Si dudas, consulta con un consultorio jurídico o un abogado."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-decreto-2591-1991"
+      ]
+    },
+    "tutela-abstracta": {
+      "title": "La tutela no parece la vía adecuada",
+      "explanation": [
+        "La tutela no es el mecanismo para pedir en abstracto que se anule o se cambie una ley: el Decreto 2591 de 1991 (art. 6) dice que no procede contra actos de carácter general, impersonal y abstracto.",
+        "Si lo que quieres es cuestionar una ley o un proyecto, hay otras vías. Mientras el proyecto está en trámite puedes participar ante el Congreso. Cuando exista una norma vigente podría estudiarse una acción pública de inconstitucionalidad. Si más adelante te ocurre algo concreto que afecta tus derechos, se podría estudiar entonces una tutela."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-decreto-2591-1991",
+        "src-secretariasenado-decreto-2067-1991"
+      ],
+      "warning": "La plataforma no genera una tutela contra una ley en abstracto."
+    },
+    "tutela-posible": {
+      "title": "Posible ruta: revisar si una tutela podría ser la vía",
+      "explanation": [
+        "Una tutela podría estudiarse si hay una situación concreta, una autoridad o un particular que actúa u omite, un derecho fundamental afectado o amenazado, una afectación actual, la falta de otro medio eficaz (o un perjuicio irremediable) y se actúa en un tiempo razonable.",
+        "Antes de generar un borrador te haremos unas preguntas sobre esos puntos. Si no se cumplen, te explicaremos por qué y qué otras vías hay. Un juez es quien decide si procede."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-constitucion-1991",
+        "src-secretariasenado-decreto-2591-1991"
+      ]
+    },
+    "norma-faltan-datos": {
+      "title": "Información insuficiente",
+      "explanation": [
+        "Para orientarte necesitamos saber qué te preocupa de la norma. Una acción pública necesita un cargo concreto: explicar cómo un texto exacto contradice una regla constitucional concreta.",
+        "Mientras decides, puedes informarte con las fichas del sitio y pedir información con un derecho de petición."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-decreto-2067-1991"
+      ]
+    },
+    "norma-desacuerdo": {
+      "title": "No parece la vía adecuada: el desacuerdo con una reforma no es un cargo de inconstitucionalidad",
+      "explanation": [
+        "Que una reforma no te guste, o te parezca injusta, costosa o inconveniente, es una opinión legítima, pero no basta para una acción pública. La Corte Constitucional estudia si un texto contradice una regla de la Constitución, no si la política pública es conveniente.",
+        "Un cargo debe ser claro, cierto, específico, pertinente y suficiente. La pertinencia exige un argumento constitucional y no una crítica política, económica o de conveniencia.",
+        "Para expresar tu desacuerdo hay otras vías: participar ante el Congreso mientras el proyecto está en trámite, pedir información y contactar a representantes y senadores."
+      ],
+      "sourceIds": [
+        "src-cc-c-1052-2001",
+        "src-cc-c-173-2017",
+        "src-cc-c-056-2021"
+      ],
+      "warning": "Tu opinión es válida, pero por sí sola no es un cargo."
+    },
+    "norma-jep": {
+      "title": "Una aclaración: el artículo 7 no permite acabar con la JEP",
+      "explanation": [
+        "Del artículo 7 del proyecto no se desprende una autorización para abolir la Jurisdicción Especial para la Paz. La JEP tiene su fundamento en el Acto Legislativo 01 de 2017 y se define oficialmente como una jurisdicción transitoria, independiente y autónoma; no es una dependencia ordinaria del Gobierno.",
+        "El artículo 150 numeral 10 de la Constitución prohíbe delegar en el Ejecutivo la expedición de leyes estatutarias, leyes orgánicas y códigos. Una autorización para reorganizar la administración nacional no equivale a poder disolver una jurisdicción creada por la Constitución. La Corte Constitucional (sentencia C-674 de 2017) reconoció la autonomía administrativa, presupuestal y técnica de la JEP.",
+        "Esto no significa que cualquier ajuste relacionado con la JEP sea imposible: significa que no debe afirmarse que el artículo 7 le permita al Presidente disolverla. Esta es una explicación general con fuentes oficiales; la revisión jurídica de este contenido está pendiente.",
+        "Si te preocupa el artículo 7, puedes escribir a los ponentes o pedir información sobre qué entidades quedarían comprendidas."
+      ],
+      "sourceIds": [
+        "src-jep-actos-legislativos",
+        "src-jep-marco-normativo",
+        "src-cc-c-674-2017",
+        "src-funcionpublica-constitucion-art150"
+      ],
+      "warning": "No es correcto decir que el artículo 7 le permite al Presidente acabar con la JEP."
+    },
+    "accion-publica-bloqueada": {
+      "title": "La acción pública no está disponible: todavía no hay una norma vigente",
+      "explanation": [
+        "La acción pública de inconstitucionalidad se dirige contra normas vigentes: una ley sancionada y publicada oficialmente. Un proyecto de ley en trámite todavía no es norma, y el texto puede cambiar o no aprobarse. Un artículo aprobado en una cámara tampoco es parte de la ley final.",
+        "Según el estado registrado en esta plataforma, este proyecto no cuenta con sanción presidencial y publicación oficial registradas, por eso esta vía está bloqueada. Cuando eso cambie, se habilitará la vía solo si además hay un texto oficial publicado y verificado.",
+        "Mientras tanto puedes participar: escribir a los ponentes o a las comisiones sobre artículos concretos y pedir información a las autoridades."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-constitucion-1991",
+        "src-secretariasenado-decreto-2067-1991"
+      ],
+      "warning": "La plataforma no genera una acción pública contra un proyecto en trámite."
+    },
+    "accion-publica-sin-texto": {
+      "title": "Información insuficiente: falta el objeto de la demanda",
+      "explanation": [
+        "Una demanda de acción pública debe señalar las normas acusadas y transcribirlas literalmente o aportar la publicación oficial (Decreto 2067 de 1991, art. 2). Sin el texto exacto y su publicación no se puede preparar un borrador.",
+        "Consigue el texto oficial publicado y vuelve. Mientras tanto puedes pedir la información con un derecho de petición."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-decreto-2067-1991"
+      ]
+    },
+    "accion-publica-texto-pendiente": {
+      "title": "Información insuficiente",
+      "explanation": [
+        "Indica si tienes el texto exacto de la norma y su publicación oficial: son los primeros elementos que exige una demanda de acción pública."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-decreto-2067-1991"
+      ]
+    },
+    "accion-publica-posible": {
+      "title": "Posible ruta: preparar una demanda de acción pública",
+      "explanation": [
+        "Podría estudiarse una acción pública de inconstitucionalidad ante la Corte Constitucional si la norma está dentro de su competencia, existe un cargo claro, cierto, específico, pertinente y suficiente, la norma exacta y su publicación están identificadas, y se revisan los términos para vicios de procedimiento y la cosa juzgada.",
+        "El constructor te guiará por esos elementos. El resultado es un borrador que debes revisar con un abogado o consultorio jurídico; la plataforma no presenta la demanda ni dice que prosperará."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-decreto-2067-1991",
+        "src-secretariasenado-constitucion-1991"
+      ]
+    },
+    "no-se": {
+      "title": "Información insuficiente: una explicación general",
+      "explanation": [
+        "Hay cuatro grandes caminos: participar mientras un proyecto está en el Congreso, pedir información o una actuación a una autoridad con un derecho de petición, estudiar una tutela cuando hay una situación concreta y actual que afecta un derecho fundamental, y estudiar una acción pública de inconstitucionalidad contra una norma vigente.",
+        "Si no sabes cuál necesitas, empieza por entender el tema en las fichas del sitio. Para un caso concreto, una persona abogada o un consultorio jurídico puede orientarte mejor que esta herramienta."
+      ],
+      "sourceIds": [
+        "src-secretariasenado-constitucion-1991"
+      ]
+    }
+  },
+  "tutelaReasons": {
+    "abstracta": "Cuestionar una ley o un proyecto en general no es una situación concreta. La tutela no procede contra actos de carácter general, impersonal y abstracto (Decreto 2591 de 1991, art. 6). Mira las otras rutas.",
+    "sin-alcance": "Indica si lo que quieres cuestionar es una situación concreta que te pasó o una ley en general.",
+    "sin-hechos": "Faltan los hechos: cuenta qué pasó, cuándo y quién, con un poco más de detalle.",
+    "sin-derecho": "Indica cuál derecho fundamental consideras afectado o amenazado.",
+    "sin-responsable": "Indica contra quién se dirige: la autoridad o el particular que actuó o dejó de actuar.",
+    "dano-consumado": "Si el daño ya terminó y no continúa, la tutela normalmente no procede (Decreto 2591 de 1991, art. 6 num. 4). Podrías estudiar otras vías con una persona abogada.",
+    "sin-actualidad": "Indica si la afectación existe todavía o si hay una amenaza cercana.",
+    "subsidiariedad-sin-usar": "Si existe otro medio de defensa que no has usado, normalmente debes usarlo primero, salvo que haya un perjuicio irremediable (Decreto 2591 de 1991, arts. 6 y 8).",
+    "subsidiariedad-sin-explicar": "Indica si hay otros medios de defensa y, si los hay, por qué no son idóneos o eficaces en tu caso.",
+    "inmediatez-sin-razon": "La tutela debe presentarse en un tiempo razonable desde los hechos. Si pasó mucho tiempo sin una razón, es difícil que sea la vía.",
+    "inmediatez-sin-explicar": "Indica cuándo ocurrieron los hechos y, si fue hace tiempo, por qué actúas ahora.",
+    "sin-pretension": "Indica qué le pides al juez: una orden concreta y proporcionada."
+  },
+  "documentGates": {
+    "en-tramite": "No está disponible mientras el proyecto no sea norma vigente. Según el estado registrado, no hay sanción presidencial ni publicación oficial. La acción pública se dirige contra normas vigentes, no contra un proyecto en trámite.",
+    "sin-texto-oficial": "No está disponible: aunque el proyecto figura como vigente, la plataforma no tiene un texto oficial publicado y verificado de la norma. Hace falta la publicación oficial para identificar la norma exacta.",
+    "ya-vigente": "No está disponible: según el estado registrado, el proyecto ya fue sancionado y publicado oficialmente, así que el trámite ante ponentes terminó.",
+    "tutela-no-superada": "Todavía no se cumplen las condiciones para preparar un borrador de tutela. Revisa las preguntas de arriba."
+  }
+}

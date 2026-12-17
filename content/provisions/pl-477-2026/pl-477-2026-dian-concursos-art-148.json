@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-dian-concursos-art-148",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "dian-poderes"
+    ],
+    "label": "Concursos de la DIAN cada tres años"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-dian-concursos-art-148-pon",
+      "provisionId": "pl-477-2026-dian-concursos-art-148",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "140",
+      "heading": "Periodicidad de concursos de la DIAN",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 566"
+    },
+    {
+      "id": "pl-477-2026-dian-concursos-art-148-apr",
+      "provisionId": "pl-477-2026-dian-concursos-art-148",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "148",
+      "heading": "Periodicidad de concursos de la DIAN",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 140"
+    },
+    {
+      "id": "pl-477-2026-dian-concursos-art-148-seg",
+      "provisionId": "pl-477-2026-dian-concursos-art-148",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "148",
+      "heading": "Periodicidad de concursos de la DIAN",
+      "fullText": null,
+      "plainSummary": "Propone que cada tres años se convoque a concurso para la provisión definitiva de los empleos de la planta de personal de la DIAN. Cita (p. 182, OCR): \"Cada tres años se deberá convocar a concurso para la provisión definitiva de los empleos de la planta de personal de la Entidad.\" No estaba en el radicado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 182"
+    }
+  ]
+}

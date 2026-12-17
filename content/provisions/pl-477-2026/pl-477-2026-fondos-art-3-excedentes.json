@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-fondos-art-3-excedentes",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "fondos-publicos-regiones"
+    ],
+    "label": "Excedentes de liquidez de los Fondos Especiales al Tesoro Nacional"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-fondos-art-3-excedentes-rad",
+      "provisionId": "pl-477-2026-fondos-art-3-excedentes",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "3",
+      "heading": "Excedentes de liquidez de fondos especiales",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 215"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-3-excedentes-pon",
+      "provisionId": "pl-477-2026-fondos-art-3-excedentes",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "3",
+      "heading": "Excedentes de liquidez de fondos especiales",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 419"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-3-excedentes-apr",
+      "provisionId": "pl-477-2026-fondos-art-3-excedentes",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "3",
+      "heading": "Excedentes de liquidez de fondos especiales",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 1"
+    },
+    {
+      "id": "pl-477-2026-fondos-art-3-excedentes-seg",
+      "provisionId": "pl-477-2026-fondos-art-3-excedentes",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "3",
+      "heading": "Excedentes de liquidez de fondos especiales",
+      "fullText": null,
+      "plainSummary": "Cita (p. 26, OCR): \"Los excedentes de liquidez de los Fondos Especiales de la Nación generados a 31 de diciembre de cada vigencia fiscal se trasladarán al Tesoro Nacional.\" Solo cuenta el saldo que no esté comprometido ni afectado al pago de obligaciones exigibles. El parágrafo excluye al Sistema General de Seguridad Social en Salud, al Sistema General de Pensiones y a las prestaciones del Sistema de Seguridad Social Integral. Texto igual desde el radicado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 26"
+    }
+  ]
+}

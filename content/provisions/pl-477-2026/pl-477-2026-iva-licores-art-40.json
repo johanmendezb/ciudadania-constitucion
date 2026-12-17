@@ -1,0 +1,65 @@
+{
+  "provision": {
+    "id": "pl-477-2026-iva-licores-art-40",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "iva-lo-que-compro"
+    ],
+    "label": "IVA a la tarifa general para licores, vinos y aperitivos"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-iva-licores-art-40-rad",
+      "provisionId": "pl-477-2026-iva-licores-art-40",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "27",
+      "heading": "IVA sobre licores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 234"
+    },
+    {
+      "id": "pl-477-2026-iva-licores-art-40-pon",
+      "provisionId": "pl-477-2026-iva-licores-art-40",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "36",
+      "heading": "IVA sobre licores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 449-450"
+    },
+    {
+      "id": "pl-477-2026-iva-licores-art-40-apr",
+      "provisionId": "pl-477-2026-iva-licores-art-40",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "40",
+      "heading": "IVA sobre licores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 38"
+    },
+    {
+      "id": "pl-477-2026-iva-licores-art-40-seg",
+      "provisionId": "pl-477-2026-iva-licores-art-40",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "40",
+      "heading": "IVA sobre licores",
+      "fullText": null,
+      "plainSummary": "Cita (p. 66-67, OCR): \"quedarán gravados con el impuesto sobre las ventas a la tarifa general los bienes sujetos al impuesto al consumo de licores, vinos, aperitivos y similares\". Las bebidas alcohólicas artesanales o tradicionales de trapiches paneleros quedan al 5%. Ese párrafo del 5% no está en el radicado ni en la ponencia de primer debate; en el texto aprobado en primer debate no se pudo verificar.",
+      "changesFromPrevious": "Aparece el párrafo del IVA del 5% para licores artesanales o tradicionales. El impuesto al consumo de licores del radicado y de la ponencia de primer debate (arts. 28 y 37) ya no figura en el texto aprobado ni en la ponencia de segundo debate.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 66-67"
+    }
+  ]
+}

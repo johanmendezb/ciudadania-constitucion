@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-consumo-arts-41-44-cigarrillos",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "impuestos-cigarrillos-cerveza-bebidas-vehiculos"
+    ],
+    "label": "Impuesto al consumo de cigarrillos, tabaco y vapeadores"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-consumo-arts-41-44-cigarrillos-rad",
+      "provisionId": "pl-477-2026-consumo-arts-41-44-cigarrillos",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "29 a 32",
+      "heading": "Impuesto al consumo de cigarrillos, tabaco y vapeadores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 236-238"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-41-44-cigarrillos-pon",
+      "provisionId": "pl-477-2026-consumo-arts-41-44-cigarrillos",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "38 a 41",
+      "heading": "Impuesto al consumo de cigarrillos, tabaco y vapeadores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 451-454"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-41-44-cigarrillos-apr",
+      "provisionId": "pl-477-2026-consumo-arts-41-44-cigarrillos",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "41 a 44",
+      "heading": "Impuesto al consumo de cigarrillos, tabaco y vapeadores",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 39-41"
+    },
+    {
+      "id": "pl-477-2026-consumo-arts-41-44-cigarrillos-seg",
+      "provisionId": "pl-477-2026-consumo-arts-41-44-cigarrillos",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "41 a 44",
+      "heading": "Impuesto al consumo de cigarrillos, tabaco y vapeadores",
+      "fullText": null,
+      "plainSummary": "Propone un impuesto específico por cajetilla de veinte unidades, por mililitro de solución de vapeadores y por cada veinte unidades de productos de nicotina oral, con actualización anual por IPC más cuatro puntos. Los arts. 41 a 43 (hecho generador, sujeto pasivo y base) figuran entre los 13 artículos retirados por el Senado según prensa; el 44 (tarifas) quedaba pendiente. El valor vigente de 2026 del impuesto no se leyó. Las tarifas del radicado eran distintas.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 67-70"
+    }
+  ]
+}

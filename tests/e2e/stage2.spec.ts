@@ -59,8 +59,16 @@ test("glosario: siglas expandidas con fuente y sin terminos omitidos", async ({ 
 test("inicio: selector de perfiles, temas y herramientas", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 2, name: "¿Quién eres?" })).toBeVisible();
-  await expect(page.locator('main a[href^="/como-me-afecta/"]')).toHaveCount(7);
-  await expect(page.getByRole("heading", { level: 2, name: "Los temas más importantes" })).toBeVisible();
+  await expect(page.locator('main a[href^="/como-me-afecta/"]')).toHaveCount(8);
+  await expect(page.locator('main a[href^="/como-me-afecta/"]').first()).toContainText("Ciudadano o ciudadana");
+  await expect(page.getByRole("heading", { level: 2, name: "El Estado y tus derechos" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Tu bolsillo" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 3, name: "¿Qué poderes le daría al Presidente?" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Ver los 8 temas/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Ver los 9 temas/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Simula tu caso/ }).first()).toBeVisible();
+  await expect(page.getByRole("link", { name: /Haz algo con esto/ })).toBeVisible();
+  await expect(page.locator('section[aria-labelledby="como-usar"] ol > li')).toHaveCount(4);
   await expect(page.getByRole("heading", { level: 2, name: "Cómo usar esta página" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Ver mis herramientas ciudadanas" })).toBeVisible();
   await expect(page.getByText("No necesitas presentar una tutela para ejercer tu ciudadanía")).toBeVisible();
@@ -114,12 +122,23 @@ test("menu movil: se abre y navega", async ({ page }) => {
 });
 
 const TOPIC_SLUGS = [
+  "arancel-judicial-habeas-data",
   "articulo-7-facultades-extraordinarias",
+  "austeridad-empleo-contratos-estado",
   "cajas-de-compensacion",
-  "renta-personas-naturales",
-  "exoneracion-aportes-3-smlmv",
+  "combustibles-energia",
   "cotizacion-salud-por-tramos",
+  "dian-nuevos-poderes",
+  "exoneracion-aportes-3-smlmv",
+  "fondos-publicos-regiones",
+  "impuestos-cigarrillos-cerveza-bebidas-vehiculos",
+  "iva-lo-que-compro",
+  "plataformas-compras-exterior",
+  "renta-personas-naturales",
+  "seguridad-social-salud-pensiones-cesante",
   "sobretasa-de-renta",
+  "tenderos-pequenos-negocios",
+  "venta-activos-estado",
 ];
 
 test("tema en movil: el primer ejemplo empieza en las primeras dos pantallas y la pagina es escaneable", async ({ page }) => {

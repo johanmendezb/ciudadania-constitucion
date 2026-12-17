@@ -1,0 +1,52 @@
+{
+  "provision": {
+    "id": "pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "iva-lo-que-compro"
+    ],
+    "label": "Derogatoria de exclusiones de IVA (computadores, celulares, software, nube y envíos de bajo valor)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4-pon",
+      "provisionId": "pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "152 num. 4",
+      "heading": "Derogatoria del art. 161, numeral 4",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 568-569"
+    },
+    {
+      "id": "pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4-apr",
+      "provisionId": "pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "161 num. 4",
+      "heading": "Derogatoria del art. 161, numeral 4",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 150"
+    },
+    {
+      "id": "pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4-seg",
+      "provisionId": "pl-477-2026-iva-derogatoria-exclusiones-art-161-num-4",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "161 num. 4",
+      "heading": "Derogatoria del art. 161, numeral 4",
+      "fullText": null,
+      "plainSummary": "Cita (p. 193, OCR): \"A partir del 1 de enero de 2027 los numerales 5, 6, 7 y 16 del artículo 424, el literal j) del artículo 428, el artículo 465, ... los numerales 2 y 3 del artículo 468-1, los numerales 20 y 21 del artículo 476, y el literal d) del artículo 481\". Ningún artículo del proyecto dice expresamente que esos bienes pasan a la tarifa general: es una lectura pendiente de revisión tributaria.",
+      "changesFromPrevious": "La fecha de la derogatoria cambia entre versiones: la ponencia de primer debate y el texto aprobado dicen \"desde el momento de la entrada en vigor\"; la ponencia de segundo debate dice \"a partir del 1 de enero de 2027\". La ponencia de primer debate incluía además el num. 19 del art. 424.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 193"
+    }
+  ]
+}

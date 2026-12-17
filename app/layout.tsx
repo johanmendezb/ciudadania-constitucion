@@ -39,6 +39,7 @@ function navItems(): NavItem[] {
   return [
     { href: "/", label: "Inicio" },
     { href: "/como-me-afecta/", label: "Cómo me afecta" },
+    { href: "/simulador/", label: "Simula tu caso" },
     { href: "/temas/", label: "Temas" },
     { href: "/rutas-ciudadanas/", label: "Herramientas ciudadanas" },
     { href: "/seguimiento/", label: "Seguimiento" },

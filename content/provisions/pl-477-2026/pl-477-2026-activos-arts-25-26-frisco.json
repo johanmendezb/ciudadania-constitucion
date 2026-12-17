@@ -1,0 +1,37 @@
+{
+  "provision": {
+    "id": "pl-477-2026-activos-arts-25-26-frisco",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "venta-activos-estado"
+    ],
+    "label": "Portafolio del FRISCO y destinación de bienes de extinción de dominio"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-activos-arts-25-26-frisco-apr",
+      "provisionId": "pl-477-2026-activos-arts-25-26-frisco",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "25 y 26",
+      "heading": "FRISCO y bienes de extinción de dominio",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-activos-arts-25-26-frisco-seg",
+      "provisionId": "pl-477-2026-activos-arts-25-26-frisco",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "25 y 26",
+      "heading": "FRISCO y bienes de extinción de dominio",
+      "fullText": null,
+      "plainSummary": "Regula el portafolio del FRISCO y reparte los bienes de extinción de dominio: 25% Rama Judicial, 25% Fiscalía, 10% Policía Judicial, 5% Defensoría y 35% Gobierno, \"teniendo como prioridad la reparación de las víctimas y el pago de servicio de la deuda\" (p. 51, OCR). La numeración y las páginas en el radicado y en la ponencia de primer debate no se verificaron.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 49-51"
+    }
+  ]
+}

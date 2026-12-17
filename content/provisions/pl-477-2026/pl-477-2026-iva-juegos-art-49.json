@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-iva-juegos-art-49",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "iva-lo-que-compro"
+    ],
+    "label": "IVA a juegos de suerte y azar por internet"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-iva-juegos-art-49-rad",
+      "provisionId": "pl-477-2026-iva-juegos-art-49",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "41",
+      "heading": "IVA a juegos por internet",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 247-248"
+    },
+    {
+      "id": "pl-477-2026-iva-juegos-art-49-pon",
+      "provisionId": "pl-477-2026-iva-juegos-art-49",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "46",
+      "heading": "IVA a juegos por internet",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 459-460"
+    },
+    {
+      "id": "pl-477-2026-iva-juegos-art-49-apr",
+      "provisionId": "pl-477-2026-iva-juegos-art-49",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "49",
+      "heading": "IVA a juegos por internet",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 47"
+    },
+    {
+      "id": "pl-477-2026-iva-juegos-art-49-seg",
+      "provisionId": "pl-477-2026-iva-juegos-art-49",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "49",
+      "heading": "IVA a juegos por internet",
+      "fullText": null,
+      "plainSummary": "Cita (p. 75-76, OCR): el literal e) del art. 420 queda \"La circulación, venta u operación de juegos de suerte y azar, con excepción de las loterías\"; base gravable para los juegos operados exclusivamente por internet: ingresos brutos del juego (GGR). Es responsable el operador \"así opere desde el exterior\". Cambia las bases mensuales de los juegos localizados en UVT. En el radicado la base era el depósito, no el GGR.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 75-76"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "provision": {
+    "id": "pl-477-2026-iva-cero-art-48",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "iva-lo-que-compro"
+    ],
+    "label": "Piloto \"IVA Cero\" para hogares focalizados (reemplaza a EfectIVA del radicado)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-iva-cero-art-48-rad",
+      "provisionId": "pl-477-2026-iva-cero-art-48",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "38 a 40 (EfectIVA)",
+      "heading": "Plan piloto de no cobro del IVA",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 241-247"
+    },
+    {
+      "id": "pl-477-2026-iva-cero-art-48-pon",
+      "provisionId": "pl-477-2026-iva-cero-art-48",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "45",
+      "heading": "Plan piloto de no cobro del IVA",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "changesFromPrevious": "El radicado traía EfectIVA (devolución del IVA a hogares pobres y vulnerables desde 2028, arts. 38 a 40). Desde la ponencia de primer debate ya no existe y se propone en su lugar este piloto.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 457-459"
+    },
+    {
+      "id": "pl-477-2026-iva-cero-art-48-apr",
+      "provisionId": "pl-477-2026-iva-cero-art-48",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "48",
+      "heading": "Plan piloto de no cobro del IVA",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 45-47"
+    },
+    {
+      "id": "pl-477-2026-iva-cero-art-48-seg",
+      "provisionId": "pl-477-2026-iva-cero-art-48",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "48",
+      "heading": "Plan piloto de no cobro del IVA",
+      "fullText": null,
+      "plainSummary": "Cita (p. 73-75, OCR): el Gobierno puede ejecutar \"un plan piloto de no cobro del impuesto sobre las ventas\", hasta un límite acumulado mensual de tres (3) UVT por persona, para personas en pobreza extrema, pobreza o vulnerabilidad; debe iniciar dentro de los dieciocho meses siguientes a la vigencia y dura 12 meses; la participación de los vendedores es voluntaria.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 73-75"
+    }
+  ]
+}

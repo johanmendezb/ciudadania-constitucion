@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-tenderos-arts-136-139-facturacion",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "tenderos-pequenos-negocios"
+    ],
+    "label": "Sanciones por facturar mal o no facturar y clausura"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-tenderos-arts-136-139-facturacion-pon",
+      "provisionId": "pl-477-2026-tenderos-arts-136-139-facturacion",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "127 a 130",
+      "heading": "Sanciones de facturación",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 545-546"
+    },
+    {
+      "id": "pl-477-2026-tenderos-arts-136-139-facturacion-apr",
+      "provisionId": "pl-477-2026-tenderos-arts-136-139-facturacion",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "136 a 139",
+      "heading": "Sanciones de facturación",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 129-130"
+    },
+    {
+      "id": "pl-477-2026-tenderos-arts-136-139-facturacion-seg",
+      "provisionId": "pl-477-2026-tenderos-arts-136-139-facturacion",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "136 a 139",
+      "heading": "Sanciones de facturación",
+      "fullText": null,
+      "plainSummary": "Cita (p. 170-172, OCR): expedir factura sin requisitos tendría \"una sanción del cinco por ciento (5%) del valor de las operaciones facturadas ... sin exceder de 3.500 UVT\"; no facturar, \"la mayor entre\" el 5% de los ingresos netos del mes anterior o el 5% de la mediana de la actividad; clausura de tres días y el doble en caso de reincidencia (art. 139). Los arts. 138 y 139 figuran como aprobados en el Senado; el 136 y el 137 no tienen voto reportado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 170-172"
+    }
+  ]
+}

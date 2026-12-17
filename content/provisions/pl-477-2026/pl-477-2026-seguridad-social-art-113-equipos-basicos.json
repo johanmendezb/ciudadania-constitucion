@@ -1,0 +1,38 @@
+{
+  "provision": {
+    "id": "pl-477-2026-seguridad-social-art-113-equipos-basicos",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "seguridad-social-salud-pensiones-cesante"
+    ],
+    "label": "Equipos Básicos de Salud: evaluación, reducción, reorganización o suspensión"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-seguridad-social-art-113-equipos-basicos-apr",
+      "provisionId": "pl-477-2026-seguridad-social-art-113-equipos-basicos",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "113",
+      "heading": "Equipos Básicos de Salud",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 112"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-113-equipos-basicos-seg",
+      "provisionId": "pl-477-2026-seguridad-social-art-113-equipos-basicos",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "113",
+      "heading": "Equipos Básicos de Salud",
+      "fullText": null,
+      "plainSummary": "Cita (p. 151, OCR): el Ministerio de Salud \"podrá evaluar los Equipos Básicos de Salud (EBS) financiados con recursos del Presupuesto General de la Nación con el fin de decidir su reducción, reorganización o suspensión, con base en la efectividad del programa\". Ordena la pérdida de efectos de los actos administrativos y la liberación de los recursos pendientes de giro, que se reorientan a financiar la UPC. No suprime por sí mismo los equipos que ya funcionan. No estaba en el radicado ni en la ponencia de primer debate.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 151"
+    }
+  ]
+}

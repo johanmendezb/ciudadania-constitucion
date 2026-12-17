@@ -1,0 +1,153 @@
+{
+  "id": "derecho-peticion",
+  "docType": "derecho-peticion",
+  "title": "Derecho de petición para pedir información a una autoridad",
+  "summary": "Petición respetuosa a una autoridad (por ejemplo, el Congreso o un ministerio) para que responda preguntas o entregue información sobre artículos del proyecto.",
+  "version": "1.0.0",
+  "editorialStatus": "legal_review",
+  "gate": "none",
+  "legalBasis": [
+    {
+      "label": "Constitución Política, art. 23: toda persona puede presentar peticiones respetuosas a las autoridades y obtener pronta resolución.",
+      "sourceId": "src-secretariasenado-constitucion-1991"
+    },
+    {
+      "label": "Ley 1755 de 2015, arts. 13, 14 y 16: objeto del derecho de petición (incluye requerir información y copias de documentos), términos de respuesta y contenido mínimo de la petición.",
+      "sourceId": "src-secretariasenado-ley-1755-2015"
+    }
+  ],
+  "sourceIds": [
+    "src-secretariasenado-constitucion-1991",
+    "src-secretariasenado-ley-1755-2015"
+  ],
+  "sourceRequirements": [
+    "La Ley 1755 de 2015 (art. 16) pide, entre otros, el nombre completo, el documento de identidad y la dirección donde recibirás respuesta; complétalos en el archivo que descargas.",
+    "Los plazos de respuesta están en el art. 14 de la Ley 1755 de 2015; verifícalos en la fuente y en la entidad, porque pueden variar según el tipo de petición y la norma especial aplicable.",
+    "Una petición no obliga a la autoridad a responder lo que quieres, sino a responder de fondo y a tiempo."
+  ],
+  "notices": [
+    "Una petición de información no es una queja ni una demanda. Sé concreto: una pregunta por artículo suele recibir mejor respuesta.",
+    "No escribas aquí tu nombre, cédula ni dirección: se piden como espacios en blanco en el archivo que descargas."
+  ],
+  "fields": [
+    {
+      "id": "autoridad",
+      "label": "¿A qué autoridad le pides la información?",
+      "help": "Escribe el nombre de la entidad que tendría la información. Ejemplos: Ministerio de Hacienda y Crédito Público; Secretaría General de la Cámara de Representantes; Secretaría General del Senado de la República.",
+      "kind": "text",
+      "required": true,
+      "userWords": false,
+      "placeholder": "Nombre de la entidad"
+    },
+    {
+      "id": "articulos",
+      "label": "Artículos del proyecto",
+      "help": "Elige los artículos sobre los que pides información. Se citan con la versión del texto y su fuente oficial.",
+      "kind": "articles",
+      "required": true,
+      "userWords": false
+    },
+    {
+      "id": "solicitudes",
+      "label": "¿Qué información pides?",
+      "help": "Marca las que te sirvan. Las frases se adaptan a los artículos que elijas.",
+      "kind": "multi",
+      "required": true,
+      "userWords": false,
+      "options": [
+        {
+          "value": "entidades",
+          "label": "Cuáles entidades u organismos quedarían comprendidos o afectados por cada uno de los artículos indicados, con su fundamento normativo."
+        },
+        {
+          "value": "estudios",
+          "label": "Los estudios técnicos, análisis fiscales o de impacto que sustentan cada uno de los artículos indicados."
+        },
+        {
+          "value": "antecedentes",
+          "label": "La exposición de motivos, los antecedentes y las modificaciones que tuvo cada artículo indicado entre versiones del proyecto."
+        },
+        {
+          "value": "conceptos",
+          "label": "Los conceptos que hayan emitido entidades del Estado sobre los artículos indicados."
+        },
+        {
+          "value": "tramite",
+          "label": "El estado de trámite de los artículos indicados y la versión del texto que se está votando."
+        },
+        {
+          "value": "norma-vigente",
+          "label": "El texto de la norma vigente que cada artículo indicado modificaría o derogaría."
+        }
+      ]
+    },
+    {
+      "id": "solicitud_propia",
+      "label": "Otras preguntas o solicitudes (opcional)",
+      "help": "Escribe con tus palabras otra información que necesites. Una pregunta clara por línea.",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true
+    },
+    {
+      "id": "motivo",
+      "label": "¿Para qué necesitas la información? (opcional)",
+      "help": "No es obligatorio explicarlo, pero ayuda a la autoridad a entender qué buscas. No incluyas datos sensibles tuyos ni de tu familia.",
+      "kind": "textarea",
+      "required": false,
+      "userWords": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "destinatario",
+      "title": "Destinatario",
+      "body": "Señores\n{{autoridad}}\n\nAsunto: derecho de petición de información sobre el {{proyecto}}.",
+      "reviewNote": "Que el destinatario sea competente para responder la información que se pide y que el asunto identifique la petición.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "objeto",
+      "title": "Objeto de la petición",
+      "body": "En ejercicio del derecho fundamental de petición (Constitución Política, art. 23) {{cite:src-secretariasenado-constitucion-1991}}, desarrollado por la Ley 1755 de 2015 {{cite:src-secretariasenado-ley-1755-2015}}, solicito respetuosamente la siguiente información sobre los artículos que se indican a continuación, según la versión del texto señalada:\n\n{{articulos}}",
+      "reviewNote": "Que la cita del art. 23 y de la Ley 1755 de 2015 sea la correcta y que la Ley 1755 no tenga cambios posteriores que afecten el texto.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "informacion",
+      "title": "Información que solicito",
+      "body": "Solicito:\n\n{{solicitudes}}\n\n{{solicitud_propia}}",
+      "reviewNote": "Que las solicitudes prediseñadas sean peticiones de información y no consultas jurídicas o solicitudes de concepto que tengan un régimen distinto.",
+      "userFacts": true,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "motivo",
+      "title": "Razones de la petición",
+      "body": "{{motivo}}",
+      "reviewNote": "Que el relato libre de la persona no convierta la petición en una queja o denuncia.",
+      "userFacts": true,
+      "omitIfEmpty": [
+        "motivo"
+      ]
+    },
+    {
+      "id": "anexos",
+      "title": "Documentos que anexo",
+      "body": "[Escribe aquí la lista de documentos que anexas, o escribe: ninguno]",
+      "reviewNote": "Que el espacio para anexos corresponda al contenido mínimo del art. 16 de la Ley 1755 de 2015.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    },
+    {
+      "id": "respuesta",
+      "title": "Dónde recibiré la respuesta",
+      "body": "Recibiré la respuesta en la dirección o el correo electrónico que escribo junto a mi firma, al final de este documento.",
+      "reviewNote": "Que la indicación del canal de respuesta sea suficiente frente al art. 16 de la Ley 1755 de 2015.",
+      "userFacts": false,
+      "omitIfEmpty": []
+    }
+  ]
+}

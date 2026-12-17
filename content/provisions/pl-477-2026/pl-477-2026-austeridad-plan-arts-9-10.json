@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-austeridad-plan-arts-9-10",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "austeridad-empleo-contratos-estado"
+    ],
+    "label": "Plan de austeridad (art. 9) y tope de crecimiento de bienes y servicios (art. 10)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-austeridad-plan-arts-9-10-rad",
+      "provisionId": "pl-477-2026-austeridad-plan-arts-9-10",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "9 y 10",
+      "heading": "Plan de austeridad y tope a bienes y servicios",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 222"
+    },
+    {
+      "id": "pl-477-2026-austeridad-plan-arts-9-10-pon",
+      "provisionId": "pl-477-2026-austeridad-plan-arts-9-10",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "9 y 10",
+      "heading": "Plan de austeridad y tope a bienes y servicios",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 427"
+    },
+    {
+      "id": "pl-477-2026-austeridad-plan-arts-9-10-apr",
+      "provisionId": "pl-477-2026-austeridad-plan-arts-9-10",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "9 y 10",
+      "heading": "Plan de austeridad y tope a bienes y servicios",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 9-10"
+    },
+    {
+      "id": "pl-477-2026-austeridad-plan-arts-9-10-seg",
+      "provisionId": "pl-477-2026-austeridad-plan-arts-9-10",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "9 y 10",
+      "heading": "Plan de austeridad y tope a bienes y servicios",
+      "fullText": null,
+      "plainSummary": "El art. 9 reescribe el plan de austeridad (horas extras, vacaciones, viáticos, vehículos, esquemas de seguridad con revisión periódica). Cita (p. 35, OCR, lit. n): \"Las modificaciones permanentes de planta deberán garantizar neutralidad fiscal o contar con fuente de financiación permanente identificada\". El art. 10 limita el crecimiento de los gastos en bienes y servicios hasta 2030 al IPC. Órganos autónomos y rama judicial adoptan planes propios. Los números de artículo son los mismos en las cuatro versiones.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 33-36"
+    }
+  ]
+}

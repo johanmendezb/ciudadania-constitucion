@@ -1,0 +1,66 @@
+{
+  "provision": {
+    "id": "pl-477-2026-austeridad-nomina-contratos-arts-16-17",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "austeridad-empleo-contratos-estado"
+    ],
+    "label": "Austeridad de nómina (art. 16) y de contratos de prestación de servicios (art. 17)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-austeridad-nomina-contratos-arts-16-17-rad",
+      "provisionId": "pl-477-2026-austeridad-nomina-contratos-arts-16-17",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "16 y 17",
+      "heading": "Recorte de gastos de personal y de contratos de prestación de servicios",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 227-228"
+    },
+    {
+      "id": "pl-477-2026-austeridad-nomina-contratos-arts-16-17-pon",
+      "provisionId": "pl-477-2026-austeridad-nomina-contratos-arts-16-17",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "16 y 17",
+      "heading": "Recorte de gastos de personal y de contratos de prestación de servicios",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 433-434"
+    },
+    {
+      "id": "pl-477-2026-austeridad-nomina-contratos-arts-16-17-apr",
+      "provisionId": "pl-477-2026-austeridad-nomina-contratos-arts-16-17",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "16 y 17",
+      "heading": "Recorte de gastos de personal y de contratos de prestación de servicios",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "changesFromPrevious": "Aparece el parágrafo que excluye los gastos de personal de la Rama Judicial y de la Fiscalía de la reducción y de los límites; no estaba en el radicado ni en la ponencia de primer debate.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 15"
+    },
+    {
+      "id": "pl-477-2026-austeridad-nomina-contratos-arts-16-17-seg",
+      "provisionId": "pl-477-2026-austeridad-nomina-contratos-arts-16-17",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "16 y 17",
+      "heading": "Recorte de gastos de personal y de contratos de prestación de servicios",
+      "fullText": null,
+      "plainSummary": "Art. 16 (p. 40, OCR): \"Para el año 2028 los gastos de personal [...] deberán decrecer en términos nominales en un veinte por ciento (20%)\", sin incluir la fuerza pública; 2029 y 2030 con tope. Art. 17 (p. 40-41): reducir \"en un 50% los costos asociados a la contratación de personal para la prestación de servicios profesionales y de apoyo a la gestión para la vigencia 2027\". Son metas de gasto presupuestal, no órdenes de despedir ni de terminar contratos concretos.",
+      "changesFromPrevious": "Mantiene el parágrafo de exclusión de la Rama Judicial y la Fiscalía.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 40-41"
+    }
+  ]
+}

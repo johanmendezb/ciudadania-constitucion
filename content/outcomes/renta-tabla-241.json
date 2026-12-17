@@ -1,0 +1,67 @@
+{
+ "ruleId": "renta-tabla-241",
+ "slots": {
+  "rentaLiquida": "uvt",
+  "impuestoHoy": "uvt",
+  "impuestoProp": "uvt",
+  "diferencia": "uvt",
+  "tarifaHoy": "pct",
+  "tarifaProp": "pct",
+  "desdeHoy": "uvt",
+  "desdeProp": "uvt",
+  "fijoHoy": "uvt",
+  "fijoProp": "uvt",
+  "pagosLaborales": "uvt"
+ },
+ "calculation": [
+  "1) Base: renta líquida gravable de {rentaLiquida}.",
+  "2) Hoy: tramo con tarifa marginal de {tarifaHoy} desde {desdeHoy}: impuesto = (base - {desdeHoy}) x {tarifaHoy} + {fijoHoy} = {impuestoHoy}.",
+  "3) Propuesta: tramo con tarifa marginal de {tarifaProp} desde {desdeProp}: impuesto = (base - {desdeProp}) x {tarifaProp} + {fijoProp} = {impuestoProp}."
+ ],
+ "entries": [
+  {
+   "outcomeCode": "sin_cambio",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Con esa renta líquida gravable el impuesto de la tabla no cambiaría.",
+   "summary": "El impuesto de la tabla no cambia.",
+   "today": "Hoy el impuesto sería {impuestoHoy}.",
+   "proposal": "Con la propuesta sería {impuestoProp}.",
+   "difference": "Sin diferencia."
+  },
+  {
+   "outcomeCode": "impuesto_sube",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Con la propuesta el impuesto de la tabla subiría en {diferencia} frente a hoy. Es una cifra antes de descuentos tributarios.",
+   "summary": "Con la propuesta el impuesto de la tabla sube.",
+   "today": "Hoy el impuesto sería {impuestoHoy}.",
+   "proposal": "Con la propuesta sería {impuestoProp}.",
+   "difference": "{diferencia} más con la propuesta."
+  },
+  {
+   "outcomeCode": "impuesto_baja",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Con la propuesta el impuesto de la tabla bajaría en {diferencia} frente a hoy. Es una cifra antes de descuentos tributarios.",
+   "summary": "Con la propuesta el impuesto de la tabla baja.",
+   "today": "Hoy el impuesto sería {impuestoHoy}.",
+   "proposal": "Con la propuesta sería {impuestoProp}.",
+   "difference": "{diferencia} menos con la propuesta."
+  },
+  {
+   "outcomeCode": "solo_salario_faltan_deducciones",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Con solo tus pagos laborales no podemos calcular el impuesto: falta tu renta líquida gravable, que sale de restar costos, deducciones y rentas exentas. No inventamos un cálculo con el salario.",
+   "summary": "Con solo el salario faltan deducciones: no se calcula.",
+   "calculation": [
+    "Tus pagos laborales de {pagosLaborales} no bastan: el impuesto se calcula sobre la renta líquida gravable, después de restar deducciones y rentas exentas."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "provision": {
+    "id": "pl-477-2026-tenderos-art-84-simple",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "tenderos-pequenos-negocios"
+    ],
+    "label": "Régimen SIMPLE: nuevas tarifas por grupo y tope de ingresos de 130.000 UVT"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-tenderos-art-84-simple-pon",
+      "provisionId": "pl-477-2026-tenderos-art-84-simple",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "80",
+      "heading": "Tarifas del régimen SIMPLE",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 484-487"
+    },
+    {
+      "id": "pl-477-2026-tenderos-art-84-simple-apr",
+      "provisionId": "pl-477-2026-tenderos-art-84-simple",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "83",
+      "heading": "Tarifas del régimen SIMPLE",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 67-72"
+    },
+    {
+      "id": "pl-477-2026-tenderos-art-84-simple-seg",
+      "provisionId": "pl-477-2026-tenderos-art-84-simple",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "84",
+      "heading": "Tarifas del régimen SIMPLE",
+      "fullText": null,
+      "plainSummary": "Propone tarifas SIMPLE por grupo de actividad y rango de ingresos brutos anuales en UVT, y sube el tope para entrar a 130.000 UVT (art. 81). Las cifras de los grupos 1 y 2 se confirmaron en imagen de la página. Deroga el inciso 2 del art. 912 (que hoy permite descontar el GMF pagado) y fija anticipo bimestral para quien sea responsable de IVA o de impuesto al consumo. No se conoce el motivo oficial de las alzas. Los arts. 82, 85 y 87 figuran como aprobados en el Senado; los arts. 80, 81, 83 y 84 no tienen voto reportado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 105-107"
+    }
+  ]
+}

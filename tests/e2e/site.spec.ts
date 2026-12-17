@@ -9,7 +9,7 @@ const pages = [
   { name: "proyecto real (borrador)", path: "/proyectos/pl-477-2026/", heading: /Rescate Económico/ },
   { name: "articulo 7 real (borrador)", path: "/proyectos/pl-477-2026/articulos/pl-477-2026-art-7-facultades-extraordinarias/", heading: /facultades extraordinarias/ },
   { name: "fuentes", path: "/fuentes-y-metodologia/", heading: "Fuentes y metodología" },
-  { name: "tema articulo 7", path: "/temas/articulo-7-facultades-extraordinarias/", heading: /facultades|Artículo 7|Estado|entidad/i },
+  { name: "tema articulo 7", path: "/temas/articulo-7-facultades-extraordinarias/", heading: "¿Qué poderes le daría al Presidente?" },
   { name: "tema cajas", path: "/temas/cajas-de-compensacion/", heading: /subsidio|caja|cajas/i },
   { name: "rutas ciudadanas", path: "/rutas-ciudadanas/", heading: "Rutas ciudadanas" },
   { name: "glosario", path: "/glosario/", heading: "Glosario" },
@@ -52,13 +52,14 @@ for (const scheme of ["light", "dark"] as const) {
 // Estado agregado en las tarjetas de la portada (regla de herencia del primer debate, ampliacion de D-023).
 test.describe("tarjetas de estado en la portada", () => {
   const cards: Array<[string, RegExp[]]> = [
-    ["Artículo 7", [/Aprobado en plenaria de la Cámara \(reportado por prensa\)/, /falta plenaria del Senado/]],
+    ["Artículo 7", [/Aprobado en comisiones y en plenaria de la Cámara \(reportado por prensa\) · falta plenaria del Senado/]],
     ["renta", [/Aprobado en comisiones/, /falta plenaria de la Cámara y plenaria del Senado/]],
     ["cajas", [/luego eliminado en plenaria de la Cámara y en plenaria del Senado \(reportado por prensa\)/]],
   ];
   for (const [name, patterns] of cards) {
     test(`tarjeta ${name}`, async ({ page }) => {
-      await page.goto("/");
+      // Portada: cuatro temas por eje; cajas (7.o del eje Estado) se verifica en el índice de temas.
+      await page.goto(name === "cajas" ? "/temas/" : "/");
       const slug = { "Artículo 7": "articulo-7-facultades-extraordinarias", renta: "renta-personas-naturales", cajas: "cajas-de-compensacion" }[name];
       const card = page.locator(`a[href="/temas/${slug}/"]`).first();
       for (const re of patterns) await expect(card).toContainText(re);

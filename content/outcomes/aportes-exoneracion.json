@@ -1,0 +1,187 @@
+{
+ "ruleId": "aportes-exoneracion",
+ "slots": {
+  "salario": "smlmv",
+  "trabajadores": "num",
+  "topeHoy": "smlmv",
+  "topeProp": "smlmv",
+  "topeSuperior": "smlmv",
+  "excedente": "smlmv",
+  "base": "smlmv",
+  "tasaSalud": "pct",
+  "tasaIcbf": "pct",
+  "tasaSena": "pct",
+  "tasaTotal": "pct",
+  "saludSmlmv": "smlmv",
+  "icbfSmlmv": "smlmv",
+  "senaSmlmv": "smlmv",
+  "aporteProp": "smlmv",
+  "minTrabajadores": "num",
+  "maxTrabajadores": "num"
+ },
+ "calculation": [],
+ "entries": [
+  {
+   "outcomeCode": "juridica_exonerada_ambos",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Por este trabajador seguirías exonerado de SENA, ICBF y salud del empleador, hoy y con la propuesta.",
+   "summary": "Seguirías exonerado por este trabajador.",
+   "today": "Hoy: salario de {salario}, menor que {topeHoy}: exonerado.",
+   "proposal": "Con la propuesta: salario de {salario}, hasta {topeProp}: exonerado.",
+   "difference": "Sin costo adicional.",
+   "calculation": [
+    "Salario del trabajador: {salario}. Hoy el tope de exoneración es menos de {topeHoy}; en la propuesta, hasta {topeProp}. Está dentro de ambos."
+   ]
+  },
+  {
+   "outcomeCode": "juridica_paga_sobre_exceso",
+   "versionIds": [
+    "pl-477-2026-ponencia-segundo-debate",
+    "pl-477-2026-aprobado-primer-debate"
+   ],
+   "conclusion": "Por este trabajador pasarías de estar exonerado a pagar unos {aporteProp} al mes sobre el exceso de {topeProp}.",
+   "summary": "Pasarías de exonerado a pagar sobre el exceso.",
+   "today": "Hoy: salario de {salario}, menor que {topeHoy}: exonerado, 0 de aportes adicionales.",
+   "proposal": "Con la propuesta: pagarías aportes solo sobre el exceso de {topeProp}: {aporteProp} al mes.",
+   "difference": "{aporteProp} más al mes por este trabajador.",
+   "calculation": [
+    "1) Salario del trabajador: {salario}. Hoy exoneras por salarios menores a {topeHoy}.",
+    "2) Propuesta: exoneración hasta {topeProp}; exceso = {salario} - {topeProp} = {excedente}.",
+    "3) Tarifas marginales sobre el exceso: salud {tasaSalud}, ICBF {tasaIcbf}, SENA {tasaSena}: salud {saludSmlmv}, ICBF {icbfSmlmv}, SENA {senaSmlmv} al mes.",
+    "4) Total adicional por este trabajador: {aporteProp} al mes."
+   ]
+  },
+  {
+   "outcomeCode": "juridica_hoy_paga_sin_monto",
+   "versionIds": [
+    "pl-477-2026-ponencia-segundo-debate",
+    "pl-477-2026-aprobado-primer-debate"
+   ],
+   "conclusion": "Con este salario hoy ya no estás exonerado y con la propuesta pagarías unos {aporteProp} sobre el exceso de {topeProp}. No comparamos montos porque no tenemos la tarifa vigente del ICBF en nuestras fuentes.",
+   "summary": "No se compara el monto: falta la tarifa vigente del ICBF.",
+   "today": "Hoy: salario de {salario}, desde {topeHoy}: sin exoneración. No calculamos el monto de hoy.",
+   "proposal": "Con la propuesta: tarifas sobre el exceso de {topeProp}: {aporteProp} al mes.",
+   "calculation": [
+    "1) Salario del trabajador: {salario}. Hoy exoneras por salarios menores a {topeHoy}.",
+    "2) Propuesta: exoneración hasta {topeProp}; exceso = {salario} - {topeProp} = {excedente}.",
+    "3) Tarifas marginales sobre el exceso: salud {tasaSalud}, ICBF {tasaIcbf}, SENA {tasaSena}: salud {saludSmlmv}, ICBF {icbfSmlmv}, SENA {senaSmlmv} al mes.",
+    "4) Total adicional por este trabajador: {aporteProp} al mes."
+   ]
+  },
+  {
+   "outcomeCode": "juridica_rad_tramo_intermedio",
+   "versionIds": [
+    "pl-477-2026-radicado"
+   ],
+   "conclusion": "Con el texto radicado pasarías de estar exonerado a pagar {aporteProp} al mes por este trabajador.",
+   "summary": "Con el radicado pasarías de exonerado a pagar.",
+   "today": "Hoy: salario de {salario}, menor que {topeHoy}: exonerado.",
+   "proposal": "Texto radicado: entre {topeProp} y {topeSuperior} pagas SENA {tasaSena}, ICBF {tasaIcbf} y salud {tasaSalud}: {aporteProp} al mes.",
+   "difference": "{aporteProp} más al mes.",
+   "calculation": [
+    "1) Salario: {salario}, entre {topeProp} y {topeSuperior}.",
+    "2) SENA {senaSmlmv}, ICBF {icbfSmlmv}, salud {saludSmlmv} al mes.",
+    "3) Total: {aporteProp} al mes."
+   ]
+  },
+  {
+   "outcomeCode": "juridica_rad_sin_exoneracion",
+   "versionIds": [
+    "pl-477-2026-radicado"
+   ],
+   "conclusion": "Con el texto radicado dejarías de estar exonerado por este trabajador. No calculamos el monto porque el texto radicado no fija tarifa para ese rango en lo que leímos.",
+   "summary": "Con el radicado perderías la exoneración.",
+   "today": "Hoy: exonerado (salario menor que {topeHoy}).",
+   "proposal": "Texto radicado: sin exoneración sobre {topeSuperior}.",
+   "calculation": [
+    "Salario {salario}: más de {topeSuperior}, el radicado no aplica exoneración."
+   ]
+  },
+  {
+   "outcomeCode": "ambos_pagan_completo",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Por este trabajador no estarías exonerado ni hoy ni con la propuesta: el salario es alto. No comparamos montos.",
+   "summary": "Sin exoneración hoy ni con la propuesta.",
+   "today": "Hoy: salario de {salario}, desde {topeHoy}: sin exoneración.",
+   "proposal": "Con la propuesta: sin exoneración completa.",
+   "calculation": [
+    "Salario {salario}: desde {topeHoy} no hay exoneración hoy."
+   ]
+  },
+  {
+   "outcomeCode": "natural_exonerada_ambos",
+   "versionIds": [
+    "pl-477-2026-ponencia-segundo-debate",
+    "pl-477-2026-aprobado-primer-debate"
+   ],
+   "conclusion": "Como persona natural con {trabajadores} trabajadores y un salario dentro del tope, seguirías exonerado hoy y con la propuesta.",
+   "summary": "Seguirías exonerado como persona natural.",
+   "today": "Hoy: {trabajadores} trabajadores (al menos {minTrabajadores}) y salario de {salario}, menor que {topeHoy}: exonerado.",
+   "proposal": "Propuesta: de {minTrabajadores} a {maxTrabajadores} trabajadores y salario hasta {topeProp}: exonerado.",
+   "difference": "Sin cambio.",
+   "calculation": [
+    "Trabajadores: {trabajadores}. Hoy: exonerado con {minTrabajadores} o más. Propuesta: de {minTrabajadores} a {maxTrabajadores}.",
+    "Salario {salario}: menor que {topeHoy} hoy y hasta {topeProp} en la propuesta."
+   ]
+  },
+  {
+   "outcomeCode": "natural_pierde_exoneracion",
+   "versionIds": [
+    "pl-477-2026-ponencia-segundo-debate",
+    "pl-477-2026-aprobado-primer-debate"
+   ],
+   "conclusion": "Con {trabajadores} trabajadores pasarías de estar exonerado a quedar fuera, porque la propuesta pone un máximo de {maxTrabajadores} trabajadores.",
+   "summary": "Perderías la exoneración por superar el máximo de trabajadores.",
+   "today": "Hoy: exonerado (al menos {minTrabajadores} trabajadores y salario menor que {topeHoy}).",
+   "proposal": "Propuesta: más de {maxTrabajadores} trabajadores no tendrían exoneración.",
+   "difference": "Cambia: de exonerado a sin exoneración.",
+   "calculation": [
+    "Trabajadores: {trabajadores}, más de {maxTrabajadores}: sin exoneración en la propuesta.",
+    "Hoy: exonerado porque son {minTrabajadores} o más y el salario {salario} es menor que {topeHoy}."
+   ]
+  },
+  {
+   "outcomeCode": "natural_exoneracion_exceso_sin_regla",
+   "versionIds": [
+    "pl-477-2026-ponencia-segundo-debate",
+    "pl-477-2026-aprobado-primer-debate"
+   ],
+   "conclusion": "Con 2 a 5 trabajadores y un salario de {salario}, el texto te deja exonerado 'en las condiciones señaladas' pero no hay una regla clara para el exceso sobre {topeProp}. No calculamos.",
+   "summary": "No hay regla clara para este caso: no se calcula.",
+   "today": "Hoy: exonerado (salario menor que {topeHoy}).",
+   "calculation": [
+    "Salario {salario} sobre {topeProp}: el texto no dice con claridad cómo se aplica a personas naturales."
+   ]
+  },
+  {
+   "outcomeCode": "natural_sin_exoneracion_ambos",
+   "versionIds": [
+    "pl-477-2026-ponencia-segundo-debate",
+    "pl-477-2026-aprobado-primer-debate"
+   ],
+   "conclusion": "Para este trabajador no estarías exonerado ni hoy ni con la propuesta ({trabajadores} trabajadores, salario de {salario}).",
+   "summary": "Sin exoneración hoy ni con la propuesta.",
+   "today": "Hoy: no exonerado.",
+   "proposal": "Propuesta: no exonerado.",
+   "difference": "Sin cambio.",
+   "calculation": [
+    "Trabajadores: {trabajadores}; salario: {salario}. Ninguna de las dos reglas te exonera."
+   ]
+  },
+  {
+   "outcomeCode": "no_declarante",
+   "versionIds": [
+    "*"
+   ],
+   "conclusion": "Esta exoneración aplica a sociedades que declaran renta; las demás tienen reglas aparte que no calculamos.",
+   "summary": "No aplica: la exoneración es para sociedades declarantes de renta.",
+   "calculation": [
+    "No se calculó: la regla es para sociedades declarantes de renta."
+   ]
+  }
+ ]
+}

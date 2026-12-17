@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTopics } from "@/content/topics";
 import { getCitizen, topicsForProfile, type CitizenExample } from "@/lib/citizen";
+import { topicsByAxis } from "@/lib/axes";
 import { PROFILES, getProfile, type Profile } from "@/lib/profiles";
 import { Breadcrumbs } from "@/ui/Breadcrumbs";
 import { ExampleCard } from "@/ui/ExampleCard";
@@ -39,7 +40,11 @@ export default async function ProfilePage({ params }: { params: Promise<Params> 
   const { perfil } = await params;
   const profile = getProfile(perfil);
   if (!profile) notFound();
-  const topics = topicsForProfile(getTopics(), profile.id);
+  const byProfile = topicsForProfile(getTopics(), profile.id);
+  // El perfil ciudadano muestra primero el eje del Estado (D-034); los demas, por eje y prioridad.
+  const topics = profile.id === "ciudadano"
+    ? [...topicsByAxis(byProfile, "estado"), ...topicsByAxis(byProfile, "bolsillo")]
+    : byProfile;
   const gloss = makeGlossifier();
   return (
     <div className="space-y-10">

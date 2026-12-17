@@ -1,0 +1,25 @@
+{
+  "provision": {
+    "id": "pl-477-2026-combustibles-arts-76-77-energia",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "combustibles-energia"
+    ],
+    "label": "Contribución parafiscal a la energía eléctrica"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-combustibles-arts-76-77-energia-seg",
+      "provisionId": "pl-477-2026-combustibles-arts-76-77-energia",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "76 y 77",
+      "heading": "Contribución parafiscal a la energía eléctrica",
+      "fullText": null,
+      "plainSummary": "Cita (p. 94-96, OCR): \"contribución parafiscal para la estabilidad y continuidad del servicio de energía eléctrica\" a cargo de generadores, transmisores, distribuidores y comercializadores, desde el 1 de julio de 2027; \"La CREG reconocerá la totalidad de la contribución parafiscal en la remuneración de cada actividad\". Esto indica que podría reflejarse en la tarifa de los usuarios, pero la tarifa final de un hogar no se puede calcular con el texto. Artículo nuevo en la ponencia de segundo debate: no estaba en el radicado, la ponencia de primer debate ni el texto aprobado.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 94-96"
+    }
+  ]
+}

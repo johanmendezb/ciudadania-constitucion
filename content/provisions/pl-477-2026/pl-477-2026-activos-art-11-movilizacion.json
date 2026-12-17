@@ -1,0 +1,64 @@
+{
+  "provision": {
+    "id": "pl-477-2026-activos-art-11-movilizacion",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "venta-activos-estado"
+    ],
+    "label": "Programa de movilización de activos del Estado (CISA)"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-activos-art-11-movilizacion-rad",
+      "provisionId": "pl-477-2026-activos-art-11-movilizacion",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "11",
+      "heading": "Programa de movilización de activos",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto radicado). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 224"
+    },
+    {
+      "id": "pl-477-2026-activos-art-11-movilizacion-pon",
+      "provisionId": "pl-477-2026-activos-art-11-movilizacion",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "11",
+      "heading": "Programa de movilización de activos",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 429"
+    },
+    {
+      "id": "pl-477-2026-activos-art-11-movilizacion-apr",
+      "provisionId": "pl-477-2026-activos-art-11-movilizacion",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "11",
+      "heading": "Programa de movilización de activos",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 13"
+    },
+    {
+      "id": "pl-477-2026-activos-art-11-movilizacion-seg",
+      "provisionId": "pl-477-2026-activos-art-11-movilizacion",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "11",
+      "heading": "Programa de movilización de activos",
+      "fullText": null,
+      "plainSummary": "Propone que las entidades nacionales, incluidas las entidades financieras estatales y las Empresas Industriales y Comerciales del Estado, identifiquen los bienes y las \"participaciones accionarias\" que \"no requieran para el ejercicio de sus funciones\" (p. 36 a 39, OCR) y los reporten a CISA, que los monetiza; los recursos netos van al Tesoro. El parágrafo 13 da derecho de preferencia a organizaciones sin ánimo de lucro que operen un equipamiento de salud hace 10 años. No ordena vender una empresa concreta.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 36-39"
+    }
+  ]
+}

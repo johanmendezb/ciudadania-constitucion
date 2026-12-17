@@ -10,6 +10,45 @@
   },
   "versions": [
     {
+      "id": "pl-477-2026-fosfec-art-34-rad",
+      "provisionId": "pl-477-2026-fosfec-art-34",
+      "legislativeVersionId": "pl-477-2026-radicado",
+      "articleNumber": "24",
+      "heading": "FOSFEC",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición; el contenido de referencia es el de la ponencia de segundo debate. Texto íntegro sin transcribir.",
+      "sourceId": "src-camara-radicado-pdf",
+      "sourceLocator": "p. 232",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-fosfec-art-34-pon",
+      "provisionId": "pl-477-2026-fosfec-art-34",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "30",
+      "heading": "FOSFEC",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición; el contenido de referencia es el de la ponencia de segundo debate. Texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "sourceLocator": "p. 454",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
+      "id": "pl-477-2026-fosfec-art-34-apr",
+      "provisionId": "pl-477-2026-fosfec-art-34",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "34",
+      "heading": "FOSFEC",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición; el contenido de referencia es el de la ponencia de segundo debate. Texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "sourceLocator": "p. 36",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft"
+    },
+    {
       "id": "pl-477-2026-fosfec-art-34-seg",
       "provisionId": "pl-477-2026-fosfec-art-34",
       "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",

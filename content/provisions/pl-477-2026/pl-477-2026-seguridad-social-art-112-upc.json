@@ -1,0 +1,52 @@
+{
+  "provision": {
+    "id": "pl-477-2026-seguridad-social-art-112-upc",
+    "projectId": "pl-477-2026",
+    "topicIds": [
+      "seguridad-social-salud-pensiones-cesante"
+    ],
+    "label": "UPC y presupuestos máximos de salud"
+  },
+  "versions": [
+    {
+      "id": "pl-477-2026-seguridad-social-art-112-upc-pon",
+      "provisionId": "pl-477-2026-seguridad-social-art-112-upc",
+      "legislativeVersionId": "pl-477-2026-ponencia-primer-debate",
+      "articleNumber": "107",
+      "heading": "Revisión de la UPC y pagos a las EPS",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (ponencia de primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-ponencia-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 535"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-112-upc-apr",
+      "provisionId": "pl-477-2026-seguridad-social-art-112-upc",
+      "legislativeVersionId": "pl-477-2026-aprobado-primer-debate",
+      "articleNumber": "111",
+      "heading": "Revisión de la UPC y pagos a las EPS",
+      "fullText": null,
+      "plainSummary": "Versión previa de la misma disposición (texto aprobado en primer debate). El contenido de referencia es el de la ponencia de segundo debate; texto íntegro sin transcribir.",
+      "sourceId": "src-camara-texto-aprobado-primer-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 110"
+    },
+    {
+      "id": "pl-477-2026-seguridad-social-art-112-upc-seg",
+      "provisionId": "pl-477-2026-seguridad-social-art-112-upc",
+      "legislativeVersionId": "pl-477-2026-ponencia-segundo-debate",
+      "articleNumber": "112",
+      "heading": "Revisión de la UPC y pagos a las EPS",
+      "fullText": null,
+      "plainSummary": "Ordena revisar la UPC de 2021 a 2026 \"con el fin de dar cumplimiento a las órdenes impartidas por la Corte Constitucional, derivadas del seguimiento a la Sentencia T-760 de 2008\" (p. 149-150, OCR); pagos a las EPS \"máximo hasta la vigencia 2030\" y giro directo a prestadores. No estaba en el radicado. En el texto aprobado en primer debate existía además un art. 112 de metodología de sostenibilidad del sistema de salud, cuyo contenido pasó al parágrafo 4 de este artículo.",
+      "changesFromPrevious": "La metodología para la sostenibilidad y eficiencia financiera del sistema de salud, que era un artículo aparte, pasó al parágrafo 4 de este artículo.",
+      "sourceId": "src-camara-ponencia-segundo-debate-pdf",
+      "verificationStatus": "pending",
+      "editorialStatus": "draft",
+      "sourceLocator": "p. 149-150"
+    }
+  ]
+}
