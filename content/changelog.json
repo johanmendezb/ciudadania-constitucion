@@ -30,5 +30,15 @@
     "affectedIds": [
       "pl-477-2026-cajas-adres"
     ]
+  },
+  {
+    "id": "correccion-2026-12-17-numeracion-cuota-monetaria",
+    "date": "2026-12-17",
+    "summary": "Numeración de cuota monetaria de las cajas por versión, según la lectura de los PDF oficiales (docs/25): en la ponencia de primer debate son los arts. 33, 34 y 35 (p. 457) y no el 37, 38 y 39; en el texto aprobado en primer debate y en la ponencia de segundo debate sí son el 37, 38 y 39. El art. 37 de la ponencia de primer debate es otro asunto. Los artículos de FOSFEC son el 29 y el 30 en la ponencia de primer debate, y el 33 y el 34 en las dos versiones posteriores.",
+    "affectedIds": [
+      "pl-477-2026-cajas-art-37",
+      "pl-477-2026-cajas-art-38",
+      "pl-477-2026-cajas-art-39"
+    ]
   }
 ]

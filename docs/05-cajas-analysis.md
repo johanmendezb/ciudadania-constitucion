@@ -23,14 +23,14 @@ La ponencia redujo la destinación propuesta a **0,5 puntos porcentuales de los 
 
 ### Numeración por versión (corrección 17-12-2026)
 
-El artículo de cajas a ADRES es el 22 en el texto radicado, el 28 en la ponencia de primer debate (p. 454 del PDF) y el 32 en el texto aprobado en primer debate y en la ponencia de segundo debate (`research/2026-12-17-temas-faltantes.md`). Las numeraciones de los artículos 37 a 39 por versión no se revisaron en esa investigación y no se modifican aquí.
+El artículo de cajas a ADRES es el 22 en el texto radicado, el 28 en la ponencia de primer debate (p. 454 del PDF) y el 32 en el texto aprobado en primer debate y en la ponencia de segundo debate (`research/2026-12-17-temas-faltantes.md`). La lectura directa de los PDF (`docs/25-textos-oficiales.md`) fija además la numeración de los artículos 37 a 39: en la ponencia de primer debate son los arts. 33, 34 y 35 (p. 457) y en el texto aprobado en primer debate y la ponencia de segundo debate son los arts. 37, 38 y 39. El art. 37 de la ponencia de primer debate es otro asunto. Los artículos de FOSFEC son el 29 y el 30 en la ponencia de primer debate (p. 454-455), el 33 y el 34 en el texto aprobado en primer debate (p. 35-36) y el 33 y el 34 en la ponencia de segundo debate.
 
 ### Segundo debate y votaciones parciales (corte 17 dic.)
 
 - La ponencia de segundo debate mayoritaria conservaba en sus artículos 32 y 37–39 los cambios anteriores, según seguimiento comparativo de ANIF.
 - El Senado eliminó los artículos 32, 37, 38 y 39, según los reportes del 17 de diciembre.
 - El medio punto destinado a ADRES también fue reportado como eliminado en Cámara, además del Senado.
-- El estado de los artículos 37–39 en Cámara no debe presumirse a partir de la votación del Senado; verificar acta y proposiciones por corporación.
+- Los artículos 37 a 39 también aparecen eliminados en Cámara según reportes de prensa (El Espectador, Actualícese), hacia la medianoche entre el 16 y el 17 de diciembre; sin acta oficial. No se presume a partir de la votación del Senado: cada corporación tiene su propio evento reportado.
 
 **Importante:** no mezclar los arts. 32 y 37–39 con los artículos 33–34 sobre FOSFEC, que son normas separadas y aparecen como medidas distintas en la ponencia para segundo debate. El seguimiento de ANIF registra arts. 33 y 34 en la propuesta de segundo debate para el uso/destinación de recursos y excedentes de FOSFEC en relación con aseguramiento/pasivos de salud. Verificar la votación de cada uno por cámara antes de publicarlos como aprobados o eliminados.
 

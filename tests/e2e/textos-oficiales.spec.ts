@@ -50,3 +50,18 @@ test("renta ET 241: el comparador no mezcla camaras y cada version conserva su n
   await expect(page.getByRole("heading", { level: 2, name: /Artículo 48/ })).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: /Artículo 60/ })).toBeVisible();
 });
+
+test("ficha de tema con texto OCR: etiqueta de fuente, pagina y advertencia de OCR", async ({ page }) => {
+  await page.goto("/temas/articulo-7-facultades-extraordinarias/");
+  await expect(page.getByText(/Texto oficial transcrito de .*, p\. 30-32/).first()).toBeVisible();
+  await expect(page.getByText("Transcripción por OCR, pendiente de cotejo manual").first()).toBeVisible();
+});
+
+test("ficha de cajas: estado derivado muestra eliminacion reportada en Camara y Senado, y numeracion de primer debate", async ({ page }) => {
+  await page.goto("/temas/cajas-de-compensacion/");
+  const body = page.locator("main");
+  await expect(body.getByText(/Eliminado por proposición \(la Cámara de Representantes\)/).first()).toBeVisible();
+  await expect(body.getByText(/Eliminado por proposición \(el Senado\)/).first()).toBeVisible();
+  await expect(body.getByText("Votación reportada por prensa, pendiente de acta").first()).toBeVisible();
+  await expect(body.getByText(/Art\. 33, versión: .*primer debate/).first()).toBeVisible();
+});

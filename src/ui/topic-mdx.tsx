@@ -85,7 +85,20 @@ function TextoOficialFor({ topic }: { topic: Topic }) {
                   {pv.fullText === null ? (
                     <p className="italic">Texto oficial aún no transcrito</p>
                   ) : (
-                    <blockquote className="border-l-4 border-slate-400 pl-3">{pv.fullText}</blockquote>
+                    <figure className="space-y-1">
+                      <figcaption className="text-sm font-medium">
+                        Texto oficial transcrito de {getSourcesByIds([pv.sourceId])[0]?.title ?? pv.sourceId}
+                        {pv.sourceLocator ? `, ${pv.sourceLocator}` : ""}
+                        {pv.textOrigin === "ocr" ? (
+                          <strong className="ml-1 block text-amber-950">Transcripción por OCR, pendiente de cotejo manual</strong>
+                        ) : null}
+                      </figcaption>
+                      <blockquote className="space-y-2 border-l-4 border-slate-400 pl-3">
+                        {pv.fullText.split(/\n{2,}/).map((para, i) => (
+                          <p key={i} className="whitespace-pre-line">{para}</p>
+                        ))}
+                      </blockquote>
+                    </figure>
                   )}
                   <SourceList sources={getSourcesByIds([pv.sourceId])} />
                 </div>

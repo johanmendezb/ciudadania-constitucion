@@ -1,43 +1,50 @@
 # Estado del proyecto y arranque de un chat nuevo
 
-**Actualizado:** 17-12-2026 · **Repositorio:** https://github.com/johanmendezb/ciudadania-constitucion (privado). Trabajo sobre `main`; las ramas `etapa-0` a `etapa-3` se conservan como historia de cada etapa.
+**Actualizado:** 17-12-2026 · **Repositorio:** https://github.com/johanmendezb/ciudadania-constitucion (público). Trabajo sobre `main`; las ramas `etapa-0` a `etapa-3` se conservan como historia de cada etapa.
 
-Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `docs/17-implementation-proposal.md` y el estado de la última etapa (`docs/22-stage-3-status.md`).
+Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `docs/17-implementation-proposal.md`, `docs/22-stage-3-status.md`, `docs/24-infra-y-paginas.md` y `docs/25-textos-oficiales.md`.
 
 ## 1. Qué está vivo
 
-- **Producción:** nada desplegado. Railway tiene un proyecto vacío ("considerate-growth"); `RAILWAY_TOKEN` está en `.env` (ignorado por Git) y se comprobó con `railway status`. Hay `Dockerfile`, pero **nunca se ha construido** (no se probó con Docker).
-- **Build de producción:** sin páginas del PL 477; solo `sin-contenido-publicado`, porque todo el contenido está en `draft` (D-014, D-022).
-- **Vista previa:** `CONTENT_MODE=preview pnpm dev` muestra todo el contenido en borrador.
+- **Vista previa para revisión jurídica:** https://revision-juridica-production.up.railway.app/ (Railway, build con `CONTENT_MODE=preview`). Abierta, sin usuario ni contraseña por decisión del fundador (D-029); conserva banner fijo de borrador, `noindex` y `robots.txt` con `Disallow: /`. El soporte de autenticación sigue en el contenedor y se reactiva definiendo `PREVIEW_USER` y `PREVIEW_PASSWORD`.
+- **Producción:** sin URL pública de contenido. El build de producción no genera páginas del PL 477, solo `sin-contenido-publicado`, porque todo el contenido está en `draft` (D-014, D-022).
+- **Repositorio:** https://github.com/johanmendezb/ciudadania-constitucion (público, D-027). Trabajo sobre `main`.
+- **CI verde** en GitHub Actions (lint, tipos, unitarias, build, e2e en preview y en producción).
+- **Seguimiento legislativo diario en la nube:** una rutina programada corre a las 7:00 (hora de Bogotá) y abre un pull request con los cambios; una persona lo revisa antes de fusionar (D-028). Instrucciones de consulta y registro en `research/seguimiento/2026-12-17.md`, sección 5.
+- **Paquete para el abogado revisor:** [docs/26](https://github.com/johanmendezb/ciudadania-constitucion/blob/main/docs/26-paquete-revision-juridica.md).
 
 ## 2. Qué se verificó y cómo
 
-| Verificación | Cómo | Resultado al cierre |
+| Verificación | Cómo | Resultado |
 |---|---|---|
-| Lint, tipos, unit, build | `pnpm check` corrido por el orquestador tras cada etapa | exit 0; 49 pruebas Vitest |
-| E2E + axe | `pnpm test:e2e` | 51 pruebas, reportado por el agente constructor; el orquestador no lo re-corrió en etapa 3 |
-| Producción sin contenido del proyecto | `ls out/proyectos out/temas` | solo `sin-contenido-publicado` |
-| Ningún texto de artículo inventado | todos los `fullText` del PL 477 son `null` (test de contrato) | OK |
-| Cifras de PDF escaneados marcadas | `grep -c "cifra leída por OCR" content/topics/*.mdx` | 30 marcas en 4 fichas nuevas |
+| Lint, tipos, unit, build | `pnpm check` | exit 0; 56 pruebas Vitest |
+| E2E + axe | `pnpm test:e2e` (preview) | exit 0; 66 pruebas |
+| Producción sin contenido del proyecto | `pnpm test:e2e:prod`, `ls out/proyectos out/temas` | solo `sin-contenido-publicado` |
+| Transcripción de textos oficiales | `docs/25-textos-oficiales.md`: 55 versiones, 22 con texto nativo del PDF y 33 por OCR | todas `pending`, sin cotejo humano |
+| Etiqueta de fuente, página y OCR | prueba e2e en página de artículo y en ficha de tema | OK |
+| Comparador de versiones (F-03) | prueba e2e: diff por palabras, sin mezclar cámaras, aviso si hay OCR | OK |
+| Estado derivado de cajas | prueba e2e: eliminación reportada en Cámara y en Senado, ambas "reportada por prensa, pendiente de acta" | OK |
+| Cifras de PDF escaneados marcadas | `grep -c "cifra leída por OCR" content/topics/*.mdx` | marcas en las 4 fichas de etapa 3 |
 | Secretos fuera de Git | revisión de `git diff --cached` antes de cada commit | `.env` nunca en staging |
+| Imagen Docker | construida y probada con `docker build` y `curl` (`docs/24`) | OK en preview y producción |
 
 ## 3. Contenido actual (todo `draft`)
 
-- 1 proyecto, 5 versiones, 21 disposiciones, 60 versiones de disposición, eventos del 3 al 17 de diciembre, 37 fuentes.
+- 1 proyecto, 5 versiones, 21 disposiciones, 60 versiones de disposición (55 con `fullText` transcrito: 22 nativas, 33 por OCR), eventos del 3 al 17 de diciembre, 49 fuentes (sin contar las del ejemplo ficticio).
 - 6 fichas: artículo 7, cajas, renta de personas naturales, exoneración de aportes hasta 3 SMLMV, cotización a salud por tramos, sobretasa de renta.
-- Páginas: inicio, proyecto, artículo, temas, rutas ciudadanas (solo lectura), glosario con fuentes oficiales, fuentes y metodología.
+- Páginas: inicio, proyecto, artículo (con comparador de versiones), temas, rutas ciudadanas (solo lectura), glosario con fuentes oficiales, fuentes y metodología, seguimiento, correcciones, privacidad.
+- Correcciones de numeración del 17-12 en `content/changelog.json`, incluida la de cuota monetaria de cajas (arts. 33 a 35 en la ponencia de primer debate; 37 a 39 después).
 
 ## 4. Qué sigue, en orden de prioridad
 
-1. **Revisión humana de las 30 cifras de OCR** contra los PDF oficiales (lista con página en `docs/22-stage-3-status.md`). Bloquea publicar las 4 fichas nuevas.
-2. **Revisión de abogado** de las 6 fichas, de D-023 (supuestos del estado derivado) y de la página de rutas ciudadanas. Sin revisor humano nada pasa a `published`.
-3. **Actas oficiales** de las plenarias del 16 y 17 de diciembre: convertir eventos `reported_vote` en `official_vote`, resolver el conteo de eliminaciones de la Cámara y fechar las votaciones de cajas en Cámara.
+1. **Revisión de abogado** con el paquete de `docs/26`: las 6 fichas, D-023 (supuestos del estado derivado), la página de rutas ciudadanas y la política de privacidad. Sin revisor humano nada pasa a `published`.
+2. **Cotejo manual** de las cifras de OCR (`docs/22`) y de las 33 transcripciones por OCR (`docs/25`) contra los PDF. Bloquea publicar.
+3. **Actas oficiales** de las plenarias del 16 y 17 de diciembre: convertir eventos `reported_vote` en `official_vote`, resolver el conteo de eliminaciones de la Cámara y la diferencia 38 frente a 32 votos en contra en el Senado.
 4. **Certeza de las 12 aprobaciones de primer debate** (D-026): hoy `official_record`, deberían ser `official_vote` cuando se tenga el acta.
-5. **Seguimiento legislativo** después del 17-12 (sesiones hasta el 21-12): votaciones nuevas, conciliación, sanción.
-6. **Transcribir `fullText`** de los artículos prioritarios desde PDF oficial (habilita vista de artículo y comparador, etapa 3 de `docs/17`).
-7. **Probar el `Dockerfile`** y decidir cuándo desplegar en Railway (D-021: no hay URL pública hasta tener contenido revisado).
-8. **Wizard** (regla de cuota monetaria, D-020): bloqueado hasta tener la regla vigente del subsidio monetario y el SMLMV oficial a usar.
-9. Inventario de los 161 artículos (bloqueante de `docs/15`) y temas sin ficha: IVA y consumo, fondos públicos, venta de activos, endeudamiento territorial, DIAN.
+5. **Seguimiento legislativo** hasta el 21-12 (conciliación, sanción, publicación): lo hace la rutina diaria; revisar y fusionar sus pull requests.
+6. **Completar `fullText` y versiones faltantes:** derogatorias (ET 243, 336, 254-1), alternativa del art. 35 FOVIS/PAE, y `ProvisionVersion` del art. 7 y de FOSFEC en radicado, primera ponencia y texto aprobado (`docs/25`).
+7. **Wizard** (regla de cuota monetaria, D-020): bloqueado hasta tener la regla vigente del subsidio monetario y el SMLMV oficial a usar.
+8. Inventario de los 161 artículos (bloqueante de `docs/15`) y temas sin ficha: IVA y consumo, fondos públicos, venta de activos, endeudamiento territorial, DIAN.
 
 ## 5. Roadmap y backlog con forma ya decidida
 
@@ -50,7 +57,7 @@ Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `d
 
 1. **Un número de artículo sin versión es un error.** El art. 22 es cajas en el radicado y otra materia en segundo debate; el de cajas a ADRES es el 28 en la ponencia de primer debate y el 32 después. Siempre `provisionId` + versión.
 2. **La fecha del reporte de prensa no es la fecha de la votación.** El Senado votó la noche del 16-12; la prensa lo publicó el 17.
-3. **Dos PDF oficiales están escaneados** (texto aprobado en primer debate y ponencia de segundo debate). Toda cifra leída de ellos lleva marca OCR hasta revisión manual.
+3. **Dos PDF oficiales están escaneados** (texto aprobado en primer debate y ponencia de segundo debate). Toda cifra y todo texto leído de ellos lleva marca OCR hasta revisión manual.
 4. **estatuto.co es secundaria** (Accounter, comercial), solo cubre primer debate y se desactualizó. No usarla como fuente de verdad.
 5. **`output: "export"` falla con `generateStaticParams` vacío**: por eso existe la página `sin-contenido-publicado`.
 6. **Los agentes constructores rellenan huecos si el prompt lo permite.** Funcionó prohibirlo explícitamente, pedir listas de "lo que quedó fuera" y verificar con `pnpm check` y `grep` sobre el resultado.
