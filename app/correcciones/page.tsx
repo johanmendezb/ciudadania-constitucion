@@ -14,14 +14,14 @@ export default function CorrectionsPage() {
       <section aria-labelledby="como" className="space-y-2">
         <h2 id="como" className="text-2xl font-semibold">Cómo reportar un error</h2>
         <p>
-          Si ve un dato, una fecha, un número de artículo o una cita que parece incorrecta, abra un{" "}
+          Si ves un dato, una fecha, un número de artículo o una cita que parece incorrecta, abre un{" "}
           <a className="" href={`${REPO_URL}/issues/new?template=correccion.yml`}>
             issue de corrección en GitHub
           </a>{" "}
-          indicando la página, qué dice, qué debería decir y la fuente que lo respalda. No incluya datos personales.
+          e indica la página, qué dice, qué debería decir y la fuente que lo respalda. No incluyas datos personales.
         </p>
         <p>
-          Revisamos cada reporte contra la fuente primaria. Si procede, corregimos y lo anotamos en el registro público de abajo.
+          Revisamos cada reporte contra la fuente primaria. Si hay error, lo corregimos y lo anotamos en el registro público.
         </p>
       </section>
       <section aria-labelledby="registro" className="space-y-2">

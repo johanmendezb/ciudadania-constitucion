@@ -41,7 +41,7 @@ export function TopicStatus({ topic }: { topic: Topic }) {
               {describe(k, ev)}
               {ev ? <span className="text-sm text-muted"> ({CERTAINTY_LABELS[ev.certainty]})</span> : null}
               {ev?.inheritedFromProject ? <span className="block text-sm text-muted">{INHERITED_NOTE}</span> : null}
-              {ev?.discrepancyNote ? <span className="block text-sm text-cautionink">Ojo: {ev.discrepancyNote}</span> : null}
+              {ev?.discrepancyNote ? <span className="block text-sm text-cautionink">Las fuentes no coinciden. {ev.discrepancyNote}</span> : null}
             </span>
           </li>
         );
@@ -53,16 +53,15 @@ export function TopicStatus({ topic }: { topic: Topic }) {
   return (
     <section aria-labelledby="estado" className="space-y-3">
       <h2 id="estado" className="text-2xl font-semibold">¿En qué va en el Congreso?</h2>
-      <p className="font-semibold">Todavía no es ley.</p>
       <p>{chip.text}.</p>
       {main && main.status.pending.length > 0 ? (
         <p>
-          <strong>Lo que falta:</strong> {main.status.pending.map((s) => PENDING_LABELS[s]).join(", ")}.
+          <strong>Falta</strong> {main.status.pending.map((s) => PENDING_LABELS[s]).join(", ")}.
         </p>
       ) : null}
       {uniqueCerts.length > 0 ? (
         <p className="text-sm text-muted">
-          Qué tan seguro es el dato: {uniqueCerts.map((c) => CERTAINTY_LABELS[c].toLowerCase()).join("; ")}.
+          Qué tan seguro es el dato. {uniqueCerts.map((c) => CERTAINTY_LABELS[c].toLowerCase()).join("; ")}.
         </p>
       ) : null}
       <details className="card px-4 md:px-5">
@@ -80,7 +79,7 @@ export function TopicStatus({ topic }: { topic: Topic }) {
                     {events(r)}
                     {r.status.pending.length > 0 ? (
                       <p className="rounded-lg bg-cautionsoft px-3 py-2 text-cautionink">
-                        <strong>Lo que falta:</strong> {r.status.pending.map((s) => PENDING_LABELS[s]).join(", ")}.
+                        <strong>Falta</strong> {r.status.pending.map((s) => PENDING_LABELS[s]).join(", ")}.
                       </p>
                     ) : null}
                   </div>

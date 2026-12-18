@@ -23,6 +23,18 @@
   --danger-ink: #7a1f1f;
   --danger-line: #b3382f;
   --shadow: 0 1px 2px rgb(27 42 42 / 0.06), 0 6px 18px rgb(27 42 42 / 0.07);
+  /* Eje "Tus derechos y el Estado": azul violeta. */
+  --estado-solid: #4b3fa8;
+  --estado-on: #ffffff;
+  --estado-soft: #eeebfb;
+  --estado-ink: #372c86;
+  --estado-line: #b9b0ee;
+  /* Eje "Tu bolsillo": ocre y verde oliva. */
+  --bolsillo-solid: #8a5200;
+  --bolsillo-on: #ffffff;
+  --bolsillo-soft: #fbf0d6;
+  --bolsillo-ink: #5e3800;
+  --bolsillo-line: #e0b866;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -47,6 +59,16 @@
     --danger-ink: #f7bcbc;
     --danger-line: #c2554b;
     --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 6px 18px rgb(0 0 0 / 0.3);
+    --estado-solid: #a99dff;
+    --estado-on: #17123d;
+    --estado-soft: #231f4a;
+    --estado-ink: #d4cdff;
+    --estado-line: #4f4694;
+    --bolsillo-solid: #e8b04c;
+    --bolsillo-on: #2e1c00;
+    --bolsillo-soft: #33260c;
+    --bolsillo-ink: #f6d99b;
+    --bolsillo-line: #7a5a1c;
   }
 }
 
@@ -70,6 +92,16 @@
   --color-dangersoft: var(--danger-soft);
   --color-dangerink: var(--danger-ink);
   --color-dangerline: var(--danger-line);
+  --color-estadosolid: var(--estado-solid);
+  --color-estadoon: var(--estado-on);
+  --color-estadosoft: var(--estado-soft);
+  --color-estadoink: var(--estado-ink);
+  --color-estadoline: var(--estado-line);
+  --color-bolsillosolid: var(--bolsillo-solid);
+  --color-bolsilloon: var(--bolsillo-on);
+  --color-bolsillosoft: var(--bolsillo-soft);
+  --color-bolsilloink: var(--bolsillo-ink);
+  --color-bolsilloline: var(--bolsillo-line);
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-display), ui-serif, Georgia, serif;
   --shadow-card: var(--shadow);
@@ -81,17 +113,23 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Geist es más ancha que la fuente anterior: en móvil se baja un punto para mantener las fichas escaneables. */
+@media (max-width: 639px) {
+  html { font-size: 16px; }
+}
+
 body {
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.6;
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4 {
   font-family: var(--font-serif);
-  line-height: 1.25;
-  letter-spacing: -0.01em;
+  line-height: 1.3;
+  letter-spacing: 0;
   text-wrap: balance;
 }
 
@@ -143,3 +181,9 @@ abbr[title] {
 .btn-ghost { background: transparent; color: var(--primary-ink); border: 2px solid var(--primary); }
 .prose-civic { max-width: 68ch; }
 .prose-civic p, .prose-civic ul, .prose-civic ol { margin-block: 0.75rem; }
+
+/* Banda a todo el ancho dentro de un contenedor centrado. */
+.full-bleed {
+  margin-inline: calc(50% - 50vw);
+  padding-inline: calc(50vw - 50%);
+}

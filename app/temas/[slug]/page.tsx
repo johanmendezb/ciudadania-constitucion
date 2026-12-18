@@ -5,12 +5,13 @@ import { compileMDX } from "next-mdx-remote/rsc";
 import { getRegistry } from "@/content/loader";
 import { getSourcesByIds } from "@/content/queries";
 import { getTopicBySlug, getTopics } from "@/content/topics";
-import { deriveProjectStatus } from "@/domain/status/derive";
 import { getCitizen } from "@/lib/citizen";
+import { axisMeta, topicImpact } from "@/lib/axes";
 import { formatDate } from "@/lib/format";
 import { PROFILES } from "@/lib/profiles";
 import { PLACEHOLDER, withPlaceholder } from "@/lib/static-params";
 import { topicChip } from "@/lib/topic-status";
+import { AxisChip, ImpactBadge } from "@/ui/AxisChip";
 import { Breadcrumbs } from "@/ui/Breadcrumbs";
 import { EmptyContent } from "@/ui/EmptyContent";
 import { ExampleCard } from "@/ui/ExampleCard";
@@ -44,7 +45,8 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
   const c = getCitizen(topic);
   const gloss = makeGlossifier();
   const project = reg.projects.find((p) => p.id === topic.projectId);
-  const inForce = project ? deriveProjectStatus(project.id, reg.events).inForce : false;
+  const impact = topicImpact(topic);
+  const axis = axisMeta(topic.axis);
   const { content } = await compileMDX({ source: topic.body, components: topicComponents(topic) });
   const provisions = topic.provisionIds.flatMap((id) => {
     const pr = reg.provisions.find((p) => p.id === id);
@@ -54,28 +56,22 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
 
   return (
     <div className="space-y-8 md:space-y-12">
-      <div className="space-y-5">
+      <div className="space-y-3 md:space-y-5">
         <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Temas", href: "/temas/" }, { label: c.question }]} />
-        <h1 className="max-w-[28ch] text-3xl font-semibold leading-tight md:text-5xl">{c.question}</h1>
+        <div className="flex flex-wrap items-center gap-2">
+          <AxisChip axis={topic.axis} />
+          {impact.level === "alto" ? <ImpactBadge /> : null}
+        </div>
+        <h1 className="max-w-[28ch] text-2xl font-bold leading-tight md:text-5xl">{c.question}</h1>
         {c.structured ? null : <p className="text-sm font-semibold text-muted">Ficha: {topic.title}</p>}
-        <p className="prose-civic text-xl leading-snug md:text-2xl">{gloss(c.summary)}</p>
+        <p className="prose-civic text-lg leading-snug md:text-2xl">{gloss(c.summary)}</p>
         <div className="flex flex-wrap items-center gap-3">
           <StatusChip chip={topicChip(topic)} />
-          <span className="text-sm text-muted">
-            {inForce ? "Verifica la vigencia en la fuente oficial." : "No es ley vigente."}{" "}
-            {project ? `Corte: ${formatDate(project.researchCutoff)}. ` : ""}
-            Última verificación: {formatDate(topic.lastVerifiedAt)}.
-          </span>
+          <span className="text-sm text-muted">Última verificación: {formatDate(topic.lastVerifiedAt)}.</span>
         </div>
-        {topic.editorialStatus === "draft" ? (
-          <p role="note" className="flex items-start gap-2 rounded-xl border border-cautionline bg-cautionsoft p-3 text-sm text-cautionink">
-            <span className="mt-0.5 shrink-0"><Icon name="alerta" size={18} /></span>
-            Ficha en borrador, pendiente de revisión humana y jurídica.
-          </p>
-        ) : null}
         {profiles.length > 0 ? (
-          <p className="flex flex-wrap items-center gap-2 text-sm">
-            <span className="text-muted">Puede interesarte si eres:</span>
+          <p className="hidden flex-wrap items-center gap-2 text-sm md:flex">
+            <span className="text-muted">Puede interesarte si eres</span>
             {profiles.map((p) => (
               <Link key={p.id} href={`/como-me-afecta/${p.id}/`} className="rounded-full border border-line bg-surface px-3 py-1 no-underline hover:border-primary">
                 {p.label.replace(/^(Soy|Tengo|Estoy|Pienso en) /, "").replace(/^un |^una /, "")}
@@ -85,26 +81,53 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         ) : null}
       </div>
 
+      {impact.reason || impact.why.length > 0 ? (
+        <section
+          aria-labelledby="por-que-importa"
+          className={`space-y-2 rounded-2xl border-2 p-4 md:space-y-3 md:p-7 ${axis.style.chip} ${axis.style.accentBorder}`}
+        >
+          <h2 id="por-que-importa" className="flex items-center gap-2 text-xl font-semibold text-ink md:text-2xl">
+            <Icon name="impacto" size={26} />
+            Por qué importa
+          </h2>
+          {impact.reason ? <p className="text-base font-medium leading-snug text-ink md:text-xl">{impact.reason}</p> : null}
+          {impact.why.length > 0 ? (
+            <ul className="list-disc space-y-1.5 pl-5 text-base leading-snug text-ink md:text-lg">
+              {impact.why.map((w) => <li key={w}>{gloss(w)}</li>)}
+            </ul>
+          ) : null}
+        </section>
+      ) : null}
+
       {c.structured ? (
         <>
           <section aria-labelledby="ejemplos" className="space-y-4">
             <h2 id="ejemplos" className="text-2xl font-semibold">Ejemplos para entenderlo</h2>
             {c.examples.length > 0 ? (
               <>
-                <p className="prose-civic text-muted">
-                  Son casos con números sencillos para que veas la idea. No son el cálculo de tu caso.
-                </p>
-                <p className="prose-civic text-muted">
-                  Las equivalencias en pesos usan el salario mínimo y la UVT de 2026; si la ley se aprueba, aplicaría con los valores del año en que rija.
+                <p className="prose-civic text-sm text-muted md:text-base">
+                  Casos con números sencillos. Tu caso puede dar otro resultado. Los pesos usan el salario mínimo y la UVT de 2026;
+                  si la ley se aprueba, se aplicarían los valores del año en que rija.
                 </p>
                 <div className="space-y-6">
                   {c.examples.map((e) => <ExampleCard key={e.persona + e.situation} example={e} gloss={gloss} />)}
                 </div>
               </>
             ) : (
-              <p className="card p-4 text-muted">Todavía no hay ejemplos para este tema. Mientras tanto, revisa el texto completo más abajo.</p>
+              <p className="card p-4 text-muted">Este tema aún no tiene ejemplos. El texto completo está más abajo.</p>
             )}
           </section>
+
+        {profiles.length > 0 ? (
+          <p className="flex flex-wrap items-center gap-2 text-sm md:hidden">
+            <span className="text-muted">Puede interesarte si eres</span>
+            {profiles.map((p) => (
+              <Link key={p.id} href={`/como-me-afecta/${p.id}/`} className="rounded-full border border-line bg-surface px-3 py-1 no-underline hover:border-primary">
+                {p.label.replace(/^(Soy|Tengo|Estoy|Pienso en) /, "").replace(/^un |^una /, "")}
+              </Link>
+            ))}
+          </p>
+        ) : null}
 
           {c.whoIsAffected.length > 0 || c.whoIsNot.length > 0 ? (
             <section aria-labelledby="a-quien" className="space-y-4">
@@ -155,7 +178,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             <h3 className="text-lg font-semibold">El texto exacto del proyecto</h3>
             <ul className="space-y-1">
               {provisions.map((p) => (
-                <li key={p.id}><Link href={p.href}>{p.label}: texto por versión y comparador</Link></li>
+                <li key={p.id}><Link href={p.href}>{p.label} (texto por versión y comparador)</Link></li>
               ))}
             </ul>
           </div>
@@ -177,7 +200,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
             </details>
           </div>
         ) : null}
-        {project ? <p><Link href={`/proyectos/${project.slug}/`}>Ver el proyecto completo: versiones, artículos e historial</Link></p> : null}
+        {project ? <p><Link href={`/proyectos/${project.slug}/`}>Ver el proyecto completo</Link></p> : null}
       </section>
     </div>
   );

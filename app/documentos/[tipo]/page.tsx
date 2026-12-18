@@ -34,7 +34,7 @@ export default async function DocumentPage({ params }: { params: Promise<Params>
   const o = loadOrientador();
   return (
     <div className="space-y-6">
-      <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Herramientas ciudadanas", href: "/rutas-ciudadanas/" }, { label: template.title }]} />
+      <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Rutas ciudadanas", href: "/rutas-ciudadanas/" }, { label: template.title }]} />
       <h1 className="text-3xl font-semibold md:text-4xl">{template.title}</h1>
       <p className="text-lg text-muted">{template.summary}</p>
       <DocumentBuilder

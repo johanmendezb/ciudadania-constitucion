@@ -16,7 +16,7 @@ test("el simulador tiene el aviso, el enlace de navegacion y el boton del inicio
   await page.getByRole("link", { name: "Simula tu caso" }).first().click();
   await expect(page).toHaveURL(/\/simulador\/$/);
   await expect(page.getByRole("heading", { level: 1, name: "Simula tu caso" })).toBeVisible();
-  await expect(page.getByText("Esto no es asesoría. La medida está en trámite")).toBeVisible();
+  await expect(page.getByText(/Compara lo que pasa hoy con lo que diría la reforma/)).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Principal" }).getByRole("link", { name: "Simula tu caso" })).toBeVisible();
 });
 
@@ -50,7 +50,7 @@ test("trabajador: salud por tramos, con axe, foco y sin datos en la URL ni en lo
   await expect(page.getByRole("heading", { name: "Resultados" })).toBeFocused();
   const card = page.getByRole("article", { name: /Cotización a salud/ });
   await expect(card).toContainText("Hoy (ley vigente)");
-  await expect(card).toContainText("Con la propuesta");
+  await expect(card).toContainText("Con la reforma");
   await expect(card).toContainText("Ver el cálculo");
   await expect(page.getByText("Esto no es asesoría; la medida está en trámite.")).toBeVisible();
   await axeOk(page);

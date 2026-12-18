@@ -21,11 +21,13 @@ const ALL = [
 ];
 
 for (const path of ALL) {
-  test(`${path} muestra el corte de investigacion y 'no es ley vigente'`, async ({ page }) => {
+  test(`${path} muestra el contador de avance y el pie con el corte`, async ({ page }) => {
     await page.goto(path);
-    const banner = page.getByRole("region", { name: "Aviso general" });
-    await expect(banner).toContainText("Corte de la investigación: 17 de diciembre de 2026");
-    await expect(banner).toContainText("No es ley vigente");
+    const bar = page.getByRole("region", { name: /^Faltan \d+ pasos? para que sea ley/ }).first();
+    await expect(bar).toBeVisible();
+    const footer = page.getByRole("contentinfo");
+    await expect(footer).toContainText("Corte de la investigación: 17 de diciembre de 2026");
+    await expect(footer).toContainText("no es ley vigente");
   });
 
   test(`${path} no contiene un 'Aprobado' suelto sin Cámara o Senado cerca`, async ({ page }) => {
@@ -67,10 +69,9 @@ test("inicio: selector de perfiles, temas y herramientas", async ({ page }) => {
   await expect(page.getByRole("link", { name: /Ver los 8 temas/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Ver los 9 temas/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Simula tu caso/ }).first()).toBeVisible();
-  await expect(page.getByRole("link", { name: /Haz algo con esto/ })).toBeVisible();
   await expect(page.locator('section[aria-labelledby="como-usar"] ol > li')).toHaveCount(4);
   await expect(page.getByRole("heading", { level: 2, name: "Cómo usar esta página" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Ver mis herramientas ciudadanas" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Qué puedes hacer ahora" })).toBeVisible();
   await expect(page.getByText("No necesitas presentar una tutela para ejercer tu ciudadanía")).toBeVisible();
   expect(await page.locator('a[href^="/temas/"]').count()).toBeGreaterThanOrEqual(6);
 });
@@ -86,7 +87,6 @@ test("tema: pregunta como H1, estado en palabras y ficha completa", async ({ pag
   await expect(page.getByRole("heading", { level: 1 })).toContainText("?");
   await expect(page.getByRole("heading", { level: 2, name: "¿En qué va en el Congreso?" })).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: "Para profundizar" })).toBeVisible();
-  await expect(page.getByText("Todavía no es ley.")).toBeVisible();
 });
 
 test("tema: un ejemplo con OCR muestra la advertencia en la fuente", async ({ page }) => {
@@ -94,12 +94,23 @@ test("tema: un ejemplo con OCR muestra la advertencia en la fuente", async ({ pa
   const ocr = page.locator("article", { hasText: "Texto oficial leído por OCR" }).first();
   if ((await ocr.count()) === 0) test.skip(true, "ningun ejemplo con base texto-ocr");
   await ocr.getByText("Fuente", { exact: true }).click();
-  await expect(ocr.getByText(/pendientes de cotejo manual/)).toBeVisible();
+  await expect(ocr.getByText(/cotejan a mano/)).toBeVisible();
 });
 
-test("rutas ciudadanas: enlazadas desde la navegacion", async ({ page }) => {
+test("qué puedo hacer: enlazado desde la navegacion y con sus seis acciones", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("navigation", { name: "Principal" }).getByRole("link", { name: "Herramientas ciudadanas" })).toBeVisible();
+  const link = page.getByRole("navigation", { name: "Principal" }).getByRole("link", { name: "Qué puedo hacer" });
+  await expect(link).toHaveAttribute("href", "/#que-hacer");
+  const section = page.locator("#que-hacer");
+  await expect(section.locator("ul > li")).toHaveCount(6);
+  await expect(section.getByRole("link", { name: "Escribir a los ponentes" })).toHaveAttribute("href", "/documentos/observacion-ponentes/");
+  await expect(section.getByRole("link", { name: "Preparar mi derecho de petición" })).toHaveAttribute("href", "/documentos/derecho-peticion/");
+  await expect(section.getByRole("link", { name: /Busca a tu senador en la página del Senado/ })).toHaveAttribute("href", /senado\.gov\.co/);
+  await expect(section.getByRole("link", { name: /Busca a tu representante/ })).toHaveAttribute("href", /camara\.gov\.co/);
+  await expect(section.getByText("Si se convoca una audiencia, la publicamos aquí.")).toBeVisible();
+  await expect(section.getByRole("link", { name: "Ver convocatorias" })).toHaveAttribute("href", "/seguimiento/");
+  // El Senado no ha votado el articulo 7 segun el estado derivado.
+  await expect(section.getByText(/El Senado todavía no vota el artículo 7/)).toBeVisible();
 });
 
 test("ninguna pagina dice 'ficticio'", async ({ page }) => {

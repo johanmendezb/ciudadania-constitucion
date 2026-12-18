@@ -11,10 +11,10 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Faltan datos para calcular: {campos}. No inventamos un resultado con datos incompletos.",
+   "conclusion": "Faltan datos para calcular ({campos}). No inventamos un resultado con datos incompletos.",
    "summary": "Faltan datos para calcular; no se inventa un resultado.",
    "calculation": [
-    "No se calculó nada: faltan datos."
+    "No se calculó nada porque faltan datos."
    ]
   },
   {
@@ -22,10 +22,10 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Revisa estos datos: {campos}. Escribe números válidos, sin signos negativos.",
+   "conclusion": "Revisa estos datos ({campos}). Escribe números válidos, sin signos negativos.",
    "summary": "Algún dato no es válido.",
    "calculation": [
-    "No se calculó nada: hay datos no válidos."
+    "No se calculó nada porque hay datos no válidos."
    ]
   },
   {
@@ -36,7 +36,7 @@
    "conclusion": "Todavía no tenemos esta regla cargada para {version}, así que no la calculamos.",
    "summary": "La regla no está cargada para esta versión.",
    "calculation": [
-    "No se calculó nada: falta la fuente de esta versión."
+    "No se calculó nada porque falta la fuente de esta versión."
    ]
   }
  ]

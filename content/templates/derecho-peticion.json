@@ -26,14 +26,14 @@
     "Una petición no obliga a la autoridad a responder lo que quieres, sino a responder de fondo y a tiempo."
   ],
   "notices": [
-    "Una petición de información no es una queja ni una demanda. Sé concreto: una pregunta por artículo suele recibir mejor respuesta.",
-    "No escribas aquí tu nombre, cédula ni dirección: se piden como espacios en blanco en el archivo que descargas."
+    "Una petición de información no es una queja ni una demanda. Sé concreto, porque una pregunta por artículo suele recibir mejor respuesta.",
+    "No escribas aquí tu nombre, cédula ni dirección. Se piden como espacios en blanco en el archivo que descargas."
   ],
   "fields": [
     {
       "id": "autoridad",
       "label": "¿A qué autoridad le pides la información?",
-      "help": "Escribe el nombre de la entidad que tendría la información. Ejemplos: Ministerio de Hacienda y Crédito Público; Secretaría General de la Cámara de Representantes; Secretaría General del Senado de la República.",
+      "help": "Escribe el nombre de la entidad que tendría la información, por ejemplo el Ministerio de Hacienda y Crédito Público, la Secretaría General de la Cámara de Representantes o la Secretaría General del Senado de la República.",
       "kind": "text",
       "required": true,
       "userWords": false,

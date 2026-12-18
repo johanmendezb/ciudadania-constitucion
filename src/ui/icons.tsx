@@ -21,7 +21,7 @@ function Svg({ children, size = 28 }: { children: ReactNode; size?: number }) {
   );
 }
 
-export type IconName = ProfileId | "persona" | "reloj" | "info" | "alerta" | "libro" | "balanza" | "flecha" | "menu" | "cerrar" | "lupa" | "si" | "no" | "calculo";
+export type IconName = ProfileId | "persona" | "reloj" | "info" | "alerta" | "libro" | "balanza" | "flecha" | "menu" | "cerrar" | "lupa" | "si" | "no" | "calculo" | "cartera" | "columnas" | "impacto" | "correo" | "documento" | "microfono" | "voto" | "compartir" | "idea" | "usuarios" | "externo";
 
 export function Icon({ name, size }: { name: IconName; size?: number }) {
   switch (name) {
@@ -64,6 +64,28 @@ export function Icon({ name, size }: { name: IconName; size?: number }) {
       return <Svg size={size}><circle cx="12" cy="12" r="9" /><path d="m8 12.5 3 3 5-6" /></Svg>;
     case "no":
       return <Svg size={size}><circle cx="12" cy="12" r="9" /><path d="M8 12h8" /></Svg>;
+    case "cartera":
+      return <Svg size={size}><path d="M4 7a2 2 0 0 1 2-2h11v4" /><path d="M4 7v11a2 2 0 0 0 2 2h13a1 1 0 0 0 1-1V10a1 1 0 0 0-1-1H6a2 2 0 0 1-2-2z" /><circle cx="16" cy="14.5" r="1.2" /></Svg>;
+    case "columnas":
+      return <Svg size={size}><path d="M3 9 12 3l9 6" /><path d="M3 9h18" /><path d="M5.5 9v8M10 9v8M14 9v8M18.5 9v8" /><path d="M3 21h18M4 17.5h16" /></Svg>;
+    case "impacto":
+      return <Svg size={size}><path d="M4 20V13M10 20V8M16 20V4" /><path d="M20 20h-18" /></Svg>;
+    case "correo":
+      return <Svg size={size}><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></Svg>;
+    case "documento":
+      return <Svg size={size}><path d="M6 3h8l4 4v14H6z" /><path d="M14 3v4h4M9 12h6M9 16h6" /></Svg>;
+    case "microfono":
+      return <Svg size={size}><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6" /></Svg>;
+    case "voto":
+      return <Svg size={size}><path d="M4 14h16v6H4z" /><path d="m8 14 4-9 4 4-4 5" /></Svg>;
+    case "compartir":
+      return <Svg size={size}><circle cx="6" cy="12" r="2.5" /><circle cx="18" cy="6" r="2.5" /><circle cx="18" cy="18" r="2.5" /><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6" /></Svg>;
+    case "idea":
+      return <Svg size={size}><path d="M9 18h6M10 21h4" /><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" /></Svg>;
+    case "usuarios":
+      return <Svg size={size}><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20a6.5 6.5 0 0 1 13 0" /><path d="M16 5a3.5 3.5 0 0 1 0 6.5M18 14.5a6.5 6.5 0 0 1 3.5 5.5" /></Svg>;
+    case "externo":
+      return <Svg size={size}><path d="M14 4h6v6M20 4l-9 9" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></Svg>;
     case "calculo":
       return <Svg size={size}><rect x="5" y="3" width="14" height="18" rx="2" /><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0" /></Svg>;
   }

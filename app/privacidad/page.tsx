@@ -8,8 +8,7 @@ export default function PrivacyPage() {
     <>
       <h1 className="text-3xl font-semibold md:text-4xl">Privacidad</h1>
       <p className="rounded-xl border-2 border-cautionline bg-cautionsoft text-cautionink p-3">
-        <strong>Borrador de política, pendiente de revisión jurídica.</strong> Describe lo que el sitio hace hoy y lo que se
-        propone hacer; puede cambiar. No es asesoría jurídica.
+        <strong>Borrador de política, pendiente de revisión jurídica.</strong> Describe lo que el sitio hace hoy y puede cambiar.
       </p>
       <section aria-labelledby="no-recoge" className="space-y-2">
         <h2 id="no-recoge" className="text-2xl font-semibold">Lo que este sitio no recoge</h2>
@@ -24,9 +23,8 @@ export default function PrivacyPage() {
       <section aria-labelledby="simulador" className="space-y-2">
         <h2 id="simulador" className="text-2xl font-semibold">Herramientas futuras</h2>
         <p>
-          Si se publican simuladores o generadores de borradores, los cálculos se harán en su propio dispositivo, sin enviar
-          sus datos a un servidor ni guardarlos por defecto. Cualquier uso de inteligencia artificial requerirá su consentimiento
-          explícito, con información clara sobre qué datos se enviarían. Esta página se actualizará antes de publicar esas herramientas.
+          El simulador y el generador de borradores calculan en tu dispositivo. No envían tus datos a un servidor ni los guardan.
+          Si algún día usamos inteligencia artificial, te pediremos consentimiento explícito y te diremos qué datos se envían.
         </p>
       </section>
       <section aria-labelledby="marco" className="space-y-2">
@@ -39,9 +37,9 @@ export default function PrivacyPage() {
       <section aria-labelledby="contacto" className="space-y-2">
         <h2 id="contacto" className="text-2xl font-semibold">Contacto</h2>
         <p>
-          Para preguntas sobre privacidad, use los{" "}
+          Para preguntas sobre privacidad, usa los{" "}
           <a className="" href={`${REPO_URL}/issues`}>issues públicos del repositorio en GitHub</a>.
-          No incluya datos personales ni sensibles en un issue público: es visible para cualquiera.
+          No pongas datos personales en un issue público. Lo ve cualquiera.
         </p>
       </section>
     </>

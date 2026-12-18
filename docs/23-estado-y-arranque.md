@@ -78,3 +78,10 @@ Lee este documento primero. Después: `CLAUDE.md`, `docs/11-decision-log.md`, `d
 - **e2e corregidos:** H1 y estado del art. 7; 8 perfiles; la tarjeta de cajas se verifica en `/temas/` (ya no está entre los 4 de la portada). Las 17 fichas cumplen primer ejemplo antes de 1.700 px y altura menor de 9.000 px (sin relajar).
 - **Paquete jurídico** (`docs/26`) reescrito: 17 URLs de fichas, simulador, orientador, 4 plantillas con puerta y secciones, 51 preguntas, 104 filas de cotejo.
 - **Verificación:** `pnpm check` exit 0 (154 pruebas Vitest); `pnpm test:e2e` exit 0 (100); `pnpm test:e2e:prod` exit 0 (5). Capturas en `/tmp/claude-501/screens/final-*.png`.
+
+## Actualización 17-12-2026 (noche): copy, impacto y contador
+
+- La guía de copy está en `docs/32-estilo-de-copy.md` (D-037). Una prueba automática revisa el contenido y la interfaz.
+- Cada tema tiene un nivel de impacto (alto o medio) con criterios y un recuadro "Por qué importa" (D-038). Hay 8 temas de impacto alto.
+- El contador fijo "Faltan N pasos para que sea ley" reemplaza los avisos repetidos. Tipografías: Libre Baskerville en títulos y Geist en texto. Los dos ejes tienen color y franja propios. La sección "Qué puedes hacer ahora" reúne las seis acciones (D-039).
+- Pendiente de copy: varios ejemplos siguen nombrando UVT en "Hoy" y "Con la reforma"; el valor en pesos se muestra debajo. Conviene pasar la frase principal a pesos.

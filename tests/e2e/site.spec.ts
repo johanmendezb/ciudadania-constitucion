@@ -34,7 +34,7 @@ test("el articulo muestra el estado con quien, fecha y pendiente", async ({ page
 
 // Modo claro y oscuro: inicio, un perfil y un tema, sin violaciones serias ni criticas.
 for (const scheme of ["light", "dark"] as const) {
-  for (const path of ["/", "/como-me-afecta/empresa/", "/temas/sobretasa-de-renta/"]) {
+  for (const path of ["/", "/como-me-afecta/empresa/", "/temas/sobretasa-de-renta/", "/temas/articulo-7-facultades-extraordinarias/", "/simulador/", "/documentos/", "/documentos/observacion-ponentes/"]) {
     test(`axe ${scheme}: ${path}`, async ({ browser }) => {
       const ctx = await browser.newContext({ colorScheme: scheme });
       const page = await ctx.newPage();
@@ -68,13 +68,100 @@ test.describe("tarjetas de estado en la portada", () => {
   }
 });
 
-test("movil: un solo aviso compacto", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 800 });
+// Contador de avance (D-039), calculado del estado derivado del proyecto.
+test("contador: pasos calculados, aviso de borrador en una linea y sin avisos repetidos", async ({ page }) => {
   await page.goto("/");
-  const notice = page.getByRole("region", { name: "Avisos del sitio" });
-  await expect(notice).toBeVisible();
-  expect((await notice.boundingBox())!.height).toBeLessThan(60);
-  await notice.getByText("Más info").click();
-  await expect(notice).toContainText("Contenido sin aprobar");
-  await expect(notice).toContainText("Corte de la investigación");
+  const bar = page.getByRole("region", { name: /^Faltan 5 pasos para que sea ley/ }).first();
+  await expect(bar).toBeVisible();
+  const label = (await bar.getAttribute("aria-label")) ?? "";
+  expect(label).toContain("Comisiones, listo");
+  expect(label).toContain("Cámara, en curso");
+  expect(label).toContain("Senado, en curso");
+  expect(label).toContain("Conciliación, pendiente");
+  expect(label).toContain("Sesiones hasta el 21 de diciembre");
+  await expect(bar.getByRole("link", { name: /Se actualiza a diario/ })).toHaveAttribute("href", "/seguimiento/");
+  const banner = page.getByRole("region", { name: "Borrador en revisión jurídica" });
+  await expect(banner).toBeVisible();
+  expect((await banner.boundingBox())!.height).toBeLessThan(34);
+  await expect(page.getByRole("region", { name: "Aviso general" })).toHaveCount(0);
+  await expect(page.getByRole("region", { name: "Avisos del sitio" })).toHaveCount(0);
+  await expect(page.getByText("Sitio informativo")).toHaveCount(1);
+  await expect(page.getByRole("contentinfo")).toContainText("Sitio informativo");
+});
+
+test("contador en movil: una linea compacta que se abre con un toque", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.goto("/temas/sobretasa-de-renta/");
+  const bar = page.getByRole("region", { name: /^Faltan \d+ pasos/ }).first();
+  expect((await bar.boundingBox())!.height).toBeLessThan(60);
+  const toggle = bar.getByRole("button", { name: "Ver los pasos" });
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await toggle.click();
+  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  await expect(bar.getByText("Senado", { exact: false }).first()).toBeVisible();
+});
+
+// Ejes (D-034): color, icono y banda propios; insignia de impacto (D-038).
+test("inicio: dos bandas de eje con su icono y chips de eje en cada tarjeta", async ({ page }) => {
+  await page.goto("/");
+  for (const id of ["estado", "bolsillo"]) {
+    const band = page.locator(`section[aria-labelledby="eje-${id}"]`);
+    await expect(band).toBeVisible();
+    await expect(band.locator("svg").first()).toBeVisible();
+    const cards = band.locator("a[href^='/temas/']").filter({ hasNot: page.locator("text=Ver los") });
+    expect(await cards.count()).toBeGreaterThan(0);
+  }
+  await expect(page.locator('section[aria-labelledby="eje-estado"]').getByText("Estado y derechos").first()).toBeVisible();
+  await expect(page.locator('section[aria-labelledby="eje-bolsillo"]').getByText("Tu bolsillo").first()).toBeVisible();
+});
+
+test("impacto alto: insignia con texto y caja Por qué importa cuando el contenido lo trae", async ({ page }) => {
+  await page.goto("/temas/articulo-7-facultades-extraordinarias/");
+  const hasImpact = (await page.getByText("Impacto alto").count()) > 0;
+  test.skip(!hasImpact, "el contenido de impacto aun no esta");
+  await expect(page.getByText("Impacto alto").first()).toBeVisible();
+  const box = page.locator('section[aria-labelledby="por-que-importa"]');
+  await expect(box.getByRole("heading", { name: "Por qué importa" })).toBeVisible();
+  expect(await box.locator("li").count()).toBeGreaterThan(0);
+  expect(await box.evaluate((el) => getComputedStyle(el).textTransform)).toBe("none");
+});
+
+test("ejemplo: Hoy y Con la reforma, con la nota legal al pie cuando existe", async ({ page }) => {
+  await page.goto("/temas/renta-personas-naturales/");
+  const card = page.locator("main article").first();
+  await expect(card.getByLabel("Hoy")).toBeVisible();
+  await expect(card.getByLabel("Con la reforma")).toBeVisible();
+  await expect(card).toContainText("Ver el cálculo");
+});
+
+// Estilo de copy (docs/32, D-037): el HTML visible no lleva raya larga, exclamaciones ni palabras prohibidas.
+const COPY_ROUTES = ["/", "/temas/articulo-7-facultades-extraordinarias/", "/simulador/", "/documentos/", "/documentos/observacion-ponentes/"];
+const FORBIDDEN: Array<[string, RegExp]> = [
+  ["raya larga", /[—–]/],
+  ["exclamacion", /[!¡]/],
+  ["potenciar", /\bpotenci(?:ar|a|an|arse|ando|ado)\b/i],
+  ["navegar", /\bnaveg(?:ar|a|an|ando)\b/i],
+  ["sin duda", /\bsin duda\b/i],
+  ["en definitiva", /\ben definitiva\b/i],
+  ["ecosistema", /\becosistemas?\b/i],
+  ["robusto", /\brobust[oa]s?\b/i],
+  ["clave", /\bclaves?\b/i],
+  ["cabe mencionar", /\bcabe mencionar\b/i],
+  ["es importante destacar", /\bes importante destacar\b/i],
+];
+test("copy: la interfaz no usa raya larga, exclamaciones ni palabras prohibidas", async ({ page }) => {
+  for (const path of COPY_ROUTES) {
+    await page.goto(path);
+    await page.evaluate(() => document.querySelectorAll("details").forEach((d) => d.setAttribute("open", "")));
+    // Solo la interfaz: se excluyen las fuentes citadas (titulos de documentos de terceros) y el cuerpo largo de la ficha.
+    const text = await page.locator("body").evaluate((b) => {
+      const c = b.cloneNode(true) as HTMLElement;
+      c.querySelectorAll("[data-copy-skip], script, style, noscript").forEach((n) => n.remove());
+      return c.innerText;
+    });
+    for (const [name, re] of FORBIDDEN) {
+      const m = re.exec(text);
+      expect(m, `${path}: ${name} cerca de "${m ? text.slice(Math.max(0, m.index - 40), m.index + 40) : ""}"`).toBeNull();
+    }
+  }
 });

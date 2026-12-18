@@ -7,15 +7,15 @@ import { amountToCop, formatCop, formatQuantity } from "@/lib/units";
 import { Icon, iconForPersona } from "./icons";
 
 const BASIS: Record<CitizenExample["basis"], { label: string; note: string; warn: boolean }> = {
-  "texto-oficial": { label: "Texto oficial", note: "El ejemplo se apoya en el texto publicado por el Congreso.", warn: false },
+  "texto-oficial": { label: "Texto oficial", note: "El ejemplo se apoya en el texto que publicó el Congreso.", warn: false },
   "texto-ocr": {
     label: "Texto oficial leído por OCR",
-    note: "El texto oficial se leyó con reconocimiento óptico (OCR) y las cifras todavía están pendientes de cotejo manual con el PDF original. Verifica el número antes de usarlo.",
+    note: "El texto oficial se leyó con reconocimiento óptico (OCR). Las cifras se cotejan a mano con el PDF original. Verifica el número antes de usarlo.",
     warn: true,
   },
   prensa: {
     label: "Prensa",
-    note: "El ejemplo se apoya en lo que reportó la prensa, no en el texto oficial. Puede cambiar o estar incompleto.",
+    note: "El ejemplo se apoya en lo que reportó la prensa. Aún no tenemos el texto oficial. Puede cambiar.",
     warn: true,
   },
 };
@@ -44,7 +44,7 @@ function Calculation({ value }: { value: unknown }): ReactNode {
   return <p>{String(value)}</p>;
 }
 
-/** Tarjeta de ejemplo: lo central de la ficha. "Hoy" frente a "Con la propuesta", y la conclusion resaltada. */
+/** Tarjeta de ejemplo: lo central de la ficha. "Hoy" frente a "Con la reforma", conclusion resaltada y nota legal al pie. */
 export function ExampleCard({
   example,
   gloss,
@@ -58,6 +58,7 @@ export function ExampleCard({
   const basis = BASIS[example.basis];
   const source = getSourcesByIds([example.sourceId])[0];
   const todaySource = example.todaySourceId ? getSourcesByIds([example.todaySourceId])[0] : undefined;
+  const legalNote = (example as { legalNote?: string }).legalNote;
   const reg = getRegistry();
   const pv = example.provisionVersionId ? reg.provisionVersions.find((x) => x.id === example.provisionVersionId) : undefined;
   const provision = pv ? reg.provisions.find((p) => p.id === pv.provisionId) : undefined;
@@ -70,7 +71,7 @@ export function ExampleCard({
         </span>
         <div className="space-y-1">
           <p>
-            <span className="inline-block rounded-full bg-accentsoft px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-accentink">
+            <span className="inline-block rounded-full bg-accentsoft px-2.5 py-0.5 text-sm font-semibold text-accentink">
               Ejemplo
             </span>
           </p>
@@ -80,12 +81,12 @@ export function ExampleCard({
       </header>
       <div className="grid gap-px bg-line md:grid-cols-2">
         <section aria-label="Hoy" className="space-y-1 bg-surface p-3 md:p-5">
-          <p className="text-sm font-bold uppercase tracking-wide text-muted">Hoy</p>
-          <p>{gloss(example.today)}</p>
+          <p className="font-serif text-base font-bold md:text-lg text-muted">Hoy</p>
+          <p className="md:text-lg md:leading-relaxed">{gloss(example.today)}</p>
         </section>
-        <section aria-label="Con la propuesta" className="space-y-1 bg-primarysoft p-3 md:p-5">
-          <p className="text-sm font-bold uppercase tracking-wide text-primaryink">Con la propuesta</p>
-          <p className="text-ink">{gloss(example.proposal)}</p>
+        <section aria-label="Con la reforma" className="space-y-1 bg-primarysoft p-3 md:p-5">
+          <p className="font-serif text-base font-bold md:text-lg text-primaryink">Con la reforma</p>
+          <p className="text-ink md:text-lg md:leading-relaxed">{gloss(example.proposal)}</p>
         </section>
       </div>
       {example.amounts && example.amounts.length > 0 ? (
@@ -94,7 +95,7 @@ export function ExampleCard({
           <ul className="mt-1 list-disc space-y-0.5 pl-5">
             {example.amounts.map((a) => (
               <li key={a.label}>
-                {a.label}: {formatQuantity(a.value)} {a.unit} (≈ {formatCop(amountToCop(a.value, a.unit))})
+                {a.label}, {formatQuantity(a.value)} {a.unit} (≈ {formatCop(amountToCop(a.value, a.unit))})
               </li>
             ))}
           </ul>
@@ -111,10 +112,10 @@ export function ExampleCard({
             <div className="space-y-2 pb-4 text-sm"><Calculation value={example.calculation} /></div>
           </details>
         ) : null}
-        <details className="group px-3 md:px-5">
+        <details data-copy-skip className="group px-3 md:px-5">
           <summary className="flex items-center gap-2 py-2 font-medium"><Icon name="libro" size={18} />Fuente</summary>
           <div className="space-y-2 pb-4 text-sm">
-            <p><strong>Base de la propuesta:</strong> {basis.label}.</p>
+            <p><strong>Base del ejemplo.</strong> {basis.label}.</p>
             <p
               className={`rounded-lg border p-2 ${basis.warn ? "border-cautionline bg-cautionsoft text-cautionink" : "border-line bg-surface2 text-muted"}`}
             >
@@ -130,7 +131,7 @@ export function ExampleCard({
             )}
             {todaySource ? (
               <p>
-                <strong>Regla de hoy:</strong>{" "}
+                <strong>Regla de hoy.</strong>{" "}
                 <a href={todaySource.url} rel="noopener noreferrer">{todaySource.title}</a>
                 <span className="block text-muted">{todaySource.publisher} · consultada el {formatDate(todaySource.accessedAt)}</span>
               </p>
@@ -143,6 +144,7 @@ export function ExampleCard({
           </div>
         </details>
       </div>
+      {legalNote ? <p className="border-t border-line bg-surface2 px-3 py-2 text-xs text-muted md:px-5">{legalNote}</p> : null}
     </article>
   );
 }

@@ -31,7 +31,7 @@ export default function LegalPathsPage() {
     <>
       <h1 className="text-3xl font-semibold md:text-4xl">Rutas ciudadanas</h1>
       <p>
-        Orientación jurídica general: no es asesoría jurídica. Esta página no radica nada por ti. Lo que respondes no sale
+        Orientación general, no asesoría jurídica. Esta página no radica nada por ti. Lo que respondes no sale
         de tu navegador ni se guarda.
       </p>
       <p>{paths.keyMessage}</p>
@@ -59,10 +59,10 @@ export default function LegalPathsPage() {
         <h2 id="elementos" className="text-2xl font-semibold">Elementos mínimos de una acción pública</h2>
         <p>{paths.requiredElements.intro}</p>
         <ol className="list-decimal space-y-1 pl-6">{paths.requiredElements.items.map((i) => <li key={i}>{i}</li>)}</ol>
-        <p>La jurisprudencia constitucional exige además que los cargos cumplan cinco mínimos:</p>
+        <p>La jurisprudencia exige además que los cargos cumplan cinco mínimos.</p>
         <ul className="list-disc space-y-1 pl-6">
           {paths.argumentMinimums.map((m) => (
-            <li key={m.name}><strong>{m.name}:</strong> {m.text}</li>
+            <li key={m.name}><strong>{m.name}.</strong> {m.text}</li>
           ))}
         </ul>
       </section>

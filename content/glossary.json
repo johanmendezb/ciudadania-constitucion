@@ -2,7 +2,7 @@
   {
     "id": "smlmv",
     "term": "SMLMV",
-    "definition": "Salario mínimo legal mensual vigente (SMLMV). El Decreto 1737 de 2015 usa la sigla con la expresión «Salarios Mínimos Mensuales Legales Vigentes (SMLMV)». Es la unidad en la que las propuestas sobre cuota monetaria de las cajas expresan los topes de ingreso: hasta 2 SMLMV para el salario individual y hasta 3 SMLMV para el ingreso combinado del trabajador y su cónyuge o compañero. El valor oficial de SMLMV a usar en cálculos está pendiente.",
+    "definition": "Salario mínimo legal mensual vigente (SMLMV). Es la unidad con la que se expresan los topes de ingreso del subsidio familiar en dinero que proponía el proyecto, hasta 2 SMLMV de ingreso propio y hasta 3 SMLMV entre el trabajador y su pareja. El valor oficial de SMLMV que se usa en los cálculos de este sitio es el de 2026, y el de 2027 está pendiente. El Decreto 1737 de 2015 usa la sigla con la expresión «Salarios Mínimos Mensuales Legales Vigentes (SMLMV)».",
     "defined": true,
     "sourceIds": [
       "src-funcionpublica-decreto-1737-2015"
@@ -11,7 +11,7 @@
   {
     "id": "adres",
     "term": "ADRES",
-    "definition": "Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES), nombre con el que la propia entidad se presenta en su sitio oficial. Es el destino al que el texto radicado proponía enviar 1 punto de los 4 puntos de aportes de las cajas (y la ponencia 0,5 puntos) para salud. Esa transferencia no es un descuento directo de nómina del trabajador: cambia la destinación del aporte parafiscal del empleador.",
+    "definition": "Administradora de los Recursos del Sistema General de Seguridad Social en Salud (ADRES), nombre con el que la propia entidad se presenta en su sitio oficial. El texto radicado proponía enviarle 1 punto de los 4 puntos de aportes de las cajas, y la ponencia, 0,5 puntos, para salud. Esa transferencia no es un descuento directo de la nómina del trabajador y cambia el destino del aporte del empleador.",
     "defined": true,
     "sourceIds": [
       "src-adres-quienes-somos"
@@ -63,14 +63,14 @@
   {
     "id": "plenaria",
     "term": "Plenaria",
-    "definition": "Instancia de cada cámara (plenaria de la Cámara de Representantes y plenaria del Senado) donde se lleva el segundo debate de un proyecto. Cada plenaria vota por separado: lo aprobado en una cámara no es automáticamente parte de la ley final.",
+    "definition": "Instancia de cada cámara (plenaria de la Cámara de Representantes y plenaria del Senado) donde se lleva el segundo debate de un proyecto. Cada plenaria vota por separado, y lo aprobado en una cámara no es automáticamente parte de la ley final.",
     "defined": true,
     "sourceIds": []
   },
   {
     "id": "conciliacion",
     "term": "Conciliación",
-    "definition": "Trámite legislativo previsto en el artículo 161 de la Constitución: cuando surgen discrepancias entre las Cámaras sobre un proyecto, ambas integran comisiones de conciliadores con el mismo número de senadores y representantes, que procuran conciliar los textos y, si no es posible, definen por mayoría. El texto escogido se publica con al menos un día de anticipación y se somete a debate y aprobación de las respectivas plenarias. Si tras repetir el segundo debate persiste la diferencia, el proyecto se considera negado. No es la conciliación entre particulares.",
+    "definition": "Trámite legislativo previsto en el artículo 161 de la Constitución. Cuando las cámaras no coinciden sobre un proyecto, ambas integran comisiones de conciliadores con el mismo número de senadores y representantes, que procuran unificar los textos y, si no es posible, definen por mayoría. El texto escogido se publica con al menos un día de anticipación y se somete a debate y aprobación de las plenarias. Si tras repetir el segundo debate persiste la diferencia, el proyecto se considera negado. No tiene que ver con la conciliación entre particulares.",
     "defined": true,
     "sourceIds": [
       "src-funcionpublica-constitucion-1991"
@@ -79,7 +79,7 @@
   {
     "id": "sancion",
     "term": "Sanción",
-    "definition": "Aprobación del Gobierno a un proyecto de ley ya aprobado por ambas cámaras. La Constitución la exige para que un proyecto sea ley (art. 157). Cuando ambas cámaras lo aprueban, el proyecto pasa al Gobierno: si no lo objeta, dispone que se promulgue como ley; si lo objeta, lo devuelve a la cámara de origen (art. 165). El Gobierno tiene 6, 10 o hasta 20 días para devolverlo con objeciones según el proyecto tenga hasta 20 artículos, de 21 a 50, o más de 50; vencido el plazo sin objeciones, el Presidente debe sancionarlo y promulgarlo (art. 166). Si el Presidente incumple el deber de sancionar, lo hace el Presidente del Congreso (art. 168). Un proyecto no sancionado no es ley.",
+    "definition": "Aprobación del Gobierno a un proyecto de ley que ya aprobaron ambas cámaras. La Constitución la exige para que un proyecto sea ley (art. 157). Cuando ambas cámaras lo aprueban, el proyecto pasa al Gobierno. Si no lo objeta, dispone que se promulgue como ley, y si lo objeta, lo devuelve a la cámara de origen (art. 165). El Gobierno tiene 6, 10 o hasta 20 días para devolverlo con objeciones, según el proyecto tenga hasta 20 artículos, de 21 a 50, o más de 50. Vencido el plazo sin objeciones, el Presidente debe sancionarlo y promulgarlo (art. 166). Si el Presidente incumple el deber de sancionar, lo hace el Presidente del Congreso (art. 168). Un proyecto no sancionado no es ley.",
     "defined": true,
     "sourceIds": [
       "src-funcionpublica-constitucion-1991"

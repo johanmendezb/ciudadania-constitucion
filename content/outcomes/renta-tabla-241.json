@@ -14,9 +14,9 @@
   "pagosLaborales": "uvt"
  },
  "calculation": [
-  "1) Base: renta líquida gravable de {rentaLiquida}.",
-  "2) Hoy: tramo con tarifa marginal de {tarifaHoy} desde {desdeHoy}: impuesto = (base - {desdeHoy}) x {tarifaHoy} + {fijoHoy} = {impuestoHoy}.",
-  "3) Propuesta: tramo con tarifa marginal de {tarifaProp} desde {desdeProp}: impuesto = (base - {desdeProp}) x {tarifaProp} + {fijoProp} = {impuestoProp}."
+  "1) La base es tu renta líquida gravable de {rentaLiquida}.",
+  "2) Hoy estás en el tramo con tarifa marginal de {tarifaHoy} desde {desdeHoy}, así que el impuesto es (base - {desdeHoy}) x {tarifaHoy} + {fijoHoy} = {impuestoHoy}.",
+  "3) Con la propuesta estás en el tramo con tarifa marginal de {tarifaProp} desde {desdeProp}, así que el impuesto es (base - {desdeProp}) x {tarifaProp} + {fijoProp} = {impuestoProp}."
  ],
  "entries": [
   {
@@ -57,10 +57,10 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Con solo tus pagos laborales no podemos calcular el impuesto: falta tu renta líquida gravable, que sale de restar costos, deducciones y rentas exentas. No inventamos un cálculo con el salario.",
-   "summary": "Con solo el salario faltan deducciones: no se calcula.",
+   "conclusion": "Con solo tus pagos laborales no podemos calcular el impuesto, porque falta tu renta líquida gravable, que sale de restar costos, deducciones y rentas exentas. No inventamos un cálculo con el salario.",
+   "summary": "Con solo el salario faltan deducciones y no se calcula.",
    "calculation": [
-    "Tus pagos laborales de {pagosLaborales} no bastan: el impuesto se calcula sobre la renta líquida gravable, después de restar deducciones y rentas exentas."
+    "Tus pagos laborales de {pagosLaborales} no bastan, porque el impuesto se calcula sobre la renta líquida gravable, después de restar deducciones y rentas exentas."
    ]
   }
  ]

@@ -10,7 +10,7 @@ const OFFICIALITY: Record<Source["officiality"], string> = {
 export function SourceList({ sources }: { sources: Source[] }) {
   if (sources.length === 0) return <p>No hay fuentes registradas.</p>;
   return (
-    <ul className="space-y-3">
+    <ul data-copy-skip className="space-y-3">
       {sources.map((s) => (
         <li key={s.id} id={s.id} className="rounded-xl border border-line bg-surface p-3">
           <a className="font-medium" href={s.url} rel="noopener noreferrer">

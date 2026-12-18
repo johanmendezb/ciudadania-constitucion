@@ -27,7 +27,7 @@
   ],
   "notices": [
     "La tutela no sirve para pedir en abstracto que se anule o se cambie una ley. Si lo que quieres es cuestionar una ley, la vía es otra (acción pública, cuando la norma esté vigente).",
-    "El borrador no promete ningún resultado: decidir si la tutela procede le corresponde a un juez.",
+    "El borrador no promete ningún resultado. Decidir si la tutela procede le corresponde a un juez.",
     "Escribe solo los datos necesarios. No incluyas datos de salud, ideología ni información de tu familia si no son indispensables para explicar el caso."
   ],
   "fields": [
@@ -52,7 +52,7 @@
     },
     {
       "id": "hechos",
-      "label": "Hechos: qué pasó, cuándo y quién",
+      "label": "Hechos (qué pasó, cuándo y quién)",
       "help": "Cuenta los hechos en orden cronológico, con fechas. Solo hechos, sin opiniones. Mínimo unas dos o tres frases.",
       "kind": "textarea",
       "required": true,
@@ -62,7 +62,7 @@
     {
       "id": "derecho",
       "label": "Derecho fundamental que consideras afectado",
-      "help": "Escribe cuál derecho (por ejemplo: salud, trabajo, petición, debido proceso, mínimo vital) y por qué crees que se afecta. No hace falta citar el artículo.",
+      "help": "Escribe cuál derecho (por ejemplo salud, trabajo, petición, debido proceso o mínimo vital) y por qué crees que se afecta. No hace falta citar el artículo.",
       "kind": "text",
       "required": true,
       "userWords": true,
@@ -107,7 +107,7 @@
     {
       "id": "otros_medios",
       "label": "¿Hay otro medio judicial o administrativo para tu caso?",
-      "help": "La tutela es subsidiaria: normalmente se usa cuando no hay otro medio o cuando el otro no es idóneo o eficaz para tu caso. Piensa en recursos, quejas, demandas ante otra jurisdicción.",
+      "help": "La tutela es subsidiaria. Normalmente se usa cuando no hay otro medio o cuando el otro no es idóneo o eficaz para tu caso. Piensa en recursos, quejas y demandas ante otra jurisdicción.",
       "kind": "select",
       "required": true,
       "userWords": false,
@@ -139,7 +139,7 @@
     {
       "id": "perjuicio",
       "label": "¿Hay un perjuicio grave e inminente que no puede repararse después?",
-      "help": "Solo si lo hay se puede pedir como mecanismo transitorio mientras se decide el otro medio. Responde con honestidad: un juez lo evaluará.",
+      "help": "Solo si lo hay se puede pedir como mecanismo transitorio mientras se decide el otro medio. Responde con honestidad, porque un juez lo evaluará.",
       "kind": "select",
       "required": false,
       "userWords": false,
@@ -199,7 +199,7 @@
     {
       "id": "pruebas",
       "label": "Pruebas que tienes (opcional)",
-      "help": "Lista los documentos o pruebas que ya tienes (sin adjuntarlos aquí). Por ejemplo: carta de respuesta, fotos, correos.",
+      "help": "Lista los documentos o pruebas que ya tienes, sin adjuntarlos aquí. Por ejemplo, carta de respuesta, fotos, correos.",
       "kind": "textarea",
       "required": false,
       "userWords": true,
@@ -208,7 +208,7 @@
     {
       "id": "pretension",
       "label": "¿Qué le pides al juez?",
-      "help": "Una orden concreta y proporcionada: que la autoridad haga o deje de hacer algo.",
+      "help": "Una orden concreta y proporcionada. Que la autoridad haga o deje de hacer algo.",
       "kind": "textarea",
       "required": true,
       "userWords": true,

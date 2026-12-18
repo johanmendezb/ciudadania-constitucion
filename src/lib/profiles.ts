@@ -27,9 +27,9 @@ export const PROFILES: Profile[] = [
   {
     id: "ciudadano",
     label: "Ciudadano o ciudadana",
-    hint: "Todas las personas: cambios al Estado, tus derechos y el poder del Presidente",
+    hint: "Cambios al Estado, a tus derechos y al poder del Presidente.",
     title: "Si eres ciudadano o ciudadana",
-    intro: "Aquí ves los temas del proyecto que tocan a todas las personas: los poderes del Presidente, la organización del Estado y tus derechos.",
+    intro: "Aquí ves los temas que tocan a todas las personas, como los poderes del Presidente y la organización del Estado.",
     keywords: ["ciudadano", "ciudadana", "persona", "usuario", "usuaria"],
   },
   {

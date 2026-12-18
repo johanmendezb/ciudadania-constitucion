@@ -42,15 +42,15 @@
   ],
   "notices": [
     "Esta demanda solo puede prepararse contra una norma vigente. No es posible contra un proyecto de ley en trámite.",
-    "El desacuerdo político, la inconveniencia o el costo de una norma no son un cargo de inconstitucionalidad: se necesita explicar cómo el texto contradice una regla constitucional concreta.",
-    "Los puntos de partida de cargo son líneas de investigación, no conclusiones: no afirman que ningún artículo sea inconstitucional.",
+    "El desacuerdo político, la inconveniencia o el costo de una norma no son un cargo de inconstitucionalidad. Hay que explicar cómo el texto contradice una regla constitucional concreta.",
+    "Los puntos de partida de cargo son líneas de investigación y no conclusiones. No afirman que ningún artículo sea inconstitucional.",
     "No hace falta acreditar un perjuicio personal para esta acción, pero sí cumplir los requisitos de la demanda y tener la ciudadanía que exige la Constitución."
   ],
   "fields": [
     {
       "id": "norma_identificacion",
-      "label": "Norma acusada: identificación",
-      "help": "Tipo, número y año de la norma, y artículo, inciso o expresión que acusas. Ejemplo de formato: Ley XX de AAAA, artículo N, inciso M.",
+      "label": "Norma acusada (identificación)",
+      "help": "Tipo, número y año de la norma, y artículo, inciso o expresión que acusas. Por ejemplo, Ley XX de AAAA, artículo N, inciso M.",
       "kind": "text",
       "required": true,
       "userWords": false,
@@ -58,8 +58,8 @@
     },
     {
       "id": "norma_texto",
-      "label": "Norma acusada: transcripción literal",
-      "help": "Copia exactamente el texto oficial de la parte acusada, sin resumir ni parafrasear. Si no tienes el texto exacto, no sigas: aporta una copia de la publicación oficial.",
+      "label": "Norma acusada (transcripción literal)",
+      "help": "Copia exactamente el texto oficial de la parte acusada, sin resumir ni parafrasear. Si no tienes el texto exacto, no sigas y aporta una copia de la publicación oficial.",
       "kind": "textarea",
       "required": true,
       "userWords": false,
@@ -77,7 +77,7 @@
     {
       "id": "fecha_publicacion_norma",
       "label": "Fecha de publicación (AAAA-MM-DD)",
-      "help": "Necesaria si alegas vicios de procedimiento: las acciones por vicios de forma caducan en un año desde la publicación (Constitución, art. 242 num. 3).",
+      "help": "Necesaria si alegas vicios de procedimiento. Las acciones por vicios de forma caducan en un año desde la publicación (Constitución, art. 242 num. 3).",
       "kind": "date",
       "required": false,
       "userWords": false,
@@ -94,11 +94,11 @@
       "options": [
         {
           "value": "ley",
-          "label": "Es una ley (contenido material o vicios de procedimiento): Constitución, art. 241 num. 4"
+          "label": "Es una ley, por su contenido o por vicios de procedimiento (Constitución, art. 241 num. 4)"
         },
         {
           "value": "decreto-ley",
-          "label": "Es un decreto con fuerza de ley dictado con facultades del art. 150 num. 10: Constitución, art. 241 num. 5"
+          "label": "Es un decreto con fuerza de ley dictado con facultades del art. 150 num. 10 (Constitución, art. 241 num. 5)"
         }
       ]
     },
@@ -113,7 +113,7 @@
     },
     {
       "id": "regla_contraste",
-      "label": "Regla de contraste: qué exige esa norma constitucional",
+      "label": "Qué exige la norma constitucional con la que lo comparas",
       "help": "Explica qué dice o exige la regla constitucional que citas. No basta con nombrar el artículo.",
       "kind": "textarea",
       "required": true,
@@ -122,8 +122,8 @@
     },
     {
       "id": "conflicto",
-      "label": "Conflicto: cómo el texto contradice esa regla",
-      "help": "Muestra, con el texto exacto, en qué punto contradice la regla constitucional. Evita decir que es injusta o inconveniente: tiene que ser un argumento constitucional.",
+      "label": "Cómo el texto contradice esa regla constitucional",
+      "help": "Muestra, con el texto exacto, en qué punto contradice la regla constitucional. Evita decir que es injusta o inconveniente, porque tiene que ser un argumento constitucional.",
       "kind": "textarea",
       "required": true,
       "userWords": true,
@@ -141,7 +141,7 @@
     {
       "id": "vicio_procedimiento",
       "label": "Vicio de procedimiento (opcional)",
-      "help": "Solo si alegas que se violó el trámite: explica cuál era el trámite que exige la Constitución y cómo se quebrantó (Decreto 2067, art. 2 num. 4).",
+      "help": "Solo si alegas que se violó el trámite. Explica cuál era el trámite que exige la Constitución y cómo se quebrantó (Decreto 2067, art. 2 num. 4).",
       "kind": "textarea",
       "required": false,
       "userWords": true,
@@ -200,8 +200,8 @@
     },
     {
       "id": "chk_claridad",
-      "label": "Claridad: ¿tu argumento se entiende y tiene hilo conductor?",
-      "help": "Léelo en voz alta o pídele a otra persona que lo lea: debe seguirse sin saltos.",
+      "label": "¿Tu argumento se entiende y tiene hilo conductor? (claridad)",
+      "help": "Léelo en voz alta o pídele a otra persona que lo lea. Debe seguirse sin saltos.",
       "kind": "select",
       "required": true,
       "userWords": false,
@@ -219,7 +219,7 @@
     },
     {
       "id": "chk_certeza",
-      "label": "Certeza: ¿tu argumento se dirige contra lo que dice el texto, no contra una interpretación inventada?",
+      "label": "¿Tu argumento se dirige contra lo que dice el texto y no contra una interpretación inventada? (certeza)",
       "help": "Compara con la transcripción literal.",
       "kind": "select",
       "required": true,
@@ -238,7 +238,7 @@
     },
     {
       "id": "chk_especificidad",
-      "label": "Especificidad: ¿explicas el conflicto concreto con una regla constitucional?",
+      "label": "¿Explicas el conflicto concreto con una regla constitucional? (especificidad)",
       "help": "Un solo argumento concreto es mejor que una lista de quejas.",
       "kind": "select",
       "required": true,
@@ -257,7 +257,7 @@
     },
     {
       "id": "chk_pertinencia",
-      "label": "Pertinencia: ¿es un argumento constitucional y no solo crítica política, económica o de conveniencia?",
+      "label": "¿Es un argumento constitucional y no solo crítica política, económica o de conveniencia? (pertinencia)",
       "help": "Si tu razón principal es que la norma es injusta, costosa o inconveniente, aún no es un cargo.",
       "kind": "select",
       "required": true,
@@ -276,7 +276,7 @@
     },
     {
       "id": "chk_suficiencia",
-      "label": "Suficiencia: ¿aportas elementos que generan una duda mínima sobre la constitucionalidad?",
+      "label": "¿Aportas elementos que generan una duda mínima sobre la constitucionalidad? (suficiencia)",
       "help": "Incluye los datos y fuentes que permitan a la Corte empezar a estudiar el cargo.",
       "kind": "select",
       "required": true,

@@ -7,13 +7,25 @@
 - El frontmatter de las fichas (`src/content/schema/topic.ts`) suma `question`, `summary` (máx. 45 palabras), `profiles`, `whoIsAffected`, `whoIsNot`, `examples`, `notMeaning` y `pending`. El contrato se valida en `tests/contract/topics.test.ts`: mínimo 2 ejemplos por ficha (máx. 4), `sourceId` existente, marcador OCR obligatorio cuando una base `texto-ocr` trae cifras, sin pesos, sin la palabra "ficticio".
 - Las 6 fichas iniciales se reescribieron con título de resultado, cuerpo en 5 secciones (En pocas palabras, Ejemplos, Cómo va en el Congreso, Lo que no significa, Para profundizar) y personas reconocibles. El estado y el texto oficial los muestra la UI, no el cuerpo.
 
+## Reglas de copy aplicadas (D-037 y D-038, 17-12-2026)
+
+Reescritura completa de las 17 fichas, los resultados del simulador (`content/outcomes`), los textos de ayuda de las plantillas y cinco definiciones del glosario, según `docs/32-estilo-de-copy.md`.
+
+- **Tarjeta de ejemplo en dos capas.** `today` y `proposal` van en lenguaje llano: máximo 30 palabras cada uno, sin nombres de leyes, sin números de artículo y sin el marcador de OCR. Las cifras salen de `amounts` (la tarjeta las convierte a pesos de 2026), y toda cifra en UVT o salarios mínimos que aparezca en `today`, `proposal` o `takeaway` debe estar también en `amounts`. El título de la tarjeta (`persona` y `situation`) se conserva. `takeaway` es una frase corta.
+- **`legalNote` (campo nuevo, opcional).** Una línea pequeña al final de la tarjeta con la norma de hoy, el artículo de la propuesta con su página en la ponencia de segundo debate, las versiones, las fuentes y el marcador "(cifra leída por OCR, pendiente de revisión manual)". Ese marcador ahora es obligatorio en `legalNote` cuando la base es `texto-ocr` y hay cifras, y no puede aparecer en `today`, `proposal` ni `calculation`.
+- **Criticidad (D-038).** Cada ficha declara `impact` (`alto` o `medio`), `impactReason` (una frase con el criterio) y `whyItMatters` (2 a 4 viñetas con escenarios posibles, atados al texto, en condicional). Criterios para `alto`: cambia quién decide en el Estado, afecta a todas las personas, toca derechos fundamentales o el bolsillo de la mayoría de hogares. Impacto alto (8): artículo 7, DIAN, austeridad y empleo público, seguridad social, fondos públicos y regiones, renta de personas, IVA y cotización a salud. Impacto medio (9): cajas, arancel y habeas data, combustibles y energía, aportes de nómina, impuestos al consumo, plataformas y compras en el exterior, sobretasa, tenderos y venta de activos.
+- **Texto principal sin nombres de leyes.** Los nombres de leyes y artículos quedan en `legalNote`, en la sección "Para profundizar" y en `pending`. El resto del texto usa frases cortas, sin dos puntos de suspenso, sin tríadas y sin las palabras de la lista de `docs/32`.
+- **Prueba automática.** `tests/unit/copy.test.ts` recorre el frontmatter y el cuerpo de las fichas, los resultados del simulador, los textos de ayuda de las plantillas (título, resumen, avisos, etiquetas, ayudas, marcas de posición y opciones) y el glosario. Falla con rayas largas, exclamaciones, dos puntos seguidos de espacio, y las palabras prohibidas (potenciar, navegar, sin duda, en definitiva, ecosistema, robusto, clave, cabe mencionar, es importante destacar y "fundamental" como adjetivo, salvo en "derecho fundamental"). No revisa `legalNote`, el cuerpo jurídico de las plantillas ni las fuentes. También exige que `today` y `proposal` no nombren leyes ni artículos. Antes de la reescritura encontró 436 hallazgos en estas cuatro familias de texto.
+- **Contratos actualizados.** `tests/contract/topics.test.ts` pide el marcador de OCR en `legalNote`, valida la criticidad y cruza las cifras de las tarjetas con `amounts`. El esquema (`src/content/schema/topic.ts`) limita `today` y `proposal` a 30 palabras y exige `impact`, `impactReason` y `whyItMatters`.
+- **Cambio visible para pruebas de interfaz.** La etiqueta del campo de hechos de la plantilla de tutela pasó de "Hechos: qué pasó, cuándo y quién" a "Hechos (qué pasó, cuándo y quién)", y las etiquetas de los criterios de la acción pública ya no llevan dos puntos. `tests/e2e/legal.spec.ts` busca la etiqueta anterior y hay que ajustarlo.
+
 ## Reglas de los ejemplos
 
-Las cantidades se escriben en SMLMV o UVT; los pesos nunca van en el contenido. La tarjeta los calcula en código a partir del campo estructurado `amounts` (`src/lib/units.ts`: SMLMV 2026 $1.750.905, Decreto 1469 de 2025; UVT 2026 $52.374, Resolución DIAN 000238 de 2025) y los muestra como "En pesos de 2026" (D-032). Toda cuenta va paso a paso en `calculation`. El lado "Hoy" cita la ley vigente con `todaySourceId` (se ve en la sección Fuente); si falta una parte, `today` dice "pendiente de verificar" solo para esa parte, y sin `todaySourceId` el contrato exige esa frase. La base `texto-ocr` y el marcador de OCR se mantienen en el lado de la propuesta. Fuente de las reglas vigentes: `research/2026-12-17-reglas-vigentes.md`.
+Las cantidades se escriben en SMLMV o UVT; los pesos nunca van en el contenido. La tarjeta los calcula en código a partir del campo estructurado `amounts` (`src/lib/units.ts`: SMLMV 2026 $1.750.905, Decreto 1469 de 2025; UVT 2026 $52.374, Resolución DIAN 000238 de 2025) y los muestra como "En pesos de 2026" (D-032). Toda cuenta va paso a paso en `calculation`. El lado "Hoy" cita la ley vigente con `todaySourceId` (se ve en la sección Fuente); si falta una parte, `today` dice "pendiente de verificar" solo para esa parte, y sin `todaySourceId` el contrato exige esa frase. La base `texto-ocr` se mantiene, y el marcador de OCR pasa a `legalNote` (ver la sección siguiente). Fuente de las reglas vigentes: `research/2026-12-17-reglas-vigentes.md`.
 
 ## Ejemplos, fuente y base
 
-Todos usan la ponencia de segundo debate (PDF oficial, leída por OCR), base `texto-ocr`, con el marcador en `proposal`. Ninguno usa base `prensa`.
+Todos usan la ponencia de segundo debate (PDF oficial, leída por OCR), base `texto-ocr`, con el marcador en `legalNote`. Ninguno usa base `prensa`.
 
 | Ficha | Ejemplo | Fuente de la regla de hoy (todaySourceId) | Estado |
 |---|---|---|---|
@@ -42,7 +54,7 @@ Todos usan la ponencia de segundo debate (PDF oficial, leída por OCR), base `te
 
 ### Fichas nuevas (D-034, 17-12-2026)
 
-Todas con base `texto-ocr` (ponencia de segundo debate) y marcador de OCR en `proposal`. Los ejemplos de Estado son cualitativos; los de Bolsillo usan porcentajes, tramos y UVT (sin pesos: las tarifas en pesos de cigarrillos, cerveza y bebidas están en el texto oficial y se remiten a él).
+Todas con base `texto-ocr` (ponencia de segundo debate) y marcador de OCR en `legalNote`. Los ejemplos de Estado son cualitativos; los de Bolsillo usan porcentajes, tramos y UVT (sin pesos: las tarifas en pesos de cigarrillos, cerveza y bebidas están en el texto oficial y se remiten a él).
 
 | Eje, prioridad y ficha | Ejemplos | Lado "Hoy" con fuente | Estado |
 |---|---|---|---|

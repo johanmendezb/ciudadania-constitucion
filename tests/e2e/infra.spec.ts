@@ -34,14 +34,14 @@ test("correcciones lista las correcciones del 17 de diciembre de 2026", async ({
 test("seguimiento no promete mas de lo que hace y muestra la ultima revision", async ({ page }) => {
   await page.goto("/seguimiento/");
   await expect(page.getByText("Revisamos a diario mientras haya sesiones")).toBeVisible();
-  await expect(page.getByText("Puede haber retrasos")).toBeVisible();
+  await expect(page.getByText("Puede haber retraso")).toBeVisible();
   await expect(page.getByText("prevalece la fuente oficial")).toBeVisible();
   await expect(page.getByText(/Última revisión registrada: \d+ de \w+ de \d{4}/)).toBeVisible();
 });
 
-test("inicio enlaza al seguimiento diario con la ultima revision", async ({ page }) => {
+test("el contador enlaza al seguimiento con la ultima revision", async ({ page }) => {
   await page.goto("/");
-  const link = page.getByRole("link", { name: /Seguimiento diario del trámite · última revisión: \d+ de/ });
+  const link = page.getByRole("link", { name: /Se actualiza a diario · última revisión \d+ \w{3}/ }).first();
   await expect(link).toHaveAttribute("href", "/seguimiento/");
 });
 

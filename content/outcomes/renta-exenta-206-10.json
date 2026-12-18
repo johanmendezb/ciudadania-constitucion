@@ -11,9 +11,9 @@
  },
  "calculation": [
   "1) El 25% de tus pagos laborales de {pagos} es {veinticinco}.",
-  "2) Hoy el tope es {topeHoy}: el descuento es el menor de los dos, {descuentoHoy}.",
-  "3) Propuesta: el tope es {topeProp}: el descuento es {descuentoProp}.",
-  "4) Diferencia: {perdida} menos de descuento."
+  "2) Hoy el tope es {topeHoy} y el descuento es el menor de los dos, {descuentoHoy}.",
+  "3) Con la propuesta el tope es {topeProp} y el descuento es {descuentoProp}.",
+  "4) La diferencia es de {perdida} menos de descuento."
  ],
  "entries": [
   {
@@ -21,7 +21,7 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "El descuento del 25% de tus pagos laborales no cambiaría: ninguno de los dos topes te limita.",
+   "conclusion": "El descuento del 25% de tus pagos laborales no cambiaría, porque ninguno de los dos topes te limita.",
    "summary": "El descuento no cambia.",
    "today": "Hoy descontarías {descuentoHoy}.",
    "proposal": "Con la propuesta descontarías {descuentoProp}.",
@@ -32,7 +32,7 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Tu descuento del 25% bajaría en {perdida}: el tope pasaría de {topeHoy} a {topeProp}.",
+   "conclusion": "Tu descuento del 25% bajaría en {perdida}, porque el tope pasaría de {topeHoy} a {topeProp}.",
    "summary": "El descuento de los pagos laborales baja por el nuevo tope.",
    "today": "Hoy descontarías {descuentoHoy} (el 25% serían {veinticinco}; el tope es {topeHoy}).",
    "proposal": "Con la propuesta descontarías {descuentoProp} (el tope sería {topeProp}).",

@@ -18,9 +18,9 @@
   "okHorasProp": "ok"
  },
  "calculation": [
-  "1) Tu ingreso: {indiv}; el de tu pareja: {pareja}; suma: {conjunto}; horas al mes: {horas}.",
-  "2) Hoy (Ley 789 de 2002, art. 3): individual hasta {topeIndHoy}: {okIndHoy}; conjunto hasta {topeConjHoy}: {okConjHoy}; al menos {horasMin} horas: {okHorasHoy}.",
-  "3) Propuesta (art. 37): individual hasta {topeIndProp}: {okIndProp}; conjunto hasta {topeConjProp}: {okConjProp}; al menos {horasMin} horas: {okHorasProp}.",
+  "1) Tu ingreso es {indiv}, el de tu pareja {pareja}, la suma {conjunto} y tus horas al mes {horas}.",
+  "2) Hoy el tope individual es {topeIndHoy} ({okIndHoy}), el conjunto {topeConjHoy} ({okConjHoy}) y las horas mínimas {horasMin} ({okHorasHoy}).",
+  "3) Con la propuesta el tope individual es {topeIndProp} ({okIndProp}), el conjunto {topeConjProp} ({okConjProp}) y las horas mínimas {horasMin} ({okHorasProp}).",
   "Igual al tope todavía cumple (el texto dice que no se sobrepase)."
  ],
  "entries": [
@@ -62,8 +62,8 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Según los números, no cumplirías hoy pero sí con el texto propuesto. Revisa los datos: la propuesta baja los topes, así que no es lo esperable. Ese artículo (arts. 37 a 39) fue eliminado en ambas cámaras, según la prensa (reportado, sin acta oficial).",
-   "summary": "Resultado inesperado: revisa los datos.",
+   "conclusion": "Según los números, no cumplirías hoy pero sí con el texto propuesto. Revisa los datos, porque la propuesta baja los topes y eso no es lo esperable. Ese artículo (arts. 37 a 39) fue eliminado en ambas cámaras, según la prensa (reportado, sin acta oficial).",
+   "summary": "Resultado inesperado, revisa los datos.",
    "today": "Hoy no cumples al menos uno de los límites.",
    "proposal": "Con el texto propuesto los cumplirías. Eliminado en ambas cámaras (reportado).",
    "difference": "Cambia a cumplir."

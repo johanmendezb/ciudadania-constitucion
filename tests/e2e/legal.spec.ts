@@ -49,7 +49,7 @@ test("tutela: bloquea una ley en abstracto y muestra la puerta (T-04)", async ({
 test("tutela: una situacion concreta completa habilita el borrador", async ({ page }) => {
   await page.goto("/documentos/tutela/");
   await page.getByLabel(/¿Qué quieres cuestionar\?/).selectOption("situacion-concreta");
-  await page.getByLabel(/Hechos: qué pasó/).fill("El 3 de marzo la entidad me negó el servicio sin dar ninguna explicación y sigue negándolo.");
+  await page.getByLabel(/Hechos \(qué pasó/).fill("El 3 de marzo la entidad me negó el servicio sin dar ninguna explicación y sigue negándolo.");
   await page.getByLabel(/Derecho fundamental que consideras/).fill("Salud");
   await page.getByLabel(/Autoridad o particular responsable/).fill("La entidad X");
   await page.getByLabel(/¿La afectación existe todavía\?/).selectOption("actual");

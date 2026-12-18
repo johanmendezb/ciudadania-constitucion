@@ -135,7 +135,7 @@ describe("ejes del sitio (D-034)", () => {
   it("el articulo 7 tiene un ejemplo de ciudadano y uno sobre lo que NO permite respecto de la JEP", () => {
     const a7 = topics.find((t) => t.slug === "articulo-7-facultades-extraordinarias")!;
     expect(a7.examples.some((e) => /ciudadan/i.test(e.persona))).toBe(true);
-    expect(a7.examples.some((e) => /JEP/.test(e.persona) && /NO permite/.test(e.takeaway))).toBe(true);
+    expect(a7.examples.some((e) => /JEP/.test(e.persona) && /no permite/i.test(e.takeaway))).toBe(true);
     expect(a7.pending.filter((p) => p.startsWith("Pregunta abierta")).length).toBeGreaterThanOrEqual(5);
   });
 
@@ -177,6 +177,47 @@ describe("ejes del sitio (D-034)", () => {
   });
 });
 
+describe("criticidad (D-038)", () => {
+  const topics = loadAllTopics();
+
+  it("todo tema declara su impacto con una razon y de 2 a 4 escenarios, y los de impacto alto usan el condicional", () => {
+    for (const t of topics) {
+      expect(["alto", "medio"], t.id).toContain(t.impact);
+      expect(t.impactReason.length, t.id).toBeGreaterThan(30);
+      expect(t.whyItMatters.length, t.id).toBeGreaterThanOrEqual(2);
+      expect(t.whyItMatters.length, t.id).toBeLessThanOrEqual(4);
+      if (t.impact === "alto") expect(t.whyItMatters.join(" "), t.id).toMatch(/podr[ií]an?/i);
+    }
+  });
+
+  it("el articulo 7, la DIAN, la austeridad y la seguridad social son de impacto alto", () => {
+    for (const slug of ["articulo-7-facultades-extraordinarias", "dian-nuevos-poderes", "austeridad-empleo-contratos-estado", "seguridad-social-salud-pensiones-cesante"])
+      expect(topics.find((t) => t.slug === slug)!.impact, slug).toBe("alto");
+  });
+
+  it("el articulo 7 explica con hechos que el Presidente podria reorganizar entidades sin una nueva ley", () => {
+    const a7 = topics.find((t) => t.slug === "articulo-7-facultades-extraordinarias")!;
+    const text = a7.whyItMatters.join(" ");
+    expect(text).toMatch(/seis meses/);
+    expect(text).toMatch(/suprimir/);
+    expect(text).toMatch(/Congreso/);
+  });
+
+  it("las cifras en UVT o salarios minimos de today, proposal y takeaway estan en los montos estructurados", () => {
+    const num = (s: string) => Number(s.replace(/\./g, "").replace(",", "."));
+    const bad: string[] = [];
+    for (const t of topics)
+      for (const ex of t.examples) {
+        const values = new Set((ex.amounts ?? []).map((a) => a.value));
+        const text = [ex.today, ex.proposal, ex.takeaway].join(" ");
+        for (const m of text.matchAll(/(\d[\d.]*(?:,\d+)?)\s+(?:UVT|SMLMV|salarios? m[ií]nimos?)/g)) {
+          if (!values.has(num(m[1]!))) bad.push(`${t.id}: ${ex.persona}: ${m[0]}`);
+        }
+      }
+    expect(bad).toEqual([]);
+  });
+});
+
 describe("contrato de lenguaje claro (docs/27)", () => {
   const topics = loadAllTopics();
 
@@ -208,7 +249,7 @@ describe("contrato de lenguaje claro (docs/27)", () => {
     }
   });
 
-  it("todo ejemplo con cifra leida por OCR lleva el marcador en proposal o calculation", () => {
+  it("todo ejemplo con cifra leida por OCR lleva el marcador en legalNote (la letra pequena) y no en today ni proposal", () => {
     let ocr = 0;
     for (const t of topics) {
       for (const ex of t.examples) {
@@ -216,7 +257,8 @@ describe("contrato de lenguaje claro (docs/27)", () => {
         ocr++;
         expect(OCR_SOURCES_OK(ex.sourceId), `${t.id}: ${ex.persona}: la base OCR debe citar un PDF oficial`).toBe(true);
         const hasNumber = /\d/.test([ex.situation, ex.today, ex.proposal, ex.takeaway, ex.calculation ?? ""].join(" "));
-        if (hasNumber) expect((ex.proposal + " " + (ex.calculation ?? "")).includes(OCR_MARKER), `${t.id}: ${ex.persona}`).toBe(true);
+        if (hasNumber) expect((ex.legalNote ?? "").includes(OCR_MARKER), `${t.id}: ${ex.persona}`).toBe(true);
+        expect([ex.today, ex.proposal, ex.calculation ?? ""].join(" "), `${t.id}: ${ex.persona}`).not.toMatch(/OCR/);
       }
     }
     expect(ocr).toBeGreaterThan(10);

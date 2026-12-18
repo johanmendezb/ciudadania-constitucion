@@ -17,10 +17,10 @@
   "diferenciaTarifa": "num"
  },
  "calculation": [
-  "1) Renta líquida gravable: {rlg}; año gravable {anio}; entidad financiera: {financiera}.",
-  "2) Hoy: tarifa de {tarifaHoy} ({puntosHoy} puntos de sobretasa = {sobretasaHoyUvt}).",
-  "3) Propuesta: tarifa de {tarifaProp} ({puntosProp} puntos de sobretasa = {sobretasaPropUvt}); umbral aplicable {umbral}.",
-  "4) Diferencia de sobretasa: {diferenciaUvt}."
+  "1) Renta líquida gravable de {rlg}, año gravable {anio}, entidad financiera {financiera}.",
+  "2) Hoy la tarifa es {tarifaHoy}, con {puntosHoy} puntos de sobretasa, o sea {sobretasaHoyUvt}.",
+  "3) Con la propuesta la tarifa es {tarifaProp}, con {puntosProp} puntos de sobretasa, o sea {sobretasaPropUvt}, y el umbral aplicable es {umbral}.",
+  "4) La diferencia de sobretasa es {diferenciaUvt}."
  ],
  "entries": [
   {
@@ -30,8 +30,8 @@
    ],
    "conclusion": "No pagarías sobretasa ni hoy ni con la propuesta en {anio}.",
    "summary": "Sin sobretasa hoy ni con la propuesta.",
-   "today": "Hoy: tarifa de {tarifaHoy}, sin sobretasa.",
-   "proposal": "Con la propuesta: tarifa de {tarifaProp}, sin sobretasa (umbral {umbral}).",
+   "today": "Hoy la tarifa es {tarifaHoy} y no hay sobretasa.",
+   "proposal": "Con la propuesta la tarifa es {tarifaProp} y no hay sobretasa (umbral de {umbral}).",
    "difference": "Sin diferencia en la sobretasa."
   },
   {
@@ -39,10 +39,10 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Con la propuesta pagarías una sobretasa nueva de {puntosProp} puntos en {anio}: unos {sobretasaPropUvt} adicionales (lectura literal, por revisar).",
+   "conclusion": "Con la propuesta pagarías una sobretasa nueva de {puntosProp} puntos en {anio}, unos {sobretasaPropUvt} adicionales. Es una lectura literal, por revisar.",
    "summary": "Aparecería una sobretasa nueva.",
-   "today": "Hoy: tarifa de {tarifaHoy}, sin sobretasa.",
-   "proposal": "Con la propuesta: tarifa de {tarifaProp}, con {puntosProp} puntos adicionales: {sobretasaPropUvt}.",
+   "today": "Hoy la tarifa es {tarifaHoy} y no hay sobretasa.",
+   "proposal": "Con la propuesta la tarifa es {tarifaProp}, con {puntosProp} puntos adicionales, o sea {sobretasaPropUvt}.",
    "difference": "{diferenciaUvt} más de impuesto."
   },
   {
@@ -52,19 +52,19 @@
    ],
    "conclusion": "La sobretasa financiera ya existe hoy y con la propuesta seguiría en {anio}.",
    "summary": "La sobretasa financiera se mantiene.",
-   "today": "Hoy: tarifa de {tarifaHoy}, con {puntosHoy} puntos de sobretasa: {sobretasaHoyUvt}.",
-   "proposal": "Con la propuesta: tarifa de {tarifaProp}, con {puntosProp} puntos: {sobretasaPropUvt}.",
-   "difference": "Diferencia de sobretasa: {diferenciaUvt}."
+   "today": "Hoy la tarifa es {tarifaHoy}, con {puntosHoy} puntos de sobretasa, o sea {sobretasaHoyUvt}.",
+   "proposal": "Con la propuesta la tarifa es {tarifaProp}, con {puntosProp} puntos, o sea {sobretasaPropUvt}.",
+   "difference": "La diferencia de sobretasa es {diferenciaUvt}."
   },
   {
    "outcomeCode": "financiera_se_extiende",
    "versionIds": [
     "*"
    ],
-   "conclusion": "La ley de hoy prevé la sobretasa financiera solo hasta 2027; con la propuesta se extendería a {anio}: unos {sobretasaPropUvt} adicionales.",
+   "conclusion": "La ley de hoy prevé la sobretasa financiera solo hasta 2027. Con la propuesta se extendería a {anio}, unos {sobretasaPropUvt} adicionales.",
    "summary": "La sobretasa financiera se extendería a más años.",
-   "today": "Hoy: tarifa de {tarifaHoy}, sin sobretasa en {anio}.",
-   "proposal": "Con la propuesta: tarifa de {tarifaProp}, con {puntosProp} puntos: {sobretasaPropUvt}.",
+   "today": "Hoy la tarifa es {tarifaHoy} y no hay sobretasa en {anio}.",
+   "proposal": "Con la propuesta la tarifa es {tarifaProp}, con {puntosProp} puntos, o sea {sobretasaPropUvt}.",
    "difference": "{diferenciaUvt} más de impuesto."
   },
   {
@@ -73,10 +73,10 @@
     "*"
    ],
    "conclusion": "Con una renta de {rlg}, que pasa de {umbralGeneral} pero no llega a {umbralFinanciera}, el texto no aclara si una entidad financiera pagaría la sobretasa general. No calculamos.",
-   "summary": "El texto no aclara este caso: no se calcula.",
-   "today": "Hoy: tarifa de {tarifaHoy}.",
+   "summary": "El texto no aclara este caso y no se calcula.",
+   "today": "Hoy la tarifa es {tarifaHoy}.",
    "calculation": [
-    "Renta {rlg}: sobre {umbralGeneral} y bajo {umbralFinanciera}. El parágrafo 8 excluye a quienes están en el parágrafo 2; el texto no aclara este caso."
+    "Renta {rlg}, sobre {umbralGeneral} y bajo {umbralFinanciera}. La propuesta excluye a quienes ya pagan la sobretasa financiera y el texto no aclara este caso."
    ]
   },
   {
@@ -85,9 +85,9 @@
     "*"
    ],
    "conclusion": "Las actividades de carbón, petróleo y otras tienen sobretasas propias que no tenemos transcritas. No calculamos.",
-   "summary": "Actividad con sobretasa propia: no se calcula.",
+   "summary": "La actividad tiene sobretasa propia y no se calcula.",
    "calculation": [
-    "No se calculó: la actividad tiene reglas propias no transcritas."
+    "No se calculó nada, porque la actividad tiene reglas propias que no están transcritas."
    ]
   }
  ]

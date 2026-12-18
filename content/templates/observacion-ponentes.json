@@ -24,8 +24,8 @@
     "Las transcripciones marcadas como OCR están pendientes de cotejo manual con el documento oficial."
   ],
   "notices": [
-    "Este escrito no es una demanda ni una tutela: solo pide que el Congreso tenga en cuenta tu observación.",
-    "No escribas aquí tu nombre, cédula ni dirección: se piden como espacios en blanco en el archivo que descargas, para que los completes tú."
+    "Este escrito no es una demanda ni una tutela. Solo pide que el Congreso tenga en cuenta tu observación.",
+    "No escribas aquí tu nombre, cédula ni dirección. Se piden como espacios en blanco en el archivo que descargas, para que los completes tú."
   ],
   "fields": [
     {
@@ -69,12 +69,12 @@
       "kind": "textarea",
       "required": true,
       "userWords": true,
-      "placeholder": "Por ejemplo: no entiendo qué entidades quedarían cubiertas y cómo me afectaría."
+      "placeholder": "Por ejemplo, no entiendo qué entidades quedarían cubiertas y cómo me afectaría."
     },
     {
       "id": "propuesta",
       "label": "Propuesta (opcional)",
-      "help": "Si tienes una propuesta concreta de cambio, escríbela aquí. Si no, déjalo vacío: no es obligatoria.",
+      "help": "Si tienes una propuesta concreta de cambio, escríbela aquí. Si no, déjalo vacío, no es obligatoria.",
       "kind": "textarea",
       "required": false,
       "userWords": true

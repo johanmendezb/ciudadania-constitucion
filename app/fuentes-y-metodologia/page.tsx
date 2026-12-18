@@ -14,8 +14,7 @@ export default function SourcesPage() {
         <ul className="list-disc space-y-1 pl-6">
           <li>Cada afirmación enlaza a una fuente o se marca como hipótesis o interpretación.</li>
           <li>El estado de un proyecto se deriva de eventos fechados; no se almacena como un único &quot;aprobado&quot;.</li>
-          <li>Un proyecto en trámite no es norma vigente.</li>
-          <li>Cada dato indica su grado de certeza (texto oficial, votación oficial, reportada, análisis o ejemplo).</li>
+                    <li>Cada dato indica su grado de certeza (texto oficial, votación oficial, reportada, análisis o ejemplo).</li>
         </ul>
       </section>
       <section aria-labelledby="fuentes" className="space-y-3">

@@ -16,7 +16,7 @@ export default function DocumentsIndex() {
       <h1 className="text-3xl font-semibold md:text-4xl">Borradores de documentos</h1>
       <p>
         Plantillas escritas de antemano, sin inteligencia artificial. Todo se genera en tu navegador y no se guarda. Son
-        borradores: tú los revisas, los completas y los firmas, y la plataforma no radica nada por ti. Plantillas pendientes de revisión jurídica.
+        borradores. Tú los revisas, los completas y los firmas. El sitio no radica nada por ti.
       </p>
       <ul className="grid gap-4 md:grid-cols-2">
         {DOC_TYPES.map((d) => {
@@ -30,7 +30,7 @@ export default function DocumentsIndex() {
           );
         })}
       </ul>
-      <p><Link href="/rutas-ciudadanas/">No sé cuál necesito: ir al orientador</Link></p>
+      <p><Link href="/rutas-ciudadanas/">Si no sabes cuál necesitas, usa el orientador</Link></p>
     </div>
   );
 }

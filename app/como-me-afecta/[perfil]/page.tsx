@@ -3,8 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTopics } from "@/content/topics";
 import { getCitizen, topicsForProfile, type CitizenExample } from "@/lib/citizen";
-import { topicsByAxis } from "@/lib/axes";
+import { topicImpact, topicsByAxis } from "@/lib/axes";
 import { PROFILES, getProfile, type Profile } from "@/lib/profiles";
+import { AxisChip, ImpactBadge } from "@/ui/AxisChip";
 import { Breadcrumbs } from "@/ui/Breadcrumbs";
 import { ExampleCard } from "@/ui/ExampleCard";
 import { makeGlossifier } from "@/ui/Gloss";
@@ -57,8 +58,7 @@ export default async function ProfilePage({ params }: { params: Promise<Params> 
           <h1 className="text-3xl font-semibold md:text-4xl">{profile.title}</h1>
           <p className="prose-civic text-lg text-muted">{profile.intro}</p>
           <p className="prose-civic text-sm text-muted">
-            Recuerda: es un proyecto en trámite, todavía no es ley. Los ejemplos usan números sencillos para entender;
-            no son el cálculo de tu caso.
+            Los ejemplos usan números sencillos. Tu caso puede dar otro resultado.
           </p>
         </div>
       </header>
@@ -67,7 +67,7 @@ export default async function ProfilePage({ params }: { params: Promise<Params> 
         <section className="card space-y-3 p-6">
           <h2 className="text-xl font-semibold">Todavía no tenemos temas para este perfil</h2>
           <p className="prose-civic">
-            Eso no significa que el proyecto no te pueda tocar. Mira{" "}
+            El proyecto aún podría tocarte. Mira{" "}
             <Link href="/temas/">todos los temas</Link> para revisar si alguno aplica a tu situación.
           </p>
         </section>
@@ -80,6 +80,10 @@ export default async function ProfilePage({ params }: { params: Promise<Params> 
               <li key={t.id}>
                 <section aria-labelledby={`t-${t.slug}`} className="space-y-4">
                   <div className="space-y-2">
+                    <p className="flex flex-wrap items-center gap-2">
+                      <AxisChip axis={t.axis} />
+                      {topicImpact(t).level === "alto" ? <ImpactBadge /> : null}
+                    </p>
                     <h2 id={`t-${t.slug}`} className="text-2xl font-semibold">{c.question}</h2>
                     <p className="prose-civic text-lg">{gloss(c.summary)}</p>
                     <StatusChip chip={topicChip(t)} />
@@ -89,7 +93,7 @@ export default async function ProfilePage({ params }: { params: Promise<Params> 
                   ))}
                   {examples.length === 0 ? (
                     <p className="rounded-xl border border-line bg-surface2 p-3 text-muted">
-                      Todavía no tenemos un ejemplo para este tema. Lo verás en la página completa.
+                      Este tema aún no tiene ejemplo. Lo verás en la página completa.
                     </p>
                   ) : null}
                   <p>

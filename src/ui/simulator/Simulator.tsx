@@ -38,9 +38,9 @@ export type SimulatorData = {
 const STEPS = ["¿Qué quieres revisar?", "Tu situación", "Tus datos", "Resumen de tus datos", "Resultados", "Qué puedes hacer"];
 const STATUS_TEXT: Record<ImpactResult["status"], string> = {
   calculable: "Calculado con tus datos",
-  needs_more_data: "Faltan datos: no se calcula",
+  needs_more_data: "Faltan datos, no se calcula",
   not_applicable: "No aplica a tu caso",
-  pending_source: "Pendiente de fuente: no se calcula",
+  pending_source: "Pendiente de fuente, no se calcula",
 };
 const OFFICIALITY = { official: "Fuente oficial", secondary: "Fuente secundaria", press: "Prensa" } as const;
 
@@ -120,11 +120,8 @@ export function Simulator({ data }: { data: SimulatorData }) {
       <header className="space-y-3">
         <h1 className="text-3xl font-semibold md:text-4xl">Simula tu caso</h1>
         <p className="prose-civic text-lg text-muted">
-          Compara lo que pasa hoy con lo que diría la propuesta, con tus propias cifras. Todo se calcula en tu navegador: no
-          guardamos ni enviamos lo que escribes.
-        </p>
-        <p className="rounded-xl border border-cautionline bg-cautionsoft p-3 text-cautionink">
-          Esto no es asesoría. La medida está en trámite y todavía no es ley vigente.
+          Compara lo que pasa hoy con lo que diría la reforma, con tus propias cifras. Todo se calcula en tu navegador.
+          No guardamos ni enviamos lo que escribes.
         </p>
       </header>
 
@@ -388,14 +385,14 @@ function ResultCard({ result: r, data, versionName }: { result: ImpactResult; da
       <header className="space-y-1">
         <h3 id={`res-${r.ruleId}`} className="text-xl font-semibold">{ruleTitle(r.ruleId)}</h3>
         <p className="text-sm text-muted">
-          <Icon name="info" size={16} /> {STATUS_TEXT[r.status]} · Versión: {versionName}
+          <Icon name="info" size={16} /> {STATUS_TEXT[r.status]} · Versión {versionName}
         </p>
       </header>
       <div className="grid gap-3 md:grid-cols-2">
         <ScenarioBox title="Hoy (ley vigente)" text={r.texts.today} empty="No se calcula." />
-        <ScenarioBox title="Con la propuesta" text={r.texts.proposal} empty="No se calcula." />
+        <ScenarioBox title="Con la reforma" text={r.texts.proposal} empty="No se calcula." />
       </div>
-      {r.texts.difference ? <p><span className="font-semibold">Diferencia:</span> {r.texts.difference}</p> : null}
+      {r.texts.difference ? <p><span className="font-semibold">Diferencia</span> {r.texts.difference}</p> : null}
       <p className="rounded-xl border border-accentline bg-accentsoft p-3 font-semibold text-accentink">{r.texts.conclusion}</p>
       <details>
         <summary className="font-medium text-primaryink">Ver el cálculo y los supuestos</summary>
@@ -412,10 +409,10 @@ function ResultCard({ result: r, data, versionName }: { result: ImpactResult; da
         </div>
       </details>
       <div className="space-y-1 text-sm">
-        <p><span className="font-semibold">Estado del trámite:</span> {meta?.statusText ?? "En trámite"}</p>
-        <p><span className="font-semibold">Certeza:</span> {meta?.certainty}</p>
+        <p><span className="font-semibold">Estado del trámite</span> {meta?.statusText ?? "En trámite"}</p>
+        <p><span className="font-semibold">Certeza</span> {meta?.certainty}</p>
         {r.basis === "texto-ocr" ? (
-          <p>La cifra de la propuesta viene de un texto leído por OCR (reconocimiento óptico), pendiente de cotejo manual con el PDF original.</p>
+          <p>La cifra de la reforma viene de un texto leído por OCR. Falta cotejarla a mano con el PDF original.</p>
         ) : null}
       </div>
       <details>

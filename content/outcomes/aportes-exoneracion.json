@@ -28,11 +28,11 @@
    ],
    "conclusion": "Por este trabajador seguirías exonerado de SENA, ICBF y salud del empleador, hoy y con la propuesta.",
    "summary": "Seguirías exonerado por este trabajador.",
-   "today": "Hoy: salario de {salario}, menor que {topeHoy}: exonerado.",
-   "proposal": "Con la propuesta: salario de {salario}, hasta {topeProp}: exonerado.",
+   "today": "Hoy tu salario de {salario} es menor que {topeHoy} y estás exonerado.",
+   "proposal": "Con la propuesta tu salario de {salario} está dentro del tope de {topeProp} y sigues exonerado.",
    "difference": "Sin costo adicional.",
    "calculation": [
-    "Salario del trabajador: {salario}. Hoy el tope de exoneración es menos de {topeHoy}; en la propuesta, hasta {topeProp}. Está dentro de ambos."
+    "Salario del trabajador {salario}. Hoy se exonera por salarios menores que {topeHoy} y la propuesta, hasta {topeProp}. Está dentro de ambos."
    ]
   },
   {
@@ -43,14 +43,14 @@
    ],
    "conclusion": "Por este trabajador pasarías de estar exonerado a pagar unos {aporteProp} al mes sobre el exceso de {topeProp}.",
    "summary": "Pasarías de exonerado a pagar sobre el exceso.",
-   "today": "Hoy: salario de {salario}, menor que {topeHoy}: exonerado, 0 de aportes adicionales.",
-   "proposal": "Con la propuesta: pagarías aportes solo sobre el exceso de {topeProp}: {aporteProp} al mes.",
+   "today": "Hoy tu salario de {salario} es menor que {topeHoy}. Estás exonerado y no pagas aportes adicionales.",
+   "proposal": "Con la propuesta pagarías aportes solo sobre lo que pase de {topeProp}, unos {aporteProp} al mes.",
    "difference": "{aporteProp} más al mes por este trabajador.",
    "calculation": [
-    "1) Salario del trabajador: {salario}. Hoy exoneras por salarios menores a {topeHoy}.",
-    "2) Propuesta: exoneración hasta {topeProp}; exceso = {salario} - {topeProp} = {excedente}.",
-    "3) Tarifas marginales sobre el exceso: salud {tasaSalud}, ICBF {tasaIcbf}, SENA {tasaSena}: salud {saludSmlmv}, ICBF {icbfSmlmv}, SENA {senaSmlmv} al mes.",
-    "4) Total adicional por este trabajador: {aporteProp} al mes."
+    "1) Salario del trabajador {salario}. Hoy se exonera por salarios menores que {topeHoy}.",
+    "2) Con la propuesta la exoneración llega hasta {topeProp}. El exceso es {salario} - {topeProp} = {excedente}.",
+    "3) Las tarifas sobre el exceso son salud {tasaSalud}, ICBF {tasaIcbf} y SENA {tasaSena}. Eso da salud {saludSmlmv}, ICBF {icbfSmlmv} y SENA {senaSmlmv} al mes.",
+    "4) El total adicional por este trabajador es de {aporteProp} al mes."
    ]
   },
   {
@@ -60,14 +60,14 @@
     "pl-477-2026-aprobado-primer-debate"
    ],
    "conclusion": "Con este salario hoy ya no estás exonerado y con la propuesta pagarías unos {aporteProp} sobre el exceso de {topeProp}. No comparamos montos porque no tenemos la tarifa vigente del ICBF en nuestras fuentes.",
-   "summary": "No se compara el monto: falta la tarifa vigente del ICBF.",
-   "today": "Hoy: salario de {salario}, desde {topeHoy}: sin exoneración. No calculamos el monto de hoy.",
-   "proposal": "Con la propuesta: tarifas sobre el exceso de {topeProp}: {aporteProp} al mes.",
+   "summary": "No se compara el monto porque falta la tarifa vigente del ICBF.",
+   "today": "Hoy tu salario de {salario} llega a {topeHoy} o más y no estás exonerado. No calculamos el monto de hoy.",
+   "proposal": "Con la propuesta pagarías tarifas sobre lo que pase de {topeProp}, unos {aporteProp} al mes.",
    "calculation": [
-    "1) Salario del trabajador: {salario}. Hoy exoneras por salarios menores a {topeHoy}.",
-    "2) Propuesta: exoneración hasta {topeProp}; exceso = {salario} - {topeProp} = {excedente}.",
-    "3) Tarifas marginales sobre el exceso: salud {tasaSalud}, ICBF {tasaIcbf}, SENA {tasaSena}: salud {saludSmlmv}, ICBF {icbfSmlmv}, SENA {senaSmlmv} al mes.",
-    "4) Total adicional por este trabajador: {aporteProp} al mes."
+    "1) Salario del trabajador {salario}. Hoy se exonera por salarios menores que {topeHoy}.",
+    "2) Con la propuesta la exoneración llega hasta {topeProp}. El exceso es {salario} - {topeProp} = {excedente}.",
+    "3) Las tarifas sobre el exceso son salud {tasaSalud}, ICBF {tasaIcbf} y SENA {tasaSena}. Eso da salud {saludSmlmv}, ICBF {icbfSmlmv} y SENA {senaSmlmv} al mes.",
+    "4) El total adicional por este trabajador es de {aporteProp} al mes."
    ]
   },
   {
@@ -77,13 +77,13 @@
    ],
    "conclusion": "Con el texto radicado pasarías de estar exonerado a pagar {aporteProp} al mes por este trabajador.",
    "summary": "Con el radicado pasarías de exonerado a pagar.",
-   "today": "Hoy: salario de {salario}, menor que {topeHoy}: exonerado.",
-   "proposal": "Texto radicado: entre {topeProp} y {topeSuperior} pagas SENA {tasaSena}, ICBF {tasaIcbf} y salud {tasaSalud}: {aporteProp} al mes.",
+   "today": "Hoy tu salario de {salario} es menor que {topeHoy} y estás exonerado.",
+   "proposal": "Con el texto radicado, entre {topeProp} y {topeSuperior} pagarías SENA {tasaSena}, ICBF {tasaIcbf} y salud {tasaSalud}, unos {aporteProp} al mes.",
    "difference": "{aporteProp} más al mes.",
    "calculation": [
-    "1) Salario: {salario}, entre {topeProp} y {topeSuperior}.",
+    "1) Salario {salario}, entre {topeProp} y {topeSuperior}.",
     "2) SENA {senaSmlmv}, ICBF {icbfSmlmv}, salud {saludSmlmv} al mes.",
-    "3) Total: {aporteProp} al mes."
+    "3) Total de {aporteProp} al mes."
    ]
   },
   {
@@ -93,10 +93,10 @@
    ],
    "conclusion": "Con el texto radicado dejarías de estar exonerado por este trabajador. No calculamos el monto porque el texto radicado no fija tarifa para ese rango en lo que leímos.",
    "summary": "Con el radicado perderías la exoneración.",
-   "today": "Hoy: exonerado (salario menor que {topeHoy}).",
-   "proposal": "Texto radicado: sin exoneración sobre {topeSuperior}.",
+   "today": "Hoy tu salario es menor que {topeHoy} y estás exonerado.",
+   "proposal": "Con el texto radicado no habría exoneración por encima de {topeSuperior}.",
    "calculation": [
-    "Salario {salario}: más de {topeSuperior}, el radicado no aplica exoneración."
+    "Salario {salario}, más de {topeSuperior}. El radicado no aplica exoneración."
    ]
   },
   {
@@ -104,12 +104,12 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Por este trabajador no estarías exonerado ni hoy ni con la propuesta: el salario es alto. No comparamos montos.",
+   "conclusion": "Por este trabajador no estarías exonerado ni hoy ni con la propuesta, porque el salario es alto. No comparamos montos.",
    "summary": "Sin exoneración hoy ni con la propuesta.",
-   "today": "Hoy: salario de {salario}, desde {topeHoy}: sin exoneración.",
-   "proposal": "Con la propuesta: sin exoneración completa.",
+   "today": "Hoy tu salario de {salario} llega a {topeHoy} o más y no estás exonerado.",
+   "proposal": "Con la propuesta tampoco tendrías exoneración completa.",
    "calculation": [
-    "Salario {salario}: desde {topeHoy} no hay exoneración hoy."
+    "Salario {salario}. Desde {topeHoy} no hay exoneración hoy."
    ]
   },
   {
@@ -120,12 +120,12 @@
    ],
    "conclusion": "Como persona natural con {trabajadores} trabajadores y un salario dentro del tope, seguirías exonerado hoy y con la propuesta.",
    "summary": "Seguirías exonerado como persona natural.",
-   "today": "Hoy: {trabajadores} trabajadores (al menos {minTrabajadores}) y salario de {salario}, menor que {topeHoy}: exonerado.",
-   "proposal": "Propuesta: de {minTrabajadores} a {maxTrabajadores} trabajadores y salario hasta {topeProp}: exonerado.",
+   "today": "Hoy tienes {trabajadores} trabajadores, al menos {minTrabajadores}, y un salario de {salario}, menor que {topeHoy}. Estás exonerado.",
+   "proposal": "Con la propuesta tienes de {minTrabajadores} a {maxTrabajadores} trabajadores y un salario hasta {topeProp}. Sigues exonerado.",
    "difference": "Sin cambio.",
    "calculation": [
-    "Trabajadores: {trabajadores}. Hoy: exonerado con {minTrabajadores} o más. Propuesta: de {minTrabajadores} a {maxTrabajadores}.",
-    "Salario {salario}: menor que {topeHoy} hoy y hasta {topeProp} en la propuesta."
+    "Trabajadores {trabajadores}. Hoy se exonera con {minTrabajadores} o más y la propuesta, de {minTrabajadores} a {maxTrabajadores}.",
+    "Salario {salario}, menor que {topeHoy} hoy y hasta {topeProp} en la propuesta."
    ]
   },
   {
@@ -136,12 +136,12 @@
    ],
    "conclusion": "Con {trabajadores} trabajadores pasarías de estar exonerado a quedar fuera, porque la propuesta pone un máximo de {maxTrabajadores} trabajadores.",
    "summary": "Perderías la exoneración por superar el máximo de trabajadores.",
-   "today": "Hoy: exonerado (al menos {minTrabajadores} trabajadores y salario menor que {topeHoy}).",
-   "proposal": "Propuesta: más de {maxTrabajadores} trabajadores no tendrían exoneración.",
-   "difference": "Cambia: de exonerado a sin exoneración.",
+   "today": "Hoy estás exonerado, con al menos {minTrabajadores} trabajadores y un salario menor que {topeHoy}.",
+   "proposal": "Con la propuesta, más de {maxTrabajadores} trabajadores no tendrían exoneración.",
+   "difference": "Pasarías de exonerado a sin exoneración.",
    "calculation": [
-    "Trabajadores: {trabajadores}, más de {maxTrabajadores}: sin exoneración en la propuesta.",
-    "Hoy: exonerado porque son {minTrabajadores} o más y el salario {salario} es menor que {topeHoy}."
+    "Trabajadores {trabajadores}, más de {maxTrabajadores}. Con la propuesta no hay exoneración.",
+    "Hoy estás exonerado porque son {minTrabajadores} o más y el salario {salario} es menor que {topeHoy}."
    ]
   },
   {
@@ -150,11 +150,11 @@
     "pl-477-2026-ponencia-segundo-debate",
     "pl-477-2026-aprobado-primer-debate"
    ],
-   "conclusion": "Con 2 a 5 trabajadores y un salario de {salario}, el texto te deja exonerado 'en las condiciones señaladas' pero no hay una regla clara para el exceso sobre {topeProp}. No calculamos.",
-   "summary": "No hay regla clara para este caso: no se calcula.",
-   "today": "Hoy: exonerado (salario menor que {topeHoy}).",
+   "conclusion": "Con 2 a 5 trabajadores y un salario de {salario}, el texto te deja exonerado «en las condiciones señaladas», pero no hay una regla clara para lo que pase de {topeProp}. No calculamos.",
+   "summary": "No hay regla clara para este caso y no se calcula.",
+   "today": "Hoy tu salario es menor que {topeHoy} y estás exonerado.",
    "calculation": [
-    "Salario {salario} sobre {topeProp}: el texto no dice con claridad cómo se aplica a personas naturales."
+    "Salario {salario} sobre {topeProp}. El texto no dice con claridad cómo se aplica a personas naturales."
    ]
   },
   {
@@ -163,13 +163,13 @@
     "pl-477-2026-ponencia-segundo-debate",
     "pl-477-2026-aprobado-primer-debate"
    ],
-   "conclusion": "Para este trabajador no estarías exonerado ni hoy ni con la propuesta ({trabajadores} trabajadores, salario de {salario}).",
+   "conclusion": "Para este trabajador no estarías exonerado ni hoy ni con la propuesta, con {trabajadores} trabajadores y un salario de {salario}.",
    "summary": "Sin exoneración hoy ni con la propuesta.",
-   "today": "Hoy: no exonerado.",
-   "proposal": "Propuesta: no exonerado.",
+   "today": "Hoy no estás exonerado.",
+   "proposal": "Con la propuesta tampoco.",
    "difference": "Sin cambio.",
    "calculation": [
-    "Trabajadores: {trabajadores}; salario: {salario}. Ninguna de las dos reglas te exonera."
+    "Trabajadores {trabajadores} y salario {salario}. Ninguna de las dos reglas te exonera."
    ]
   },
   {
@@ -177,10 +177,10 @@
    "versionIds": [
     "*"
    ],
-   "conclusion": "Esta exoneración aplica a sociedades que declaran renta; las demás tienen reglas aparte que no calculamos.",
-   "summary": "No aplica: la exoneración es para sociedades declarantes de renta.",
+   "conclusion": "Esta exoneración aplica a sociedades que declaran renta. Las demás tienen reglas aparte que no calculamos.",
+   "summary": "No aplica, porque la exoneración es para sociedades declarantes de renta.",
    "calculation": [
-    "No se calculó: la regla es para sociedades declarantes de renta."
+    "No se calculó nada, porque la regla es para sociedades declarantes de renta."
    ]
   }
  ]
